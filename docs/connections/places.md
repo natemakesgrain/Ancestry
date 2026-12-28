@@ -2,7 +2,7 @@
 
 Every town and county where somebody in the tree was born or died, with the surnames to look for and the years. Use it to decide which courthouse, archive or parish to ask. Nearest families come first in each list of names.
 
-Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Austria](#austria), [Texas](#texas), [Pennsylvania](#pennsylvania), [New Jersey](#new-jersey), [Tennessee](#tennessee), [North Carolina](#north-carolina), [Michigan](#michigan), [Galicia](#galicia), [Ottoman Empire](#ottoman-empire), [Belarus](#belarus), [Massachusetts](#massachusetts), [Indiana](#indiana), [Poland](#poland), [Lithuania](#lithuania), [Illinois](#illinois), [California](#california), [Russian Empire](#russian-empire), [with the steamship Elbe](#with-the-steamship-elbe), [Connecticut](#connecticut), [Ireland](#ireland), [Missouri](#missouri), [Wisconsin](#wisconsin), [Virginia](#virginia), [Vermont](#vermont), [South Carolina](#south-carolina), [Kansas](#kansas), [Jerusalem](#jerusalem), [Scotland](#scotland), [Maryland](#maryland), [Ohio](#ohio), [Georgia](#georgia), [England](#england), [Rhode Island](#rhode-island), [Québec](#québec), [Saybrook Colony](#saybrook-colony), [United States](#united-states), [Virginia or Maryland](#virginia-or-maryland), [France](#france), [Netherlands](#netherlands), [Plymouth Colony](#plymouth-colony), [Wales](#wales), [Germany](#germany), [New France](#new-france), [Gloucestershire](#gloucestershire), [Ireland (last home)](#ireland-last-home), [Worcestershire](#worcestershire), [New Hampshire](#new-hampshire), [Long Island](#long-island), [Switzerland](#switzerland), [New Netherland](#new-netherland), [Northern Ireland](#northern-ireland), [Brazil](#brazil), [Canada](#canada), [Leicestershire](#leicestershire), [Martha's Vineyard](#marthas-vineyard), [Northamptonshire](#northamptonshire), [at sea off Cape Cod](#at-sea-off-cape-cod), [Belgium](#belgium), [Maine](#maine), [Huntingdonshire](#huntingdonshire), [at sea](#at-sea), [Sussex](#sussex), [probably Bern](#probably-bern), [Atlantic Ocean](#atlantic-ocean), [Bermuda](#bermuda), [in France](#in-france), [off New Hampshire](#off-new-hampshire), [Flanders](#flanders), [Lincolnshire](#lincolnshire), [Buckinghamshire](#buckinghamshire), [then an English town](#then-an-english-town), [possibly Harwich in Essex](#possibly-harwich-in-essex), [Italy](#italy), [in the Pyrenees](#in-the-pyrenees), [Spain](#spain)
+Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Austria](#austria), [Texas](#texas), [Pennsylvania](#pennsylvania), [New Jersey](#new-jersey), [Tennessee](#tennessee), [North Carolina](#north-carolina), [Michigan](#michigan), [Galicia](#galicia), [Ottoman Empire](#ottoman-empire), [Belarus](#belarus), [Massachusetts](#massachusetts), [Indiana](#indiana), [Poland](#poland), [Lithuania](#lithuania), [Illinois](#illinois), [California](#california), [Russian Empire](#russian-empire), [with the steamship Elbe](#with-the-steamship-elbe), [Connecticut](#connecticut), [Ireland](#ireland), [Missouri](#missouri), [Wisconsin](#wisconsin), [Virginia](#virginia), [Vermont](#vermont), [South Carolina](#south-carolina), [Kansas](#kansas), [Jerusalem](#jerusalem), [Scotland](#scotland), [Maryland](#maryland), [Ohio](#ohio), [Georgia](#georgia), [England](#england), [Rhode Island](#rhode-island), [Québec](#québec), [Saybrook Colony](#saybrook-colony), [South Carolina or North Carolina](#south-carolina-or-north-carolina), [United States](#united-states), [Virginia or Maryland](#virginia-or-maryland), [France](#france), [Netherlands](#netherlands), [Plymouth Colony](#plymouth-colony), [Wales](#wales), [Germany](#germany), [New France](#new-france), [Gloucestershire](#gloucestershire), [Ireland (last home)](#ireland-last-home), [Worcestershire](#worcestershire), [New Hampshire](#new-hampshire), [Long Island](#long-island), [Switzerland](#switzerland), [New Netherland](#new-netherland), [Northern Ireland](#northern-ireland), [Brazil](#brazil), [Canada](#canada), [Leicestershire](#leicestershire), [Martha's Vineyard](#marthas-vineyard), [Northamptonshire](#northamptonshire), [at sea off Cape Cod](#at-sea-off-cape-cod), [Belgium](#belgium), [Maine](#maine), [Huntingdonshire](#huntingdonshire), [at sea](#at-sea), [Sussex](#sussex), [probably Bern](#probably-bern), [Atlantic Ocean](#atlantic-ocean), [Bermuda](#bermuda), [in France](#in-france), [off New Hampshire](#off-new-hampshire), [Flanders](#flanders), [Lincolnshire](#lincolnshire), [Buckinghamshire](#buckinghamshire), [then an English town](#then-an-english-town), [possibly Harwich in Essex](#possibly-harwich-in-essex), [Italy](#italy), [in the Pyrenees](#in-the-pyrenees), [Spain](#spain)
 
 ## Kentucky
 
@@ -174,25 +174,25 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 
 | Place | People | Years | Surnames |
 |---|---|---|---|
-| Anderson County, Tennessee | 22 | 1831 to 1965 | Williams, Braden, Disney, Jones, Brown, Foust, McKamey, White, Cooper, Galbraith, Nelson, Webb and 2 more |
+| Anderson County, Tennessee | 29 | 1831 to 1965 | Williams, Braden, Disney, Jones, Brown, Foust, McKamey, White, Cooper, Galbraith, Nelson, Webb and 4 more |
 | Anderson or Campbell County, Tennessee | 1 | 1847 to 1849 | Loy |
 | Big Valley, Tennessee | 1 | 1804 | Graves |
-| Briceville, Tennessee | 11 | 1897 to 1948 | Jones, Brown, Smiddy, Harness, Webb, White, Williams, Rodgers |
-| Campbell County, Tennessee | 17 | 1815 to 1914 | Jones, Harness, Hutson, Loy, Smiddy, Thomas, Woods, Gray, Heatherly, King, Wilson |
+| Briceville, Tennessee | 12 | 1897 to 1948 | Jones, Brown, Smiddy, White, Harness, Webb, Williams, Rodgers |
+| Campbell County, Tennessee | 20 | 1815 to 1914 | Jones, Harness, Hutson, Loy, Smiddy, Thomas, Woods, Bullock, Gray, Heatherly, King, Hatmaker and 1 more |
 | Carter County, Tennessee | 3 | 1792 to 1810 | Heatherly, Luck |
 | Clinton, Tennessee | 1 | 1877 | Harness |
-| Coal Creek, Tennessee | 1 | 1902 | Pittman |
+| Coal Creek, Tennessee | 2 | 1898 to 1902 | Pittman, Disney |
 | Cocke County, Tennessee | 1 | 1849 | O'Dell |
 | Fraterville mine, Tennessee | 1 | 1902 | Pitman |
 | Jefferson City, Tennessee | 1 | 1817 to 1820 | Nelson |
 | Knoxville, Tennessee | 4 | 1937 to 1985 | Pittman, Williams, Braden, Hutson |
 | Lake City, Tennessee | 6 | 1955 to 1979 | Williams, Brown, Jones, Smiddy, White, O'Dell |
 | Morgan County, Tennessee, probably | 1 | 1868 | Williams |
-| Oliver Springs, Tennessee | 1 | 1900 | Williams |
+| Oliver Springs, Tennessee | 2 | 1900 to 1904 | Williams |
 | Rocky Top, Tennessee | 1 | 2013 | Brown |
 | Scott County, Tennessee | 1 | 1866 | Smiddy |
 | Sumner, Tennessee | 1 | 1806 | Wilson |
-| Tennessee | 45 | 1797 to 1923 | Brown, Braden, Foust, Hutson, Loy, O'Dell, Pitman, Smiddy, Bullock, Cooper, Hayes, Leach and 18 more |
+| Tennessee | 44 | 1790 to 1923 | Brown, Braden, Foust, Hutson, Loy, O'Dell, Pitman, Smiddy, Bullock, Cooper, Hayes, Leach and 18 more |
 
 ## North Carolina
 
@@ -204,7 +204,7 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 | Granville County, North Carolina | 4 | 1746 to 1778 | Cooper, Embry, Rives |
 | Guilford County, North Carolina | 1 | 1785 | Gentry |
 | Nashborough, North Carolina | 1 | 1783 | Cooper |
-| North Carolina | 13 | 1747 to 1832 | Edge, Evans, Griffith, Williams, Epperson, Foust, Jordan, Nelson, Metcalf, Rathe, Henegar |
+| North Carolina | 15 | 1747 to 1832 | Edge, Evans, Griffith, Williams, Epperson, Foust, Jordan, Nelson, Hatmaker, Metcalf, Rathe, Henegar |
 | Orange County, North Carolina | 11 | 1765 to 1840 | Loy, Sharp, Graves, Holt |
 | Quaker Meadow Township, North Carolina | 1 | 1780 | O'Neil |
 | Rowan County, North Carolina | 1 | 1761 | Shinn |
@@ -229,7 +229,7 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 |---|---|---|---|
 | Smyków Wielki, Galicia | 1 | 1863 | Herz |
 | Szczucin, Galicia | 1 | 1893 | Topper |
-| Tarnów, Galicia | 16 | 1798 to 1898 | Leisten, Lubasch, Salz, Sauermilch |
+| Tarnów, Galicia | 18 | 1798 to 1898 | Leisten, Lubasch, Salz, Sauermilch |
 | Żdżary, Galicia | 1 | 1844 | Topper |
 
 ## Ottoman Empire
@@ -368,8 +368,8 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 |---|---|---|---|
 | Jonava, Lithuania | 2 | 1842 to 1881 | Rabinowitz, Rabinovich |
 | Kovno (the city or its province), Lithuania | 1 | 1855 | Gruzinskie |
-| Kėdainiai, Lithuania | 3 | 1820 to 1877 | Richards, Sirk |
-| Lithuania | 7 | 1792 to 1878 | Gruzinskie, Markus, Kamber, Sirk |
+| Kėdainiai, Lithuania | 6 | 1820 to 1883 | Richards, Rivka, Sirk, Markus |
+| Lithuania | 10 | 1792 to 1878 | Gruzinskie, Markus, Rivka, Kamber, Sirk |
 | in or near Kėdainiai, Lithuania | 2 | 1861 to 1862 | Friedman, Marcus |
 
 ## Illinois
@@ -553,7 +553,7 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 | Frederick County, Virginia | 7 | 1735 to 1787 | Brooks, Day, McKinney, Sefoe, McMahon |
 | Gloucester County, Virginia | 1 | 1710 | Beamon |
 | Goochland County, Virginia | 3 | 1743 to 1745 | Wade, Ballinger |
-| Halifax County, Virginia | 1 | 1754 | Petty |
+| Halifax County, Virginia | 2 | 1754 to 1795 | Petty, Bullock |
 | Halifax, Virginia | 2 | 1748 to 1816 | Braxdale, Petty |
 | Hanover County, Virginia | 8 | 1706 to 1804 | Wade, Gentry, Henderson, Sims, Symes, Tinsley, Jennings |
 | Hanover Parish, Virginia | 1 | 1730 | Elkins |
@@ -576,7 +576,7 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 | Mecklenburg County, Virginia | 4 | 1775 to 1821 | Bugg, Wall, Sandifur |
 | Meherrin District, Virginia | 1 | 1774 | Cooke |
 | Middlesex County, Virginia | 1 | 1660 | Sandiford |
-| Montgomery County, Virginia | 7 | 1758 to 1821 | Hutson, King, Shoopman, Barnett, McNeely, Smiddy |
+| Montgomery County, Virginia | 6 | 1758 to 1821 | Hutson, Shoopman, Barnett, McNeely, Smiddy |
 | New Kent County, Virginia | 11 | 1668 to 1736 | Roach, Bacon, Brooks, Gentry, Walton, Booth, Luck, Lyddall, Dillard |
 | New Kent, Virginia | 5 | 1665 to 1709 | Thurmond, Wade, Luck, Phillips, Thurman |
 | Norfolk, Virginia | 1 | 1669 | Walton |
@@ -603,7 +603,7 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 | Stafford Courthouse, Virginia | 4 | 1662 to 1757 | Embry, Peake, Bryant |
 | Surry County, Virginia | 3 | 1673 to 1727 | Sanders, Cooke, Lewis |
 | Surry, Virginia | 4 | 1645 to 1690 | Cooke, Rives, Bagshawe |
-| Virginia | 41 | 1630 to 1840 | Rhodes, Rodgers, Tanner, Cooper, Kesterson, Ward, Westerfield, Adkins, Ballinger, Beamon, Boyle, Burton and 26 more |
+| Virginia | 45 | 1630 to 1840 | Rhodes, Rodgers, Tanner, Braden, Cooper, Kesterson, Ward, Webb, Westerfield, Adkins, Ballinger, Beamon and 30 more |
 | Warwick, Virginia | 1 | 1657 | Booth |
 | Westmoreland County, Virginia | 7 | 1647 to 1780 | Matthews, Duncan, Elson, Bryant, Lloyd, Morecroft |
 | Westmoreland, Virginia | 1 | 1656 | Lloyd |
@@ -630,7 +630,7 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 | Chester County, South Carolina | 2 | 1750 to 1805 | Cooper, McKinney |
 | Chester, South Carolina | 1 | 1843 | Rives |
 | Fort Lawn, South Carolina | 1 | 1801 | Jordan |
-| South Carolina | 4 | 1768 to 1808 | Cooper, Hancock, McKinney |
+| South Carolina | 5 | 1768 to 1808 | Cooper, Brown, Hancock, McKinney |
 
 ## Kansas
 
@@ -1251,6 +1251,12 @@ Jump to: [Kentucky](#kentucky), [New York](#new-york), [Florida](#florida), [Aus
 |---|---|---|---|
 | Saybrook Colony | 1 | 1676 | Fenner |
 | Westbrook, Saybrook Colony | 1 | 1762 | Denison |
+
+## South Carolina or North Carolina
+
+| Place | People | Years | Surnames |
+|---|---|---|---|
+| South Carolina or North Carolina | 1 | 1786 to 1800 | Beach |
 
 ## United States
 

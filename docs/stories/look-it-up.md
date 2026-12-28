@@ -16,14 +16,14 @@ The city has put pictures of its old certificates online. Choose the kind of rec
 - **[J. D. Eisenstein](../lineages/leah-4-paula-eisenstein.md#l56) and Rebecca:** Manhattan marriage 1874, no. 5382. They were very likely married for 74 years
 - **[Nathan Weinstein](../lineages/leah-2-barbara-friedman.md#l22):** Bronx death 1922, no. 4705. His parents and his home town
 - **[Bessie Weinstein](../lineages/leah-2-barbara-friedman.md#l23):** Bronx death 1908, no. 4961. Her parents and her home town
-- **[Mamie Friedman](../lineages/leah-2-barbara-friedman.md#l21):** Brooklyn death 1939, no. 14645. Her parents
+- **[Mamie Friedman](../lineages/leah-2-barbara-friedman.md#l21):** Brooklyn death 1939, no. 14645. Her mother, who was probably [Mere Rivka](../lineages/leah-2-barbara-friedman.md#l43)
 - **[Yetta Lifshitz](../lineages/leah-2-barbara-friedman.md#l47), perhaps:** Manhattan deaths 1909, no. 4233, and 1908, no. 23155. Who gave the facts, and at what address?
 
 ## Three gravestones
 
 On a Jewish stone the Hebrew usually gives the father's name. A sharp picture of those lines is what we need for [Nathan](../lineages/leah-2-barbara-friedman.md#l22) and [Bessie Weinstein](../lineages/leah-2-barbara-friedman.md#l23).
 
-The stone of a David R. Williams in Kingston, Tennessee, has the right month and year for [Joe Williams's grandfather](../lineages/david-2-williams.md#d82). Does the page there name a wife called Susan?
+The stone of a David R. Williams in Kingston, Tennessee, is very probably that of [Joe Williams's grandfather](../lineages/david-2-williams.md#d82). The index says that he died in October 1904, but the family's papers say 4 November. What does the stone itself say? Does the page there name a wife called Susan?
 
 ## Old newspapers
 
@@ -33,7 +33,7 @@ The stone of a David R. Williams in Kingston, Tennessee, has the right month and
 ## Ireland, Poland and Austria
 
 - Look for the baptism of a John Usher or Ussher in Dublin between 1688 and 1698, father John, mother Alice. It would settle who the father of the Dublin merchant was.
-- Search the All Galicia Database for Topfer, Daum, Herz, Leisten, Lubasch and Sauermilch.
+- Search the All Galicia Database for Topfer, Daum and Keh with Żdżary or Radgoszcz, for Herz with Dąbie or Smyków, and for Siebzehner, Hirsch, Leisten, Lubasch and Sauermilch with Tarnów. If Ester Lubasch, who died on 21 January 1890 and was probably [Małka](../lineages/leah-1-ernest-topper.md#l39), has a gravestone in Tarnów, its Hebrew would give her father's name.
 - Moritz Topper filled in an emigration form in May 1938. It gives his address and his trade.
 - In 1938 the Jews of Austria had to declare what they owned. The Findbuch lists those files. Look for Moritz Topper, Marxergasse 25.
 

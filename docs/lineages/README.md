@@ -5,11 +5,11 @@ One file for each grandparent. People up to the fifth great-grandparents have th
 | Grandparent | Where the line comes from | Ancestors found | Generations |
 |---|---|---|---|
 | [Terry R. Jones](david-1-terry-jones.md), David’s side | Clinton and Coal Creek, Tennessee | 98 | 14 |
-| [Living Williams](david-2-williams.md), David’s side | East Tennessee coal country | 60 | 9 |
+| [Living Williams](david-2-williams.md), David’s side | East Tennessee coal country | 69 | 9 |
 | [Adrian F. Hendrix](david-3-adrian-hendrix.md), David’s side | Ohio County, Kentucky | 145 | 14 |
 | [Carolyn Lavelle Midkiff](david-4-carolyn-midkiff.md), David’s side | Ohio County, Kentucky | 610 | 29 |
-| [Ernest Topper](leah-1-ernest-topper.md), Leah’s side | Vienna, Tarnów and Szczucin | 26 | 6 |
-| [Barbara Ruth Friedman](leah-2-barbara-friedman.md), Leah’s side | The Bronx, and Lithuania and Belarus before that | 17 | 5 |
+| [Ernest Topper](leah-1-ernest-topper.md), Leah’s side | Vienna, Tarnów and Szczucin | 28 | 6 |
+| [Barbara Ruth Friedman](leah-2-barbara-friedman.md), Leah’s side | The Bronx, and Lithuania and Belarus before that | 22 | 6 |
 | [Living Baker](leah-3-baker.md), Leah’s side | Michigan, New England and Dublin | 2,127 | 32 |
 | [Paula Eisenstein](leah-4-paula-eisenstein.md), Leah’s side | New York, Poland and Lithuania | 45 | 8 |
 

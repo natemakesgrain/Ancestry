@@ -1,6 +1,6 @@
 # Ernest Topper (1929–2019)
 
-Leah’s grandfather. 26 ancestors found in this line.
+Leah’s grandfather. 28 ancestors found in this line.
 
 Hatters, glaziers, tailors and tavern keepers in Austrian Galicia, now southeastern Poland. One of them made it to Newark, went home, and was lost at sea on the way back. Ernest was born in Vienna and crossed the Atlantic at ten with only his brother.
 
@@ -35,7 +35,7 @@ flowchart LR
   L18 --- L37
   L38["Naftali Lubasch<br/><small>about 1829–1891</small>"]
   L19 --- L38
-  L39["Małka Hirsz<br/><small>Died by 1890</small>"]
+  L39["Małka Siebzehner or Hirsz<br/><small>Died by 1890</small>"]
   L19 --- L39
 ```
 
@@ -254,9 +254,9 @@ Also Sische, Zische or Sischa; Topfer
 Born about 1844 in Żdżary, Galicia  
 Died 9 December 1926 in Szczucin, Poland
 
-Sussel came from Żdżary, a village near Dąbrowa Tarnowska, where his parents, [Izak](../lineages/leah-1-ernest-topper.md#l32) and [Chana](../lineages/leah-1-ernest-topper.md#l33), kept the tavern. He settled at Szczucin, on the Vistula. The registers call him a day laborer in 1883, a butcher in 1890, a laborer again after that, and a merchant when he died.
+Sussel was born at Żdżary, a village of some 400 people beside Radgoszcz, near Dąbrowa Tarnowska. A dictionary of Polish places, printed in 1895, counts eleven Jews there. His parents, [Izak](../lineages/leah-1-ernest-topper.md#l32) and [Chana](../lineages/leah-1-ernest-topper.md#l33), kept the tavern. He settled at Szczucin, on the Vistula. The registers call him a day laborer in 1883, a butcher in 1890, a laborer again after that, and a merchant when he died.
 
-He married three times. First came Leie Rapaport, in March 1870. Then came Hudel Lipszütz, a tavern keeper's daughter, who had a son in 1880. Then came [Dressel Herz](../lineages/leah-1-ernest-topper.md#l17), with nine children between 1883 and 1899. The state didn't count that last marriage until June 1918, when he was 74 and she was 55.
+He married three times. First came Leie Rapaport, in March 1870. Then came Hudel Lipszütz, a tavern keeper's daughter, who had a son in 1880. Then came [Dressel Herz](../lineages/leah-1-ernest-topper.md#l17), who was born at Smyków Wielki, about three miles from Żdżary. They had nine children between 1883 and 1899. The state didn't count that last marriage until June 1918, when he was 74 and she was 55.
 
 In June 1884 he went to Podlipie, about ten miles away, to hold his sister Matla's baby at the circumcision. In May 1910 he was a witness when his grandson Joseph was named in the synagogue at Szczucin. Joseph later lived in Paris, and in June 1942 he was deported to Auschwitz.
 
@@ -273,11 +273,12 @@ Brothers, sisters and others:
 - Scheindel Topper Fiszer: sister. She and her husband Hirsz lived at Mędrzechów, Bolesław and Kanna
 - Chaja Topper Szram: sister. She married the tailor Szulim Szram of Dąbrowa
 - Mendel Topper of Żdżary: probably a brother. In December 1888 he was an innkeeper at Żdżary and held Scheindel's son at the circumcision
+- Chaja Töpfer Keh, about 1827 to 12 Apr 1899: perhaps his father's sister, or a cousin. Her husband Hirsch Keh had the right to sell drink at Radgoszcz, the next village
 - Joseph Topper, born 20 May 1910: grandson, son of Aron Eisig Topper and Reisel Wiesenfeld. Deported from France to Auschwitz on 28 June 1942. No record shows that he came back
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Moritz Topper. If his father married twice, Matla, Scheindel and Chaja may be half-sisters. A Mojżesz Topper of Dąbrowa was godfather to a son of Chaja in 1891 and may be another brother, but no record found names his parents.
 
-<details><summary>19 sources</summary>
+<details><summary>24 sources</summary>
 
 - [Dąbrowa Tarnowska · Jewish marriages, 1918](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19202379). No. 4, on 12 June: Sischa Töpfer and Dresla Herz. It names both sets of parents and calls them merchants. The groom's mother has a maiden name, Daum. The bride's mother has none. Scan 10. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · Jewish births, December 1880](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845515). No. 49 is Isak, born at Borki. His mother Hudel is a daughter of Aron Lejb Lipszütz, tavern keeper at Słupiec. Scan 40. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -298,10 +299,15 @@ Brothers, sisters and others:
 - [Szczucin · Jewish births, 1890](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845518). Alte Leja, at house 66. Her father is now a butcher. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · Jewish births, 1899](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845492). Mendel Topper is no. 27. Beside his entry is the note Sussel put his mark to in 1918. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · Jewish deaths, 1926](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19210463). No. 9 is Sussel, a merchant of 86. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Dictionary of Polish places · Żdżary, 1895](https://archive.org/details/slownik-14). Słownik geograficzny Królestwa Polskiego, volume XIV, page 752. Żdżary by Radgoszcz had 83 houses and 416 people, eleven of them Jews. An inn is on record there in 1536 and 1581. It borders on Radgoszcz in the north and east and on Luszowice in the south. The same page has another Żdżary, near Czarna, with no Jews. In Polish, free to read.
+- [Dictionary of Polish places · Smyków Wielki, 1889](https://archive.org/details/slownik-10). The same work, volume X, page 926. 105 houses and 564 people, 32 of them Jews. The two Smyków villages together are said to border on Żdżary and Radgoszcz in the north. In Polish, free to read.
+- [Kraków · Jewish marriages, August 1894](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719827). No. 123, on 15 August: Kalman Keh, 25, a private teacher, born at Radgoszcz. He is the son of the late Hirsch Keh and his wife Chaja, born Töpfer. Page 25, scan 17. State Archive in Kraków. In Polish, free to view.
+- [Szczucin · Jewish births, February 1899](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845492). No. 6 is Frandla Weiser, born on the 1st at house 74 in Brzezówka. Her father Dawid is the innkeeper there. Her mother Sara is a daughter of Hirsch and Chaje Kech, who had the right to sell drink at Radgoszcz. Scan 8. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Szczucin · Jewish deaths, April 1899](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845497). No. 5 is Chaje Kech, 72, who died on the 12th at house 74 in Brzezówka. No parents and no husband are named. Scan 12. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 
 </details>
 
-Stories: [Sussel Topper's three marriages](../stories/sussel.md), [What they did for a living in Galicia](../stories/trades.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [The innkeeper's widow](../stories/innkeepers-widow.md), [The brother in Bolivia and the sister in Belsen](../stories/topper-others.md)
+Stories: [Sussel Topper's three marriages](../stories/sussel.md), [What they did for a living in Galicia](../stories/trades.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [The innkeeper's widow](../stories/innkeepers-widow.md), [The inn at Żdżary](../stories/zdzary-inn.md), [The brother in Bolivia and the sister in Belsen](../stories/topper-others.md)
 
 <a id="l17"></a>
 ### L17 · Dressel Herz
@@ -310,7 +316,7 @@ Stories: [Sussel Topper's three marriages](../stories/sussel.md), [What they did
 Also Dressla  
 Born about 1863 in Smyków Wielki, Galicia
 
-Dressel was born at Smyków Wielki, a village east of Dąbrowa Tarnowska. Her father [Wigdor](../lineages/leah-1-ernest-topper.md#l34) kept a tavern at Dąbie. She gave his name to a son in 1887, and by custom that means he had already died.
+Dressel was born at Smyków Wielki, a village of about 560 people east of Dąbrowa Tarnowska. It is about three miles from Żdżary, where [Sussel](../lineages/leah-1-ernest-topper.md#l16) was born. Her father [Wigdor](../lineages/leah-1-ernest-topper.md#l34) later kept a tavern at Dąbie. She gave his name to a son in 1887, and by custom that means he had already died.
 
 She had nine children in sixteen years, nearly all of them at house 66 in Szczucin. To the state she was unmarried until 12 June 1918. That day she was 55 and [Sussel](../lineages/leah-1-ernest-topper.md#l16) was 74, and they went to Dąbrowa to have the marriage recorded.
 
@@ -322,9 +328,9 @@ Brothers, sisters and others:
 
 - Ryfka Herz Stein, born in the 1850s, died 15 Aug 1924: sister, wife of Abraham Stein of Żukowice Nowe. She was about 70
 
-**How sure is this?** Named in a record. A record or published source names her as the mother of Moritz Topper. When she died isn't known.
+**How sure is this?** Named in a record. A record or published source names her as the mother of Moritz Topper. When did she die? She isn't in the Szczucin death books of 1929, 1931, 1933, 1935, 1936 or 1937. The books of 1927, 1928, 1930, 1932 and 1934 are missing, and so are all those from 1938 on. She may also have died somewhere else.
 
-<details><summary>9 sources</summary>
+<details><summary>12 sources</summary>
 
 - [Dąbrowa Tarnowska · Jewish marriages, 1918](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19202379). No. 4, on 12 June: Sischa Töpfer and Dresla Herz. It names both sets of parents and calls them merchants. The groom's mother has a maiden name, Daum. The bride's mother has none. Scan 10. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · births of Dressel's children, 1883 to 1896](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845516). The entries place her parents at Róża in 1883, 1892 and 1896 and at Dąbie in 1884, 1886, 1887 and 1890. The link opens the volume for 1883 to 1886. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -335,10 +341,13 @@ Brothers, sisters and others:
 - [Szczucin · Jewish births, 1883 to 1886](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845516). Aron Eisig at house 46, when his father was a day laborer, then Beile and Soschie at house 66. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · Jewish births, 1887](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845517). Wigdor, at house 66. His mother's father is given as Wigdor Herz of Dąbie, propinator. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · Jewish deaths, 1926](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19210463). No. 9 is Sussel, a merchant of 86. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Dictionary of Polish places · Smyków Wielki, 1889](https://archive.org/details/slownik-10). The same work, volume X, page 926. 105 houses and 564 people, 32 of them Jews. The two Smyków villages together are said to border on Żdżary and Radgoszcz in the north. In Polish, free to read.
+- [Dictionary of Polish places · Żdżary, 1895](https://archive.org/details/slownik-14). Słownik geograficzny Królestwa Polskiego, volume XIV, page 752. Żdżary by Radgoszcz had 83 houses and 416 people, eleven of them Jews. An inn is on record there in 1536 and 1581. It borders on Radgoszcz in the north and east and on Luszowice in the south. The same page has another Żdżary, near Czarna, with no Jews. In Polish, free to read.
+- [Szczucin · Jewish deaths, 1929 to 1937](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26354672). The lists of names in the books of 1929, 1931, 1933, 1935, 1936 and 1937 have no Topper and no Herz. No other book after 1926 is in the archive. The link opens 1929. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 
 </details>
 
-Stories: [Sussel Topper's three marriages](../stories/sussel.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [The innkeeper's widow](../stories/innkeepers-widow.md)
+Stories: [Sussel Topper's three marriages](../stories/sussel.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [The innkeeper's widow](../stories/innkeepers-widow.md), [The inn at Żdżary](../stories/zdzary-inn.md)
 
 <a id="l18"></a>
 ### L18 · Moses Leisten
@@ -421,7 +430,7 @@ Brothers, sisters and others:
 
 </details>
 
-Stories: [What they did for a living in Galicia](../stories/trades.md), [Two deaths in Tarnów, a birth in Newark](../stories/march-1891.md), [Three cousins named Izak](../stories/izaks.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [Lost with the Elbe](../stories/elbe.md), [The brother in Bolivia and the sister in Belsen](../stories/topper-others.md), [Who stole the milk?](../stories/milk.md), [Uncle Morris, the secretary](../stories/uncle-morris.md), [Look it up yourself](../stories/look-it-up.md), [Three weddings on one page](../stories/wedding-page.md)
+Stories: [What they did for a living in Galicia](../stories/trades.md), [Two deaths in Tarnów, a birth in Newark](../stories/march-1891.md), [Three cousins named Izak](../stories/izaks.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [Lost with the Elbe](../stories/elbe.md), [The brother in Bolivia and the sister in Belsen](../stories/topper-others.md), [Who stole the milk?](../stories/milk.md), [Uncle Morris, the secretary](../stories/uncle-morris.md), [Look it up yourself](../stories/look-it-up.md), [Three weddings on one page](../stories/wedding-page.md), [The papers that stayed in Kraków](../stories/krakow-papers.md)
 
 <a id="l19"></a>
 ### L19 · Reisel Lubasch
@@ -473,7 +482,7 @@ Brothers, sisters and others:
 
 </details>
 
-Stories: [Two deaths in Tarnów, a birth in Newark](../stories/march-1891.md), [Three cousins named Izak](../stories/izaks.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [Lost with the Elbe](../stories/elbe.md), [The brother in Bolivia and the sister in Belsen](../stories/topper-others.md), [Three weddings on one page](../stories/wedding-page.md)
+Stories: [Two deaths in Tarnów, a birth in Newark](../stories/march-1891.md), [Three cousins named Izak](../stories/izaks.md), [How the Toppers and Leistens got here](../stories/crossings-toppers.md), [Lost with the Elbe](../stories/elbe.md), [The brother in Bolivia and the sister in Belsen](../stories/topper-others.md), [Three weddings on one page](../stories/wedding-page.md), [The papers that stayed in Kraków](../stories/krakow-papers.md)
 
 ## Leah’s 3× great-grandparents
 
@@ -483,12 +492,14 @@ Stories: [Two deaths in Tarnów, a birth in Newark](../stories/march-1891.md), [
 **Father of Sussel Topper**  
 Died by July 1889
 
-Izak kept the tavern at Żdżary, a village near Dąbrowa Tarnowska. Seven birth entries for his daughters' children, from 1889 to 1900, say so.
+Izak kept the tavern at Żdżary, beside Radgoszcz. Seven birth entries for his daughters' children, from 1889 to 1900, say so. The village lay on the high road from Dąbrowa to Radomyśl, and it had an inn as early as 1536. A dictionary of Polish places, printed in 1895, gives it 416 people. Only eleven of them were Jews.
 
 Four of his children are known: [Sussel](../lineages/leah-1-ernest-topper.md#l16), Matla, Scheindel and Chaja. By July 1889 he was dead, and the register calls his widow the innkeeper. He may have died before December 1880. Sussel named a son Isak that month, and by custom a child was named only for someone who had died. In December 1888 a Mendel Topper, probably another son, was an innkeeper at Żdżary too.
 
+A woman of the same family name lived in the next village. Chaja Töpfer was the wife of Hirsch Keh, who had the right to sell drink at Radgoszcz. She was born about 1827, so she may have been Izak's sister or a cousin. She died at her daughter's house at Brzezówka, near Szczucin, on 12 April 1899.
+
 - **Work:** Innkeeper
-- **Lived:** Żdżary
+- **Lived:** Żdżary, beside Radgoszcz
 
 Brothers, sisters and others:
 
@@ -496,10 +507,11 @@ Brothers, sisters and others:
 - Scheindel Topper Fiszer: daughter, wife of Hirsz Fiszer
 - Chaja Topper Szram: daughter. She had a civil wedding with the tailor Szulim Szram on 16 June 1887
 - Mendel Topper: probably a son. He lived at Żdżary with his wife Beila
+- Chaja Töpfer Keh, about 1827 to 12 Apr 1899: perhaps a sister or a cousin. Her son Kalman was a private teacher in Kraków. Her daughter Sara was the wife of Dawid Weiser, the innkeeper at Brzezówka
 
-**How sure is this?** Named in a record. A record or published source names him as the father of Sussel Topper. Krassel Topper, who died at Dąbrowa in 1920 aged 80, may have been a daughter or a son's wife. Izak's own death entry would name his parents, but the archive's list has no death books for the Jews of Dąbrowa from before 1916.
+**How sure is this?** Named in a record. A record or published source names him as the father of Sussel Topper. Who were his parents? His own death entry should name them, but no list found has any death books for the Jews of Dąbrowa from before 1915. Chaja Keh's death entry doesn't name hers. Krassel Topper, who died at Dąbrowa in 1920 aged 80, may have been his daughter or a son's wife.
 
-<details><summary>12 sources</summary>
+<details><summary>17 sources</summary>
 
 - [Dąbrowa Tarnowska · Jewish marriages, 1918](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19202379). No. 4, on 12 June: Sischa Töpfer and Dresla Herz. It names both sets of parents and calls them merchants. The groom's mother has a maiden name, Daum. The bride's mother has none. Scan 10. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · Jewish births, December 1880](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845515). No. 49 is Isak, born at Borki. His mother Hudel is a daughter of Aron Lejb Lipszütz, tavern keeper at Słupiec. Scan 40. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -513,10 +525,15 @@ Brothers, sisters and others:
 - [Dąbrowa Tarnowska · Jewish deaths, 1920](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19202515). No. 45 is Krassla Topper, 80, a married woman. No parents are named. Scan 23. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [JRI-Poland · Szczucin and Dąbrowa Tarnowska records](https://jri-poland.org/). Birth, marriage and death indexes from the State Archives in Tarnów. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
 - [Szczucin · Jewish marriages, 1870](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845484). No. 4, on 25 March. Names both fathers and their villages. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Dictionary of Polish places · Żdżary, 1895](https://archive.org/details/slownik-14). Słownik geograficzny Królestwa Polskiego, volume XIV, page 752. Żdżary by Radgoszcz had 83 houses and 416 people, eleven of them Jews. An inn is on record there in 1536 and 1581. It borders on Radgoszcz in the north and east and on Luszowice in the south. The same page has another Żdżary, near Czarna, with no Jews. In Polish, free to read.
+- [Kraków · Jewish marriages, August 1894](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719827). No. 123, on 15 August: Kalman Keh, 25, a private teacher, born at Radgoszcz. He is the son of the late Hirsch Keh and his wife Chaja, born Töpfer. Page 25, scan 17. State Archive in Kraków. In Polish, free to view.
+- [Szczucin · Jewish births, February 1899](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845492). No. 6 is Frandla Weiser, born on the 1st at house 74 in Brzezówka. Her father Dawid is the innkeeper there. Her mother Sara is a daughter of Hirsch and Chaje Kech, who had the right to sell drink at Radgoszcz. Scan 8. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Szczucin · Jewish deaths, April 1899](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845497). No. 5 is Chaje Kech, 72, who died on the 12th at house 74 in Brzezówka. No parents and no husband are named. Scan 12. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Routes to Roots Foundation · which Jewish registers survive](https://www.rtrfoundation.org/search.php). A list of what is left in archives and town halls. Dąbrowa Tarnowska has deaths and marriages only from 1915 on. For Radomyśl Wielki it has no births, marriages or deaths.
 
 </details>
 
-Stories: [Sussel Topper's three marriages](../stories/sussel.md), [The innkeeper's widow](../stories/innkeepers-widow.md)
+Stories: [Sussel Topper's three marriages](../stories/sussel.md), [The innkeeper's widow](../stories/innkeepers-widow.md), [The inn at Żdżary](../stories/zdzary-inn.md)
 
 <a id="l33"></a>
 ### L33 · Chana Daum
@@ -531,9 +548,9 @@ In July 1889, when Izak was dead, the register calls Ewa the innkeeper at Żdża
 
 - **Work:** Innkeeper at Żdżary in 1889, as a widow, if Chana and Ewa were the same woman
 
-**How sure is this?** Named in a record. A record or published source names her as the mother of Sussel Topper. She may have been one of the Daums of Radgoszcz, a mile from Żdżary. In 1923 a Topper girl from Żdżary married a Daum from there. Several girls in the two families were named Sosia between 1885 and 1890, so an older Sosia may have died about then. She could have been Chana's mother, but no record says so.
+**How sure is this?** Named in a record. A record or published source names her as the mother of Sussel Topper. Who were her parents? She may have been one of the Daums of Radgoszcz, the next village. In December 1923 Sosia Topper from Żdżary married Abusz Daum from there. Several girls in the two families were named Sosia between 1885 and 1890, so an older Sosia may have died about then. She could have been Chana's mother, but no record says so. The wedding and death books of Dąbrowa from before 1915, which might tell, are on no list found.
 
-<details><summary>10 sources</summary>
+<details><summary>13 sources</summary>
 
 - [Dąbrowa Tarnowska · Jewish marriages, 1918](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19202379). No. 4, on 12 June: Sischa Töpfer and Dresla Herz. It names both sets of parents and calls them merchants. The groom's mother has a maiden name, Daum. The bride's mother has none. Scan 10. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Tarnów · Jewish deaths, 1923](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832245). No. 151 is Matla Neustadt, a widow of 73, daughter of Isak and Chana Töpfer. Scan 30. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -545,10 +562,13 @@ In July 1889, when Izak was dead, the register calls Ewa the innkeeper at Żdża
 - [Dąbrowa Tarnowska · Jewish births, 1896, 1897 and 1900](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845459). Four children of Scheindel Topper. Her parents, Izak and Chawe, had been innkeepers at Żdżary. The link opens 1896, nos. 110 and 111, on scan 31. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Dąbrowa Tarnowska · Jewish births, December 1885](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845477). No. 234 is Sosza Daum, born at Radgoszcz on 22 December, eighteen days before a Topper girl of the same name. Scan 50. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [JRI-Poland · Szczucin and Dąbrowa Tarnowska records](https://jri-poland.org/). Birth, marriage and death indexes from the State Archives in Tarnów. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
+- [Dąbrowa Tarnowska · Jewish marriages, December 1923](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19202404). No. 29, on the 13th: Abusz Daum, born at Radgoszcz, and Sosia Topper, born at Żdżary. Scan 15. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Dictionary of Polish places · Żdżary, 1895](https://archive.org/details/slownik-14). Słownik geograficzny Królestwa Polskiego, volume XIV, page 752. Żdżary by Radgoszcz had 83 houses and 416 people, eleven of them Jews. An inn is on record there in 1536 and 1581. It borders on Radgoszcz in the north and east and on Luszowice in the south. The same page has another Żdżary, near Czarna, with no Jews. In Polish, free to read.
+- [Routes to Roots Foundation · which Jewish registers survive](https://www.rtrfoundation.org/search.php). A list of what is left in archives and town halls. Dąbrowa Tarnowska has deaths and marriages only from 1915 on. For Radomyśl Wielki it has no births, marriages or deaths.
 
 </details>
 
-Stories: [Sussel Topper's three marriages](../stories/sussel.md), [The innkeeper's widow](../stories/innkeepers-widow.md)
+Stories: [Sussel Topper's three marriages](../stories/sussel.md), [The innkeeper's widow](../stories/innkeepers-widow.md), [The inn at Żdżary](../stories/zdzary-inn.md)
 
 <a id="l34"></a>
 ### L34 · Wigdor Herz
@@ -557,9 +577,9 @@ Stories: [Sussel Topper's three marriages](../stories/sussel.md), [The innkeeper
 Also Wiktor  
 Died probably by August 1887
 
-Wigdor lived in the villages east of Dąbrowa Tarnowska. [Dressel](../lineages/leah-1-ernest-topper.md#l17) was born at Smyków Wielki about 1863. The entries for her children place him at Róża and at Dąbie.
+Wigdor lived in the villages east of Dąbrowa Tarnowska. [Dressel](../lineages/leah-1-ernest-topper.md#l17) was born at Smyków Wielki about 1863. Her wedding entry of 1918 calls her parents merchants there. The entries for her children place him at Róża and at Dąbie.
 
-At Dąbie the register of 1887 calls him a propinator. That was the man who held the right to sell drink. The right belonged to the landowner, who leased it out, often to a Jewish tavern keeper. The same entry gives his name to a newborn grandson, so by custom he had already died.
+Dąbie lay on the main road from Dębica to the Vistula. There the register of 1887 calls him a propinator. That was the man who held the right to sell drink. The right belonged to the landowner, who leased it out, often to a Jewish tavern keeper. The same entry gives his name to a newborn grandson, so by custom he had already died.
 
 He may have been married before. Golde Herz, the wife of a Wigdor Herz of Jastrząbka, died in Tarnów in September 1852, aged 20. Her entry calls her husband a peddler who went round the villages.
 
@@ -571,9 +591,9 @@ Brothers, sisters and others:
 - Golde Herz, about 1832 to 1 Sep 1852: possibly his first wife
 - Ryfka Herz Stein, born in the 1850s, died 15 Aug 1924: daughter with [Blima](../lineages/leah-1-ernest-topper.md#l35)
 
-**How sure is this?** Named in a record. A record or published source names him as the father of Dressel Herz. His parents aren't known. The Jewish registers of Radomyśl Wielki may cover Róża and Jastrząbka, but none turned up in the archive's search.
+**How sure is this?** Named in a record. A record or published source names him as the father of Dressel Herz. Who were his parents? The Jewish registers of Radomyśl Wielki may have covered Dąbie and Róża, but no list found has any. The landowner's leases for the tavern at Dąbie could name him, if they survive.
 
-<details><summary>7 sources</summary>
+<details><summary>11 sources</summary>
 
 - [Dąbrowa Tarnowska · Jewish marriages, 1918](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19202379). No. 4, on 12 June: Sischa Töpfer and Dresla Herz. It names both sets of parents and calls them merchants. The groom's mother has a maiden name, Daum. The bride's mother has none. Scan 10. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Szczucin · births of Dressel's children, 1883 to 1896](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845516). The entries place her parents at Róża in 1883, 1892 and 1896 and at Dąbie in 1884, 1886, 1887 and 1890. The link opens the volume for 1883 to 1886. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -582,10 +602,14 @@ Brothers, sisters and others:
 - [Tarnów · Jewish deaths, 1852](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30390013). No. 322 is Golde Herz, 20, wife of Wigdor Herz of Jastrząbka, a village peddler. She died on 1 September. Scan 82. State Archive in Kraków, Tarnów branch. Free to view.
 - [JRI-Poland · Szczucin and Dąbrowa Tarnowska records](https://jri-poland.org/). Birth, marriage and death indexes from the State Archives in Tarnów. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
 - [Szczucin · Jewish births, 1887](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845517). Wigdor, at house 66. His mother's father is given as Wigdor Herz of Dąbie, propinator. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Dictionary of Polish places · Smyków Wielki, 1889](https://archive.org/details/slownik-10). The same work, volume X, page 926. 105 houses and 564 people, 32 of them Jews. The two Smyków villages together are said to border on Żdżary and Radgoszcz in the north. In Polish, free to read.
+- [Dictionary of Polish places · Dąbie, 1880](https://archive.org/details/slownik-1). The same work, volume I, page 918. 171 houses and 989 people, on the main road from Dębica to the Vistula. In Polish, free to read.
+- [Dictionary of Polish places · Radgoszcz and Róża, 1888](https://archive.org/details/slownik-9). The same work, volume IX, pages 381 and 850. Radgoszcz had 3,166 people, 363 of them Jews. Róża had 1,587, 85 of them Jews. It borders on Dąbie, and its manor belonged to P. Horodyński. In Polish, free to read.
+- [Routes to Roots Foundation · which Jewish registers survive](https://www.rtrfoundation.org/search.php). A list of what is left in archives and town halls. Dąbrowa Tarnowska has deaths and marriages only from 1915 on. For Radomyśl Wielki it has no births, marriages or deaths.
 
 </details>
 
-Stories: [Sussel Topper's three marriages](../stories/sussel.md), [What they did for a living in Galicia](../stories/trades.md), [The innkeeper's widow](../stories/innkeepers-widow.md)
+Stories: [Sussel Topper's three marriages](../stories/sussel.md), [What they did for a living in Galicia](../stories/trades.md), [The innkeeper's widow](../stories/innkeepers-widow.md), [The inn at Żdżary](../stories/zdzary-inn.md)
 
 <a id="l35"></a>
 ### L35 · Blima Herz
@@ -670,13 +694,14 @@ She died in August 1896, a year and a half after her son [Moses](../lineages/lea
 
 Brothers, sisters and others:
 
-- Malke Salz, born 4 Mar 1833: sister
+- Malke Salz, 4 Mar 1833 to probably 5 Aug 1834: sister
 - Aron Salz, born 6 Jun 1839: brother, a tailor in Tarnów
 - Rachel Salz, about 1843 to 18 May 1852: sister
+- Chaia Salz, born 18 Apr 1844: sister
 
 **How sure is this?** Named in a record. A record or published source names her as the mother of Moses Leisten. Her own birth entry hasn't been found.
 
-<details><summary>9 sources</summary>
+<details><summary>11 sources</summary>
 
 - [Tarnów · Jewish marriages, March 1881](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832173). No. 20: Isak Leisten, cap maker, 45, son of Abraham, servant of the congregation, and Marjem Blume, 44, daughter of Abraham Salz, tailor. No. 15 is her brother Aron, a tailor. Scans 31 and 32. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Tarnów · Jewish deaths, 1852 and 1853](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30390013). No. 197 of 1852 is Rachel Salz, 9, a tailor's daughter. No. 277 of 1853 is her father Abraham, 48, tailor, husband of Sara and father of two children. Scans 72 and 115. State Archive in Kraków, Tarnów branch. Free to view.
@@ -687,6 +712,8 @@ Brothers, sisters and others:
 - [Diaspora of the Leisten Family from Tarnów, chapter 3](https://docplayer.net/50843639-diaspora-of-the-leisten-family-from-tarnow.html). Family history posted online. Read here only as search excerpts. The Tarnów registers correct it on one point: Reisel was born a Lubasch.
 - [Tarnów · Jewish deaths, 1896 and 1898](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832200). Marjem Blume Leisten, no. 181 of 1896, and Isak Leisten, no. 127 of 1898. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Tarnów · Jewish births, 1896](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832125). Sabina, no. 187, the first of five children of the other couple. The mother is a daughter of Isak Leisten, cap maker. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Tarnów · Jewish deaths, August 1834](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389957). Malke Salz, a year and a half old, died on the 5th at house 5 in Grabówka. No parents are named. Scan 27, right page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish births, April 1844](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389879). No. 4423 is Chaia, daughter of Abraham and Sara Salz, born on the 18th at house 20. Scan 51, left page. State Archive in Kraków, Tarnów branch. Free to view.
 
 </details>
 
@@ -701,7 +728,7 @@ Died 3 March 1891 in Tarnów, Galicia
 
 Naftali was a glazier, like his father [Samuel](../lineages/leah-1-ernest-topper.md#l76). So were his brothers Abraham Mendel and Anschel, which makes at least five glaziers in three generations. He and [Małka](../lineages/leah-1-ernest-topper.md#l39) lived at house 99 in Tarnów and had at least five children there between 1849 and 1859.
 
-His wife Ester died at house 99 on 21 January 1890, aged 65. She may have been a second wife, or Małka under a double name.
+His wife died at house 99 on 21 January 1890, aged 65. The register calls her Ester. She was probably Małka under a double name. Małka was most likely still living five years earlier, and no other death or wedding has been found.
 
 He died at nine in the evening on 3 March 1891, a widower of 62. His daughter [Reisel](../lineages/leah-1-ernest-topper.md#l19) was in Newark, and her daughter [Amalie](../lineages/leah-1-ernest-topper.md#l9) was born nineteen days later.
 
@@ -710,13 +737,16 @@ He died at nine in the evening on 3 March 1891, a widower of 62. His daughter [R
 
 Brothers, sisters and others:
 
-- Ester Lubasch, about 1825 to 21 Jan 1890: wife. She may have been Małka
+- Ester Lubasch, about 1825 to 21 Jan 1890: wife. She was probably Małka under a double name
+- Mayer Lubasch, 1853 to 1926: son, a dealer in small wares
+- Taube Lubasch Menasche, 1854 to 1913: daughter
+- Salomon Jakob Lubasch, 15 Jan 1857 to 21 Feb 1895: son, a cloth merchant in Tarnów
 - Abraham Mendel Lubasch, about 1833 to 6 Jun 1879: brother, glazier
 - Anschel Lubasch, born 6 Jan 1838: brother, glazier
 
-**How sure is this?** Named in a record. A record or published source names him as the father of Reisel Lubasch.
+**How sure is this?** Named in a record. A record or published source names him as the father of Reisel Lubasch. Was Ester really Małka? She may instead have been a second wife. A gravestone in Tarnów could settle it.
 
-<details><summary>9 sources</summary>
+<details><summary>12 sources</summary>
 
 - [Tarnów · Jewish deaths, January 1890](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199). No. 13 is Ester Lubasz, 65, wife of the glazier Naftali Lubasz, at house 99. She died on the 21st. Scan 114. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Tarnów · Jewish deaths, June 1879](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832197). No. 141 is Abraham Mendel Lubasz, glazier, 46, son of the glazier Samuel and Chane. Scan 147. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -727,30 +757,38 @@ Brothers, sisters and others:
 - [JRI-Poland · Tarnów records](https://jri-poland.org/). Indexes of Jewish births, marriages and deaths, 1808 to 1930. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
 - [Tarnów · Jewish deaths, 1891](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199). No. 40 is Abraham Leisten and no. 44 is Naftali Lubasch. Each entry names the dead man's parents. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Tarnów · Jewish births, 1886](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832218). Markus Samuel, no. 93. His father is a hatter, his mother's father a glazier. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Kraków · Jewish marriages, December 1884](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719797). No. 110, on 30 December: Salomon Jakob Lubasch of Tarnów, a merchant's assistant, 28, and Rebeka Fischlowitz of Kraków, a private teacher's daughter. His parents are Naftali, a glazier in Tarnów, and Małka, born Siebzehner. In other entries this clerk marks parents who were dead. He doesn't here. Page 37, scan 39. State Archive in Kraków. In Polish, free to view.
+- [Kraków · the papers for Salomon Jakob Lubasch's wedding, 1884](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719919). Scan 3 is a certificate of the rabbinate of Tarnów, dated 8 December. The marriage had been read out in the synagogue on 22 and 29 November and 6 December. It calls his mother Małka, born Siebzehner. Scan 5 is a copy of his birth record: 15 January 1857, house 99, son of Naftali and Malke. State Archive in Kraków. In Polish, free to view.
+- [Tarnów · Jewish deaths, February 1895](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199). No. 48 is Salomon Jakob Lubasz, cloth merchant, 38, married, son of the glazier Naftali Lubasz and Małka. He died on the 21st. Scan 384. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 
 </details>
 
-Stories: [Two deaths in Tarnów, a birth in Newark](../stories/march-1891.md), [What they did for a living in Galicia](../stories/trades.md), [Three cousins named Izak](../stories/izaks.md), [Three weddings on one page](../stories/wedding-page.md)
+Stories: [Two deaths in Tarnów, a birth in Newark](../stories/march-1891.md), [What they did for a living in Galicia](../stories/trades.md), [Three cousins named Izak](../stories/izaks.md), [Three weddings on one page](../stories/wedding-page.md), [The papers that stayed in Kraków](../stories/krakow-papers.md)
 
 <a id="l39"></a>
-### L39 · Małka Hirsz
+### L39 · Małka Siebzehner or Hirsz
 
 **Mother of Reisel Lubasch**  
-Also Malka or Malke Lubasch  
+Also Malka or Malke Lubasch. Probably the Ester Lubasch who died in 1890  
 Died by 21 January 1890
 
-Małka's maiden name was Hirsz, also spelled Hirsch. It comes from the civil wedding entries of two of her children, Taube and Mayer, both made on 5 September 1887. She and [Naftali](../lineages/leah-1-ernest-topper.md#l38) lived at house 99 in Tarnów and had at least five children there between 1849 and 1859.
+Małka was the wife of [Naftali](../lineages/leah-1-ernest-topper.md#l38), the glazier. They lived at house 99 in Tarnów and had at least five children there between 1849 and 1859.
 
-She had died by 21 January 1890. After that three granddaughters were given her name in its newer form, Amalia. [Amalie](../lineages/leah-1-ernest-topper.md#l9), who was Malla at home, was born in Newark in 1891. Taube and Mayer had an Amalia each in Tarnów, in 1893 and 1897.
+Two family names are on record for her. When her son Salomon Jakob married in Kraków in December 1884, [the papers from Tarnów](../stories/krakow-papers.md) said she was born Siebzehner. When Taube and Mayer married in Tarnów on 5 September 1887, the clerk wrote Hirsz. Nobody can say yet which is right, and both may be. Many Jewish parents in Galicia were married only by the rabbi, and a child could be written down under the father's name one time and the mother's the next.
+
+She was most likely still living on 30 December 1884. The clerk in Kraków noted it when a parent was dead, and he wrote nothing of the kind about her. She had died by 21 January 1890. After that three granddaughters were given her name in its newer form, Amalia. [Amalie](../lineages/leah-1-ernest-topper.md#l9), who was Malla at home, was born in Newark in 1891. Taube and Mayer had an Amalia each in Tarnów, in 1893 and 1897.
+
+- **Lived:** House 99, Tarnów
 
 Brothers, sisters and others:
 
-- Taube Lubasch Menasche, 1854 to 1913: daughter
 - Mayer Lubasch, 1853 to 1926: son, a dealer in small wares
+- Taube Lubasch Menasche, 1854 to 1913: daughter
+- Salomon Jakob Lubasch, 15 Jan 1857 to 21 Feb 1895: son. He was a merchant's assistant in 1884 and later a cloth merchant. He married Rebeka Fischlowitz in Kraków on 30 December 1884
 
-**How sure is this?** Named in a record. A record or published source names her as the mother of Reisel Lubasch. Her parents aren't known, and no death entry for a Małka Lubasch has been found. Ester, the wife of Naftali who died on 21 January 1890 aged 65, may be Małka herself under a double name.
+**How sure is this?** Named in a record. A record or published source names her as the mother of Reisel Lubasch. Who were her parents? No Siebzehner is in the index of Tarnów births for 1817 to 1830, so she may have come from another town. A family called Hirsch lived in the same house 99 in December 1840. Ester, the wife of Naftali who died at house 99 on 21 January 1890 aged 65, was probably Małka herself under a double name, but a second wife isn't ruled out.
 
-<details><summary>7 sources</summary>
+<details><summary>13 sources</summary>
 
 - [Tarnów · Jewish marriages, September 1887](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832173). Nos. 72 to 74, one under the other: Sara Leisten and Józef Müller on 3 September, then Taube Lubasz and Mayer Lubasz, both on 5 September. The last two give their mother's maiden name, Hirsz. Scan 122. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [Tarnów · Jewish deaths, January 1890](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199). No. 13 is Ester Lubasz, 65, wife of the glazier Naftali Lubasz, at house 99. She died on the 21st. Scan 114. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -759,10 +797,16 @@ Brothers, sisters and others:
 - [Tarnów · Jewish deaths, November 1913](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832216). No. 193 is Tauba Menasche, a widow of 58, Reisel's sister. She died on the 14th. Scan 37. State Archive in Kraków, Tarnów branch. In Polish, free to view.
 - [JRI-Poland · Tarnów records](https://jri-poland.org/). Indexes of Jewish births, marriages and deaths, 1808 to 1930. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
 - [Tarnów · Jewish deaths, 1891](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199). No. 40 is Abraham Leisten and no. 44 is Naftali Lubasch. Each entry names the dead man's parents. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Kraków · Jewish marriages, December 1884](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719797). No. 110, on 30 December: Salomon Jakob Lubasch of Tarnów, a merchant's assistant, 28, and Rebeka Fischlowitz of Kraków, a private teacher's daughter. His parents are Naftali, a glazier in Tarnów, and Małka, born Siebzehner. In other entries this clerk marks parents who were dead. He doesn't here. Page 37, scan 39. State Archive in Kraków. In Polish, free to view.
+- [Kraków · the papers for Salomon Jakob Lubasch's wedding, 1884](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719919). Scan 3 is a certificate of the rabbinate of Tarnów, dated 8 December. The marriage had been read out in the synagogue on 22 and 29 November and 6 December. It calls his mother Małka, born Siebzehner. Scan 5 is a copy of his birth record: 15 January 1857, house 99, son of Naftali and Malke. State Archive in Kraków. In Polish, free to view.
+- [Tarnów · Jewish marriages, the German copy, 1877 to 1898](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832175). A second copy of the wedding book. For nos. 73 and 74 of 1887 it gives the mother's name as Malka Hirsch. Scan 114. For Aron Salz, no. 15 of 1881, it has only Sara Salz, with no maiden name. Scan 24. State Archive in Kraków, Tarnów branch. In German, free to view.
+- [Tarnów · Jewish deaths, February 1895](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199). No. 48 is Salomon Jakob Lubasz, cloth merchant, 38, married, son of the glazier Naftali Lubasz and Małka. He died on the 21st. Scan 384. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Tarnów · the register's own index of births, 1808 to 1849](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389893). The letter S was read for the years 1817 to 1830. It has no Siebzehner. Scans 51 and 52. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish births, December 1840](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389879). No. 3854 is Abram, son of Mottel and Scheine Hirsch, born on the 28th at house 99, where Naftali and Małka Lubasch lived later. Scan 28. State Archive in Kraków, Tarnów branch. Free to view.
 
 </details>
 
-Stories: [Three cousins named Izak](../stories/izaks.md), [Three weddings on one page](../stories/wedding-page.md)
+Stories: [Three cousins named Izak](../stories/izaks.md), [Three weddings on one page](../stories/wedding-page.md), [The papers that stayed in Kraków](../stories/krakow-papers.md)
 
 ## Leah’s 4× great-grandparents
 
@@ -848,23 +892,27 @@ Stories: [What they did for a living in Galicia](../stories/trades.md), [House 2
 Born about 1805 in Tarnów, Galicia  
 Died 10 May 1853 in Tarnów, Galicia
 
-Abraham was a tailor, born in Tarnów. In 1833 he and [Sara](../lineages/leah-1-ernest-topper.md#l75) lived at house 120 in Grabówka, a suburb of the town, and a daughter, Malke, was born there that March. A son, Aron, came in June 1839. In May 1852 they lost another daughter, Rachel, who was nine.
+Abraham was a tailor, born in Tarnów. In 1833 he and [Sara](../lineages/leah-1-ernest-topper.md#l75) lived at house 120 in Grabówka, a suburb of the town, and a daughter, Malke, was born there that March. A little Malke Salz died in Grabówka in August 1834, and she was almost surely theirs. A son, Aron, came in June 1839 and a daughter, Chaia, in April 1844. In May 1852 they lost another daughter, Rachel, who was nine.
 
 Abraham died a year later, on 10 May 1853, aged 48. The register says he left two children. They were almost certainly Aron, who became a tailor too, and [Marjem Blume](../lineages/leah-1-ernest-topper.md#l37).
 
+His parents were probably the tailor [Chyl Salz](../lineages/leah-1-ernest-topper.md#l148) and his wife [Matla](../lineages/leah-1-ernest-topper.md#l149). The woman who was most likely Matla died in February 1847 at house 121 in Grabówka, next door to where Abraham and Sara had lived in 1833. Seven weeks later a small boy named Mendel Salz died at number 120. So there were Salzes in both houses that winter.
+
 - **Work:** Tailor
-- **Lived:** House 120 in Grabówka in 1833. In the town, house 102 in 1839 and house 100 in 1852
+- **Lived:** Grabówka: house 120 in 1833, probably house 5 in 1834. In the town: house 102 in 1839, house 20 in 1844 and house 100 in 1852
 
 Brothers, sisters and others:
 
+- Malke Salz, 4 Mar 1833 to probably 5 Aug 1834: daughter
 - Aron Salz, born 6 Jun 1839: son, a tailor
 - Rachel Salz, about 1843 to 18 May 1852: daughter
+- Chaia Salz, born 18 Apr 1844: daughter
 - Daniel Salz, about 1811 to 1 Oct 1883: probably a brother. He was a tailor
 - Jakob Salz, about 1799 to 8 Jan 1854: perhaps a brother. He was a tailor and the beadle of a synagogue
 
-**How sure is this?** Named in a record. A record or published source names him as the father of Marjem Blume Salz. No record found names his parents. Daniel Salz, a tailor who died in 1883, was the son of a tailor named Chyl, or Jechiel, Salz and his wife Matla. They are probably Abraham's parents too, but no record says so. A Mattel Salz, most likely the same Matla, died at 80 in 1847 at house 121 in Grabówka, next door to where Abraham had lived.
+**How sure is this?** Named in a record. A record or published source names him as the father of Marjem Blume Salz. Were Chyl and Matla really his parents? No record found names them. The link is worked out from the trade, the two houses and the family names. And what became of Chaia? If Aron and Marjem Blume were the two children he left, she had died before him.
 
-<details><summary>9 sources</summary>
+<details><summary>13 sources</summary>
 
 - [Tarnów · Jewish deaths, 1852 and 1853](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30390013). No. 197 of 1852 is Rachel Salz, 9, a tailor's daughter. No. 277 of 1853 is her father Abraham, 48, tailor, husband of Sara and father of two children. Scans 72 and 115. State Archive in Kraków, Tarnów branch. Free to view.
 - [Tarnów · Jewish marriages, March 1881](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832173). No. 20: Isak Leisten, cap maker, 45, son of Abraham, servant of the congregation, and Marjem Blume, 44, daughter of Abraham Salz, tailor. No. 15 is her brother Aron, a tailor. Scans 31 and 32. State Archive in Kraków, Tarnów branch. In Polish, free to view.
@@ -875,6 +923,10 @@ Brothers, sisters and others:
 - [Tarnów · Jewish deaths, 1854 and 1855](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30390013). No. 144 of 1854 is Jakob Salz, 55, beadle. The entry for his widow calls him a tailor too. Scans 142 and 182. State Archive in Kraków, Tarnów branch. Free to view.
 - [JRI-Poland · Tarnów records](https://jri-poland.org/). Indexes of Jewish births, marriages and deaths, 1808 to 1930. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
 - [Tarnów · Jewish deaths, 1896 and 1898](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832200). Marjem Blume Leisten, no. 181 of 1896, and Isak Leisten, no. 127 of 1898. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Tarnów · Jewish deaths, August 1834](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389957). Malke Salz, a year and a half old, died on the 5th at house 5 in Grabówka. No parents are named. Scan 27, right page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish births, April 1844](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389879). No. 4423 is Chaia, daughter of Abraham and Sara Salz, born on the 18th at house 20. Scan 51, left page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish deaths, November 1810](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389914). Jechyel Salz died on the 20th, aged 54, at house 114. No trade and no wife are given. Scan 21, right page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish deaths, March 1847](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389995). Mendel Salz, a year and a half old, died on the 28th at house 120 in Grabówka. No parents are named. Scan 37, right page. State Archive in Kraków, Tarnów branch. Free to view.
 
 </details>
 
@@ -891,9 +943,16 @@ A year later her daughter [Marjem Blume](../lineages/leah-1-ernest-topper.md#l37
 
 - **Lived:** Grabówka, a suburb of Tarnów, in 1833 and 1869
 
-**How sure is this?** Named in a record. A record or published source names her as the mother of Marjem Blume Salz. Her maiden name isn't known.
+Brothers, sisters and others:
 
-<details><summary>7 sources</summary>
+- Malke Salz, 4 Mar 1833 to probably 5 Aug 1834: daughter
+- Aron Salz, born 6 Jun 1839: son, a tailor
+- Rachel Salz, about 1843 to 18 May 1852: daughter
+- Chaia Salz, born 18 Apr 1844: daughter
+
+**How sure is this?** Named in a record. A record or published source names her as the mother of Marjem Blume Salz. What was her maiden name? When her son Aron married in 1881, the German copy of the register called her only Sara Salz.
+
+<details><summary>10 sources</summary>
 
 - [Tarnów · Jewish deaths, 1869](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832194). No. 218 is Sara Salz, 63, widow of Abraham, at house 116 in Grabówka. She died on 3 September. Scan 266. State Archive in Kraków, Tarnów branch. Free to view.
 - [Tarnów · Jewish births, March 1833](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389873). No. 2418 is Malke, daughter of Abraham and Sara Salz, at house 120 in Grabówka. Scan 146. State Archive in Kraków, Tarnów branch. Free to view.
@@ -902,6 +961,9 @@ A year later her daughter [Marjem Blume](../lineages/leah-1-ernest-topper.md#l37
 - U.S. Holocaust Memorial Museum · a second interview. How the news that they were alive reached America in 1945, and how a cousin in the American army came to see them.
 - [JRI-Poland · Tarnów records](https://jri-poland.org/). Indexes of Jewish births, marriages and deaths, 1808 to 1930. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
 - [Tarnów · Jewish deaths, 1896 and 1898](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832200). Marjem Blume Leisten, no. 181 of 1896, and Isak Leisten, no. 127 of 1898. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Tarnów · Jewish deaths, August 1834](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389957). Malke Salz, a year and a half old, died on the 5th at house 5 in Grabówka. No parents are named. Scan 27, right page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish births, April 1844](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389879). No. 4423 is Chaia, daughter of Abraham and Sara Salz, born on the 18th at house 20. Scan 51, left page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish marriages, the German copy, 1877 to 1898](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832175). A second copy of the wedding book. For nos. 73 and 74 of 1887 it gives the mother's name as Malka Hirsch. Scan 114. For Aron Salz, no. 15 of 1881, it has only Sara Salz, with no maiden name. Scan 24. State Archive in Kraków, Tarnów branch. In German, free to view.
 
 </details>
 
@@ -1073,6 +1135,68 @@ Sara is named in her daughter [Rifke's](../lineages/leah-1-ernest-topper.md#l73)
 </details>
 
 Stories: [House 211](../stories/house-211.md)
+
+<a id="l148"></a>
+### L148 · Chyl Salz
+
+**Father of Abraham Salz**  
+Also Jechiel or Jechyel Salz  
+Born probably about 1756  
+Died probably 20 November 1810 in Tarnów, Galicia
+
+Chyl was probably the father of [Abraham](../lineages/leah-1-ernest-topper.md#l74). They were both tailors in Tarnów. So was his son Daniel, whose death entry of 1883 names Chyl and his wife [Matla](../lineages/leah-1-ernest-topper.md#l149).
+
+He was probably the Jechyel Salz who died at house 114 on 20 November 1810, aged 54. Chyl is a short form of Jechiel.
+
+- **Work:** Tailor
+- **Lived:** Tarnów, probably house 114
+
+Brothers, sisters and others:
+
+- Daniel Salz, about 1811 to 1 Oct 1883: son, a tailor in Tarnów
+
+**How sure is this?** Worked out from records. No single record names him as the father of Abraham Salz, but several records point that way. Was Abraham his son? No record found says so, and no boy called Chyl has been found among Abraham's descendants. The link is worked out from the trade, two houses side by side and the family names. The entry of 1810 gives no trade and no wife, and Daniel would have been born within months of that death.
+
+<details><summary>4 sources</summary>
+
+- [Tarnów · Jewish deaths, October 1883](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832198). No. 202 is Daniel Salz, tailor, 72, son of the tailor Chyl Salz and Matla. Scan 167. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Tarnów · Jewish deaths, November 1810](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389914). Jechyel Salz died on the 20th, aged 54, at house 114. No trade and no wife are given. Scan 21, right page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish marriages, March 1881](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832173). No. 20: Isak Leisten, cap maker, 45, son of Abraham, servant of the congregation, and Marjem Blume, 44, daughter of Abraham Salz, tailor. No. 15 is her brother Aron, a tailor. Scans 31 and 32. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [JRI-Poland · Tarnów records](https://jri-poland.org/). Indexes of Jewish births, marriages and deaths, 1808 to 1930. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
+
+</details>
+
+<a id="l149"></a>
+### L149 · Matla Salz
+
+**Mother of Abraham Salz**  
+Also Mattel Salz  
+Born probably about 1767  
+Died probably 8 February 1847 in Tarnów, Galicia
+
+Matla was the wife of the tailor [Chyl Salz](../lineages/leah-1-ernest-topper.md#l148) and the mother of Daniel, a tailor too. She was probably also the mother of [Abraham](../lineages/leah-1-ernest-topper.md#l74).
+
+She was most likely the Mattel Salz who died at 80 at house 121 in Grabówka, a suburb of Tarnów, on 8 February 1847. Abraham and [Sara](../lineages/leah-1-ernest-topper.md#l75) had had a daughter next door, at number 120, in 1833.
+
+Daniel called a daughter Rywka Matel in 1849, two years after the old woman died. Abraham's daughter [Marjem Blume](../lineages/leah-1-ernest-topper.md#l37) called her first girl Chana Matel in 1858.
+
+- **Lived:** Probably house 121 in Grabówka, Tarnów
+
+Brothers, sisters and others:
+
+- Daniel Salz, about 1811 to 1 Oct 1883: son, a tailor in Tarnów
+
+**How sure is this?** Worked out from records. No single record names her as the mother of Abraham Salz, but several records point that way. Was Abraham her son? No record found says so, and the name Matel could also have come from Sara's side of the family. The death entry of 1847 names no relatives. If the ages are right, she was about 44 when Daniel was born. Her maiden name isn't known.
+
+<details><summary>5 sources</summary>
+
+- [Tarnów · Jewish deaths, October 1883](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832198). No. 202 is Daniel Salz, tailor, 72, son of the tailor Chyl Salz and Matla. Scan 167. State Archive in Kraków, Tarnów branch. In Polish, free to view.
+- [Tarnów · Jewish deaths, February 1847](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389995). Mattel Salz died on 8 February, aged 80, at house 121 in Grabówka. Scan 32. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish deaths, March 1847](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389995). Mendel Salz, a year and a half old, died on the 28th at house 120 in Grabówka. No parents are named. Scan 37, right page. State Archive in Kraków, Tarnów branch. Free to view.
+- [Tarnów · Jewish births, March 1833](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30389873). No. 2418 is Malke, daughter of Abraham and Sara Salz, at house 120 in Grabówka. Scan 146. State Archive in Kraków, Tarnów branch. Free to view.
+- [JRI-Poland · Tarnów records](https://jri-poland.org/). Indexes of Jewish births, marriages and deaths, 1808 to 1930. Certain genealogical information set forth herein is based upon research performed on the website of Jewish Records Indexing-Poland, Inc. (www.jri-poland.org).
+
+</details>
 
 <a id="l152"></a>
 ### L152 · Naftaly Lubasch

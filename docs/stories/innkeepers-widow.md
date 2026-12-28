@@ -2,7 +2,7 @@
 
 *When Izak Topfer died, his wife kept the village tavern going.*
 
-[Izak Topfer](../lineages/leah-1-ernest-topper.md#l32) kept the tavern at Żdżary, a village near Dąbrowa Tarnowska in Galicia. In 1884 a clerk had put him and his wife down as laborers. But when a granddaughter was born in July 1889, the register says more. Izak is a former innkeeper, and dead. His widow is the innkeeper.
+[Izak Topfer](../lineages/leah-1-ernest-topper.md#l32) kept [the tavern at Żdżary](../stories/zdzary-inn.md), a village near Dąbrowa Tarnowska in Galicia. In 1884 a clerk had put him and his wife down as laborers. But when a granddaughter was born in July 1889, the register says more. Izak is a former innkeeper, and dead. His widow is the innkeeper.
 
 The clerks call her Ewa, or Chawe. The wedding entry of her son [Sussel](../lineages/leah-1-ernest-topper.md#l16), from 1918, calls his mother [Chana Daum](../lineages/leah-1-ernest-topper.md#l33). It was probably one woman with two names. But Izak may have married twice.
 

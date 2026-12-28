@@ -65,7 +65,7 @@ The records of her parents' deaths and marriages name all four of her grandparen
 - [Wedding of Louis Friedman and Lena Weinstein, the Bronx, 3 July 1924](https://www.familysearch.org/ark:/61903/1:1:Q2CJ-BMQT). His parents are Max and Mary. Hers are Naithan Weinstein and Bessie Lifschetz.
 - [Draft card of Max Weinstein, the Bronx, April 1942](https://www.ancestry.com/imageviewer/collections/1002/images/2wwii_2251805-0205?pId=7169848). Born on 15 May 1885 in Pinsk.
 - [Draft card of Louis Weinstein, Manhattan, April 1942](https://www.ancestry.com/imageviewer/collections/1002/images/NY-2369038-2692?pId=1549681). Born on 12 April 1889 in Pinsk. He had his own business, the Salona Hat Company, at 119 West 23rd Street.
-- [Birth of Feyga Lifshits, Karolin, 15 March 1861](https://www.ancestry.com/search/collections/1476/records/31554). JewishGen's index of the town's Jewish birth register, on Ancestry. Daughter of Shaya and Enta.
+- [Birth of Feyga Lifshits, Karolin, 22 March 1861](https://www.ancestry.com/search/collections/1476/records/31554). JewishGen's index of the town's Jewish birth register, on Ancestry. Daughter of Shaya and Enta. The index gives 3 March by the old calendar, but on the original page that is the day of the girl above. This entry says 10 March.
 - [The same birth in FamilySearch's index](https://www.familysearch.org/ark:/61903/1:1:6VPY-NSVG). In Russian. It names the baby's grandfathers too. Shaya is the son of Shlyoma, and Yente is the daughter of Mikhel.
 
 ---

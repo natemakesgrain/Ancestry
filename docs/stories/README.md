@@ -1,11 +1,12 @@
 # Stories
 
-139 true stories from the records. The page has them too, with every name linked.
+160 true stories from the records. The page has them too, with every name linked.
 
 ## David's Tennessee family
 
 - [Did Terry Jones have Cherokee ancestors?](cherokee.md). His great-great-grandmother swore that he did. So did her sisters. The government turned them all down in 1909. Here is what both sides said.
 - [One small church](one-church.md). Nine of David's ancestors had their funerals at Laurel Branch, and all nine lie in the same graveyard.
+- ["They did just right"](just-right.md). In March 1892 a Knoxville paper told how Oliver White and Julia McKamey got married, although her father was against it.
 - [Beside Draper's Meadow](drapers-meadow.md). In 1754 a Martin Loy bought land close to where Virginia Tech is now. The next summer the settlement there was raided.
 - [The barrel maker and the governor](barrel-maker.md). Daniel Foust made barrels and chairs near Clinton, Tennessee. We know how tall he was because he once went to prison.
 - [The town under the lake](loyston.md). Loyston, Tennessee, was named for a John Loy. Since 1936 it has been at the bottom of Norris Lake.
@@ -13,15 +14,31 @@
 - [What the mine disasters did to the family](coal-creek.md). Three young men from one circle died in a single morning in 1902. A daughter was born that December and given her father's name.
 - [The census page that tied Briceville together](briceville-1950.md). How a list of neighbors showed who Spencer Williams's parents were.
 - [The list from Coal Creek](relief-list.md). Twelve days after the Fraterville mine blew up, somebody wrote down who had been left with nothing.
+- [Maggie and the coal company](maggie-in-court.md). Frank Pitman was killed at Fraterville in May 1902. The next March his widow's case against the coal company was due in court. Their baby was twelve weeks old.
 - [Who was Joe's mother?](joe-williams.md). Joe Williams grew up in his uncle's house in Briceville, and no record said whose child he was. The answer had been in the family all along.
 - [The soldier from Morgan County](soldier-morgan.md). Tennessee went with the Confederacy. Joe Williams's grandfather went to Kentucky and joined the other side.
+- [Thirty dollars a month](thirty-dollars.md). In December 1904 Susan Williams asked for a pension as a soldier's widow. She drew it for the rest of her life.
 - [The uncle who took him in](charley.md). Charley Williams dug coal, never had much, and raised his nephew Joe.
+- [The still in Heaven Hollow](heaven-hollow.md). Charlie Brown was a coal miner who became a deputy sheriff. In 1957 and 1958 he went after moonshine.
 - [Three people who had to prove they were born](born-papers.md). In the 1940s three of David's great-great-grandparents went to a clerk in Clinton with witnesses and a Bible.
 - [The quarrel near Pless](pless.md). In August 1903 papers across the country said that one miner's wife had shot another near Briceville. The papers closest to the place tell it differently.
+- [One of the imprisoned miners](imprisoned-miners.md). In August 1892 Creed Odell was let out on bond at Coal Creek. He was very probably the father of Maggie O'Dell.
+- [Three boys in Hannah's house](hannahs-boys.md). In 1880 they lived with their old grandmother. Twenty-two years later the Fraterville mine exploded.
 - [Grave 2632](grave-2632.md). Ephraim Cooper went to war at 43. His widow had to prove that their children had been born.
+- [The first two days of August](first-august.md). In 1861 three men joined the Union army at Jacksboro. None of them lived to see the end of the war, and ten years later a boy very probably got the name of one of them.
+- [Three soldiers called James Smiddy](three-james.md). One county in Tennessee sent three men of the same name to the Union army. One of them was Mark Smiddy's father.
+- [Four Hutson houses](four-houses.md). In June 1860 a census taker wrote down four Hutson families, one after the other. The neighbors became family too.
+- [Two Harness brides in one autumn](two-brides.md). Nancy and Jane married six weeks apart in 1889. More than a hundred years later they had become one woman.
+- [One road in August 1870](one-road.md). One census taker went along it and wrote down families from both sides of David's Tennessee tree.
+- [Never far apart](never-apart.md). No single paper says that these people were one family. It shows in where they lived, from 1850 to 1900.
+- [The woman of a hundred and five](serelda.md). Serelda Brown's death certificate says that she was about 105. A census taker had met her when she was 16.
 - [The Heatherlys who stayed in Carter County](carter-heatherlys.md). Mary Heatherly left for Campbell County. Forty years later the family she came from was at war with its neighbors.
+- [A shilling a day](shilling-a-day.md). James Hutson was a Baptist preacher in Tennessee and baptized more than 600 people. At the last count he had a hundred descendants.
 - [Two old soldiers](two-soldiers.md). John Loy and Andrew Braden fought the same small war in the same few counties. Sixty years later only one of them could prove it.
+- [What John Bullock looked like](blue-eyes.md). The army wrote it down when he was 19. Some sixty years later his widow remembered it another way.
+- [The widow with six children](widow-six.md). A court list of 1834 counts them. Sixteen years later there were three Bullock houses in a row.
 - [The wedding that never came](widow-loy.md). In 1801 old John Holt was engaged to the widow Loy. He had eight grown children, and one of them had an idea.
+- [Eight dollars a month](eight-dollars.md). Elizabeth Bullock asked twice for a soldier's widow's pension. The second time two old brothers swore to her wedding.
 - [The ship that went to the wrong colony](wrong-colony.md). Michael Holt was 20 when he set out for Pennsylvania in 1717. First the captain went to debtors' prison, and then they landed in Virginia.
 
 ## David's Kentucky family
@@ -83,11 +100,15 @@
 - [Two deaths in Tarnów, a birth in Newark](march-1891.md). Three weeks in March 1891, on both sides of the Atlantic.
 - [Seventy-four years](seventy-four.md). Rebecca was 18 and J. D. was 19 when they married on Ludlow Street. They were very likely still married in 1949.
 - [The innkeeper's widow](innkeepers-widow.md). When Izak Topfer died, his wife kept the village tavern going.
+- [The inn at Żdżary](zdzary-inn.md). A village tavern that was already on record in 1536, and the people who sold drink there and nearby.
 - [Who stole the milk?](milk.md). A front-page mystery in Newark in 1910, and the family's grocer.
+- [Two tailors in Altoona](two-tailors.md). In 1910 one census taker wrote down two men with different surnames. They were very probably uncle and nephew.
+- [Mere Rivka's name](mere-rivka.md). She died in a Lithuanian town in 1883. A gravestone in Queens seems to have her name on it, turned around.
 - [From a peddler's round to a ledge of stone](stone-ledge.md). Myer Gruzinskie landed in 1886 and started out as a peddler. Fourteen years later he owned a quarry in Boston.
 - [The American boy of Keidan](american-boy.md). Bernard Richards came to Brooklyn, learned some English, and was taken home again. The whole town wanted to hear it.
 - [The grandfather who gave away his fare](gave-away-fare.md). Herz Yankel Sirk went to see his daughter off, and found himself far from home with 45 cents.
-- [Three weddings on one page](wedding-page.md). A page from a register of September 1887 gave back a lost name.
+- [Three weddings on one page](wedding-page.md). A page from a register of September 1887 has one of the two family names on record for Małka Lubasch.
+- [The papers that stayed in Kraków](krakow-papers.md). A sheet with a tax stamp, handed in for a wedding in 1884, gives Małka Lubasch a family name. Another clerk gave her a different one.
 - [What they did for a living in Galicia](trades.md). Glaziers, a cap maker, a butcher, a fish dealer and the man who kept the tavern.
 - [Twenty-three days to New York](voyage-1872.md). At 17, J. D. Eisenstein wrote a friend a long letter about leaving Poland. The friend kept it for 35 years.
 - [The father who kept leaving](kept-leaving.md). Wolf Eisenstein tried New York, San Francisco, London and the diamond fields. Then he sailed for Jerusalem.

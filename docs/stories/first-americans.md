@@ -10,7 +10,7 @@ Years marked "by" are the first time the family shows up in America.
 - **Sharp and Graves, behind the Loys:** From Germany on the Queen Elizabeth in 1738, Isaac Sharp. John Graves, a German who was in Pennsylvania by 1746, belongs here only if Philopena, the wife of Isaac Sharp's son, was his daughter.
 - **Holt, behind the Loys:** From Stetten in Württemberg to Virginia in 1717. Michael Holt. The last step to him is worked out, not recorded.
 - **McNeely, behind the Harnesses:** From County Antrim, by 1738. Robert McNeely.
-- **Not traced yet:** Williams, Pittman, O'Dell, Brown, White, McKamey, Jones, Disney, Leach, Smiddy, Hutson, Foust and Webb. Most were in Virginia or North Carolina before 1800, and most of those surnames are English, Scottish or Irish. [Daniel Foust](../lineages/david-1-terry-jones.md#d132) was born in North Carolina and married in Knox County, Tennessee, in 1808.
+- **Not traced yet:** Williams, Pittman, O'Dell, Bullock, Hatmaker, Brown, White, McKamey, Jones, Disney, Leach, Smiddy, Hutson, Foust and Webb. Most were in Virginia or the Carolinas before 1800, and most of those surnames are English, Scottish or Irish. [Daniel Foust](../lineages/david-1-terry-jones.md#d132) was born in North Carolina and married in Knox County, Tennessee, in 1808. John Bullock was born in Halifax County, Virginia, about 1795.
 
 ## The Kentucky side
 

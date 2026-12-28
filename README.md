@@ -1,6 +1,6 @@
 # Jones and Topper family history
 
-The ancestors of David Jones and Leah Topper, as far back as the records go: 3,142 people, 139 stories and 1,678 sources.
+The ancestors of David Jones and Leah Topper, as far back as the records go: 3,158 people, 160 stories and 1,953 sources.
 
 **Start with [index.html](index.html).** It is the whole family tree in one file. Tap a name to see what is known about that person, how we know it, and the stories they are in.
 

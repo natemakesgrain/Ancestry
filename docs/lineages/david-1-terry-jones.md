@@ -25,7 +25,7 @@ flowchart LR
   D16 --- D32
   D33["Sarah Jane Foust<br/><small>1857–1934</small>"]
   D16 --- D33
-  D34["John Hugh Disney<br/><small>1867–1898</small>"]
+  D34["John Hugh Disney<br/><small>1867 to about 1898</small>"]
   D17 --- D34
   D35["Hiley Loy<br/><small>1869–1905</small>"]
   D17 --- D35
@@ -64,7 +64,7 @@ The family has long asked whether Terry had Cherokee ancestors. The trail runs t
 
 </details>
 
-Stories: [Did Terry Jones have Cherokee ancestors?](../stories/cherokee.md), [One small church](../stories/one-church.md), [Beside Draper's Meadow](../stories/drapers-meadow.md), [The barrel maker and the governor](../stories/barrel-maker.md), [The town under the lake](../stories/loyston.md), [How Elizabeth Webb became an Aslinger](../stories/webb.md)
+Stories: [Did Terry Jones have Cherokee ancestors?](../stories/cherokee.md), [One small church](../stories/one-church.md), ["They did just right"](../stories/just-right.md), [Beside Draper's Meadow](../stories/drapers-meadow.md), [The barrel maker and the governor](../stories/barrel-maker.md), [The town under the lake](../stories/loyston.md), [How Elizabeth Webb became an Aslinger](../stories/webb.md)
 
 ## David’s great-grandparents
 
@@ -76,23 +76,29 @@ Also Eugene M. Jones
 Born 1 November 1923 in Briceville, Tennessee  
 Died 1 February 1998
 
-Eugene was born at Briceville, one of the sons of [William Calvin Jones](../lineages/david-1-terry-jones.md#d16) and [Martha Disney](../lineages/david-1-terry-jones.md#d17). In July 1941, when he was 17, he applied for a Social Security number and wrote down both their names.
+Eugene was born at Briceville, one of at least ten children of [William Calvin Jones](../lineages/david-1-terry-jones.md#d16) and [Martha Disney](../lineages/david-1-terry-jones.md#d17). In July 1941, when he was 17, he applied for a Social Security number and wrote down both their names.
 
-He was still living at Briceville in 1971. His brother Harvey married Irene Brown, a sister of [Violet Brown Williams](../lineages/david-2-williams.md#d11), so the Jones and Brown families were already joined a generation before [Terry](../lineages/david-1-terry-jones.md#d4) married into it.
+Two little brothers, William and Cleveland, had died before he was born. His eldest brother, Charles, died in Knoxville in August 1949, at 41.
+
+Eugene was still living at Briceville in 1971. His brother Harvey married Irene Brown, a sister of [Violet Brown Williams](../lineages/david-2-williams.md#d11), so the Jones and Brown families were already joined a generation before [Terry](../lineages/david-1-terry-jones.md#d4) married into it.
 
 His own notice calls him Eugene M. Jones and his wife's calls him Melvin Eugene. Both list the same children, so they are the same man.
 
 Brothers, sisters and others:
 
+- Edna Jones McCarter, born by 1910: sister, who lived in Knoxville
+- Charles John Jones, about 1908 to 10 Aug 1949: eldest brother
 - Lavetta Jones Andrews, 1910 to 2004: sister
 - Rosa Jones Long, 1913 to 1991: sister
+- William C. Jones, 12 Oct 1915 to 16 Sep 1918: brother
+- Charles Cleveland Jones, 1915 to 1916: brother, probably William's twin
 - Franklin Jones, 1921 to 2007: brother
 - Harvey Jones, 1925 to 2007: brother, married Irene Brown
 - James Jones, 1930 to 1996: brother
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Terry R. Jones.
 
-<details><summary>7 sources</summary>
+<details><summary>12 sources</summary>
 
 - [Social Security application of Eugene Jones, July 1941](https://www.familysearch.org/ark:/61903/1:1:6K7S-DDS2). Eugene Melvin Jones, born 1 November 1923 at Briceville, parents W. C. Jones and Martha J. Disney, died 1 February 1998.
 - [Clinton Courier-News, October 1955](https://www.familysearch.org/ark:/61903/3:1:3QHV-13RX-DZDP). Notice of William Calvin Jones, read in a machine transcript. It names his wife Martha and sons Franklin, Eugene and Harvey.
@@ -101,6 +107,11 @@ Brothers, sisters and others:
 - GenLookups · Anna B. Jones obituary. 26 Mar 1926–9 May 2008. Parents Woody White and Dora Braden. Names husband Melvin Eugene and son Terry.
 - GenLookups · Eugene M. Jones obituary. Died 1 Feb 1998, age 74. Anna Bea, Terry, Levetta Andrews, Frank, Harvey and Irene. Name order differs from T15.
 - [GeoCities family compilation · dat71](https://www.geocities.ws/Heartland/Plains/1174/dat71.html). Melvin Eugene Jones, son of William Calvin Jones and Martha Jane Disney, m. Annabee White. Gives 1971 for Martha.
+- [Knoxville News-Sentinel, 12 August 1949, page 14](https://www.newspapers.com/image/772881703/). Notice of Charles J. Jones of Knoxville, 41, who died on Wednesday. His parents were Mr. and Mrs. W. C. Jones of Briceville, and Eugene is named among his brothers.
+- [Tennessee death index, Charles John Jones, 1949](https://www.familysearch.org/ark:/61903/1:1:NSCQ-Q4S). Knoxville, 41. Parents Wm. C. Jones and Martha J. Disney.
+- [Tennessee death index, William C. Jones, 1918](https://www.familysearch.org/ark:/61903/1:1:N9TJ-H8T). Born 12 October 1915, died 16 September 1918 at Briceville, buried at Circle Cemetery. The same parents.
+- [Tennessee death index, Charles Cleveland Jones, 1916](https://www.familysearch.org/ark:/61903/1:1:NS2V-N9Q). Born 1915, died 1916, buried at Oliver Springs. The same parents.
+- [Knoxville News-Sentinel, 29 November 1971, page 6](https://www.newspapers.com/image/774068608/). Notice of Mrs. Martha Disney Jones, 83, formerly of Briceville, who died at Brownsville, Pennsylvania. Laurel Branch Baptist Church, Circle Cemetery.
 
 </details>
 
@@ -142,15 +153,17 @@ Brothers, sisters and others:
 Born 6 December 1882 in Anderson County, Tennessee  
 Died 3 October 1955 in Lake City, Tennessee
 
-William was a coal miner at Briceville. In 1918 he was painting for the Cross Mountain Coal Company.
+William was a coal miner at Briceville. On Christmas Eve 1904 he married [Martha Disney](../lineages/david-1-terry-jones.md#d17). He was 22 and she was 16. They had at least ten children.
+
+On 12 September 1918 he signed his draft card. He was painting for the Cross Mountain Coal Company. Four days later his little boy William died, not quite three years old. Cleveland, who was probably William's twin, had died in 1916.
 
 In August 1947, at 64, he asked the state for a birth certificate. He showed the clerk a family record made when he was born, and two men who weren't relatives swore for him. The paper names his parents, [John M. Jones](../lineages/david-1-terry-jones.md#d32) and [Sarah Jane Foust](../lineages/david-1-terry-jones.md#d33), and says that his father was born in Campbell County. See [three people who had to prove they were born](../stories/born-papers.md).
 
-He and [Martha](../lineages/david-1-terry-jones.md#d17) had three daughters and four sons. When he died in October 1955 the notice in the Clinton paper listed [Eugene](../lineages/david-1-terry-jones.md#d8) among the sons.
+His eldest son, Charles, died in Knoxville in 1949. Three daughters and four sons were living when William died in October 1955, and the notice in the Clinton paper listed [Eugene](../lineages/david-1-terry-jones.md#d8) among the sons.
 
-- **Married:** Martha Jane Disney, reported as 24 Dec 1904
-- **Work:** Coal miner
-- **Buried:** Circle Cemetery, Briceville
+- **Married:** [Martha Jane Disney](../lineages/david-1-terry-jones.md#d17), 24 Dec 1904, Anderson County
+- **Work:** Coal miner, and in 1918 painter for the Cross Mountain Coal Company
+- **Buried:** Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 5 Oct 1955
 
 Brothers, sisters and others:
 
@@ -159,10 +172,11 @@ Brothers, sisters and others:
 - Nancy Ellen Jones Prosise, 1886 to 1980: sister
 - Luster Jones, born April 1893: sister
 - John Russell Jones, born May 1896: brother
+- Edna, Charles, Lavetta, Rosa, William, Cleveland, Franklin, [Eugene](../lineages/david-1-terry-jones.md#d8), Harvey and James: his ten known children. For the dates, see Eugene
 
-**How sure is this?** Named in a record. A record or published source names him as the father of Melvin Eugene Jones. A grave index gives his birthday as 3 December. Four other papers, his own draft card among them, say the 6th.
+**How sure is this?** Named in a record. A record or published source names him as the father of Melvin Eugene Jones. Which day was his birthday? A grave index says 3 December. Four other papers, his own draft card among them, say the 6th.
 
-<details><summary>8 sources</summary>
+<details><summary>15 sources</summary>
 
 - [Delayed birth certificate of William Calvin Jones, 1947](https://www.ancestry.com/imageviewer/collections/2282/images/33117_266960-00037?pId=203760). Born 6 December 1882. Father John M. Jones, born in Campbell County, mother Sarah Jane Foust. A family record of 1882 was shown.
 - [Death certificate of William Calvin Jones, 1955](https://www.ancestry.com/imageviewer/collections/2376/images/40059_b086810-01381?pId=1422158). Tennessee no. 55-21653. It names his parents and his wife Martha.
@@ -172,6 +186,13 @@ Brothers, sisters and others:
 - GenLookups · Eugene M. Jones obituary. Died 1 Feb 1998, age 74. Anna Bea, Terry, Levetta Andrews, Frank, Harvey and Irene. Name order differs from T15.
 - [Clinton Courier-News · Martha Disney Jones](https://tngenweb.org/andersoncounty/2011/09/obituary-jones-martha-disney-1971/). 2 Dec 1971, sec. 1, p. 8. W. C.’s widow. Eugene, Harvey, Frank and Mrs. Andrews. Conflicts with the 1972 death in T21.
 - [GeoCities family compilation · dat71](https://www.geocities.ws/Heartland/Plains/1174/dat71.html). Melvin Eugene Jones, son of William Calvin Jones and Martha Jane Disney, m. Annabee White. Gives 1971 for Martha.
+- [Marriage index, William Jones and Martha J. Disney, 1904](https://www.familysearch.org/ark:/61903/1:1:VNCB-W2M). 24 December 1904, Anderson County.
+- [Draft card of William Calvin Jones, 12 September 1918](https://www.ancestry.com/imageviewer/collections/6482/images/005152380_01543?pId=23189368). Briceville, 35, born 6 December 1882. Painting for the Cross Mountain Coal Company. Nearest relative Mrs. Martha Jane Jones.
+- [Knoxville News-Sentinel, 12 August 1949, page 14](https://www.newspapers.com/image/772881703/). Notice of Charles J. Jones of Knoxville, 41, who died on Wednesday. His parents were Mr. and Mrs. W. C. Jones of Briceville, and Eugene is named among his brothers.
+- [Tennessee death index, Charles John Jones, 1949](https://www.familysearch.org/ark:/61903/1:1:NSCQ-Q4S). Knoxville, 41. Parents Wm. C. Jones and Martha J. Disney.
+- [Tennessee death index, William C. Jones, 1918](https://www.familysearch.org/ark:/61903/1:1:N9TJ-H8T). Born 12 October 1915, died 16 September 1918 at Briceville, buried at Circle Cemetery. The same parents.
+- [Tennessee death index, Charles Cleveland Jones, 1916](https://www.familysearch.org/ark:/61903/1:1:NS2V-N9Q). Born 1915, died 1916, buried at Oliver Springs. The same parents.
+- [Knoxville Journal, 4 October 1955, page 7](https://www.newspapers.com/image/587539753/). Notice of W. C. Jones, 72, of Briceville. Laurel Branch Baptist Church, Circle Cemetery.
 
 </details>
 
@@ -184,16 +205,22 @@ Stories: [Three people who had to prove they were born](../stories/born-papers.m
 Born 23 November 1888 in Anderson County, Tennessee  
 Died 27 November 1971 in Brownsville, Pennsylvania
 
-Through her mother [Hiley](../lineages/david-1-terry-jones.md#d35) Martha was a granddaughter of [Henderson](../lineages/david-1-terry-jones.md#d70) and [Serelda Loy](../lineages/david-1-terry-jones.md#d71). Serelda is the ancestor who swore a Cherokee claim in 1907.
+Martha was nine when her father, [Hugh Disney](../lineages/david-1-terry-jones.md#d34), was killed in a coal mine at Coal Creek. On Christmas Eve 1904, at 16, she married [William Calvin Jones](../lineages/david-1-terry-jones.md#d16). They lived at Briceville and had at least ten children. Two little boys, probably twins, died in 1916 and 1918.
 
-She and [William Calvin Jones](../lineages/david-1-terry-jones.md#d16) raised seven children at Briceville. In her last years she lived at Brownsville, Pennsylvania, where her daughter Lavetta was. When she died there in November 1971 she was brought home to Briceville, to the church she still belonged to. She had 35 grandchildren.
+Through her mother, [Hiley](../lineages/david-1-terry-jones.md#d35), she was a granddaughter of [Henderson](../lineages/david-1-terry-jones.md#d70) and [Serelda Loy](../lineages/david-1-terry-jones.md#d71). Serelda is the ancestor who swore a [Cherokee claim](../stories/cherokee.md) in 1907.
 
-- **Married:** William Calvin Jones, reported as 24 Dec 1904
-- **Buried:** Circle Cemetery, Briceville
+In her last years Martha lived at Brownsville, Pennsylvania, where her daughter Lavetta was. When she died there in November 1971 she was brought home to Briceville, to the church she still belonged to. She had 35 grandchildren.
+
+- **Married:** [William Calvin Jones](../lineages/david-1-terry-jones.md#d16), 24 Dec 1904, Anderson County
+- **Buried:** Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 30 Nov 1971
+
+Brothers, sisters and others:
+
+- Edna, Charles, Lavetta, Rosa, William, Cleveland, Franklin, [Eugene](../lineages/david-1-terry-jones.md#d8), Harvey and James: her ten known children. For the dates, see Eugene
 
 **How sure is this?** Named in a record. A record or published source names her as the mother of Melvin Eugene Jones.
 
-<details><summary>7 sources</summary>
+<details><summary>14 sources</summary>
 
 - [Clinton Courier-News, 2 December 1971](https://tngenweb.org/andersoncounty/2011/09/obituary-jones-martha-disney-1971/). Notice of Martha Disney Jones, who died at Brownsville, Pennsylvania. Library transcript.
 - [Death certificate of William Calvin Jones, 1955](https://www.ancestry.com/imageviewer/collections/2376/images/40059_b086810-01381?pId=1422158). Tennessee no. 55-21653. It names his parents and his wife Martha.
@@ -201,6 +228,13 @@ She and [William Calvin Jones](../lineages/david-1-terry-jones.md#d16) raised se
 - GenLookups · Eugene M. Jones obituary. Died 1 Feb 1998, age 74. Anna Bea, Terry, Levetta Andrews, Frank, Harvey and Irene. Name order differs from T15.
 - [GeoCities family compilation · dat71](https://www.geocities.ws/Heartland/Plains/1174/dat71.html). Melvin Eugene Jones, son of William Calvin Jones and Martha Jane Disney, m. Annabee White. Gives 1971 for Martha.
 - [Smoky Mountain Ancestral Quest · Martha Jane Disney](https://www.smokykin.com/tng/getperson.php?personID=I342682&tree=Smokykin). I342682. Names John H. Disney and Hiley Loy, married 20 Aug 1885. Compiled tree. Death year disputed by T19.
+- [Social Security file of Martha J. Jones](https://www.familysearch.org/ark:/61903/1:1:6KQ1-Z9TM). Born 23 November 1888 in Anderson County, parents Hugh Disney and Hiley Loy.
+- [Marriage index, William Jones and Martha J. Disney, 1904](https://www.familysearch.org/ark:/61903/1:1:VNCB-W2M). 24 December 1904, Anderson County.
+- [Chattanooga Daily Times, 5 August 1898, page 8](https://www.newspapers.com/image/604700853/). Report dated Coal Creek, 4 August. Hugh Disney, a miner, was killed by falling slate in a mine of the Black Diamond company.
+- [Knoxville News-Sentinel, 12 August 1949, page 14](https://www.newspapers.com/image/772881703/). Notice of Charles J. Jones of Knoxville, 41, who died on Wednesday. His parents were Mr. and Mrs. W. C. Jones of Briceville, and Eugene is named among his brothers.
+- [Tennessee death index, William C. Jones, 1918](https://www.familysearch.org/ark:/61903/1:1:N9TJ-H8T). Born 12 October 1915, died 16 September 1918 at Briceville, buried at Circle Cemetery. The same parents.
+- [Tennessee death index, Charles Cleveland Jones, 1916](https://www.familysearch.org/ark:/61903/1:1:NS2V-N9Q). Born 1915, died 1916, buried at Oliver Springs. The same parents.
+- [Knoxville News-Sentinel, 29 November 1971, page 6](https://www.newspapers.com/image/774068608/). Notice of Mrs. Martha Disney Jones, 83, formerly of Briceville, who died at Brownsville, Pennsylvania. Laurel Branch Baptist Church, Circle Cemetery.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/LHZ2-QJ6)
 
 </details>
@@ -211,12 +245,17 @@ Stories: [Did Terry Jones have Cherokee ancestors?](../stories/cherokee.md), [On
 ### D18 · Woody White
 
 **Father of Anna Bea White**  
-Born 20 August 1899  
+Born 20 August 1899 in Briceville, Tennessee  
 Died 27 January 1973 in Lake City, Tennessee
 
-Woody was a coal miner on Briceville Route 1, and he belonged to Walden View Baptist Church. He was the son of [Oliver White](../lineages/david-1-terry-jones.md#d36) and [Julia McKamey](../lineages/david-1-terry-jones.md#d37). He is buried at Laurel Grove Cemetery beside [Dora](../lineages/david-1-terry-jones.md#d19), near two brothers and two of his sons.
+Woody was a son of [Oliver White](../lineages/david-1-terry-jones.md#d36) and [Julia McKamey](../lineages/david-1-terry-jones.md#d37). In September 1918 he was 19 and mining coal for the Cambria company at Briceville. He was slender, with blue eyes and black hair, and he signed his draft card with a mark. In February 1942 he was with the same company, and this time he signed his name.
 
-- **Work:** Coal miner
+On New Year's Eve 1920 he married [Dora Seiber](../lineages/david-1-terry-jones.md#d19), a young widow who was born a Braden. They were both 21. The Knoxville Sentinel had the news eleven days later. They "were quietly married Friday night, and left for Kentucky to spend their honeymoon".
+
+He lived on Briceville Route 1 and belonged to Walden View Baptist Church. He is buried at Laurel Grove Cemetery beside Dora, near two brothers and two of his sons.
+
+- **Married:** [Dora Braden](../lineages/david-1-terry-jones.md#d19), widow of Tollie Seiber, 31 Dec 1920, Anderson County
+- **Work:** Coal miner, Cambria Coal Company
 - **Buried:** Laurel Grove Cemetery, Anderson County
 
 Brothers, sisters and others:
@@ -230,13 +269,17 @@ Brothers, sisters and others:
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Anna Bea White.
 
-<details><summary>5 sources</summary>
+<details><summary>9 sources</summary>
 
 - [Knoxville News-Sentinel, 28 January 1973, page 16](https://www.newspapers.com/image/774061951/). Notice of Woody White, 73, a retired coal miner, with his daughter Mrs. Eugene Jones.
 - [Knoxville News-Sentinel, 23 January 1948, page 15](https://www.newspapers.com/image/772839505/). Notice of Oliver White, 75, naming four sons, Woody among them, and three daughters.
 - GenLookups · Anna B. Jones obituary. 26 Mar 1926–9 May 2008. Parents Woody White and Dora Braden. Names husband Melvin Eugene and son Terry.
 - [TNGenWeb · Laurel Grove Cemetery, Anderson County](https://tngenweb.org/andersoncounty/2012/10/laurel-grove-cemetery/). A volunteer’s annotated listings for Woody and Dora White give dates and identify both sets of parents.
 - Holley Gamble Funeral Home · R. C. White obituary. 5 Mar 2013. Brother’s obituary identifies parents Woody and Dora Braden White and his sister Anna B.
+- [Knoxville Sentinel, 11 January 1921, page 5](https://www.newspapers.com/image/586677576/). News from Briceville. "Mr. Woody White and Mrs. Tollie Seiber were quietly married Friday night, and left for Kentucky to spend their honeymoon."
+- [Marriage index, Woody White and Dora Seiber, 1920](https://www.familysearch.org/en/search/record/results?q.givenName=Woody&q.surname=White&q.spouseGivenName=Dora&q.anyPlace=Anderson%2C%20Tennessee&q.marriageLikeDate.from=1919&q.marriageLikeDate.to=1923&count=10). 31 December 1920, Anderson County. The link opens a search.
+- [Draft card of Woody White, 12 September 1918](https://www.ancestry.com/imageviewer/collections/6482/images/005152380_02973). Briceville, 19, a miner for the Cambria Coal and Coke Company. Slender, blue eyes, black hair. Nearest relative his mother, Julia White. Signed with a mark.
+- [Draft card of Woody White, 16 February 1942](https://www.ancestry.com/imageviewer/collections/2238/images/44039_01_00020-01732?pId=201313784). Briceville, working for the Cambria Coal Company. Signed with his name. In 1918 he had signed with a mark.
 
 </details>
 
@@ -247,16 +290,44 @@ Brothers, sisters and others:
 Born 7 August 1899 in Tennessee  
 Died 8 September 1965 in Anderson County, Tennessee
 
-Dora was a daughter of [William Braden](../lineages/david-1-terry-jones.md#d38), known as Billy, and [Elizabeth Webb](../lineages/david-1-terry-jones.md#d39). She is buried beside [Woody](../lineages/david-1-terry-jones.md#d18) at Laurel Grove.
+Dora was a daughter of [William Braden](../lineages/david-1-terry-jones.md#d38), known as Billy, and [Elizabeth Webb](../lineages/david-1-terry-jones.md#d39). On 3 August 1917, four days before she turned 18, she married Tollie Seiber. He died at Briceville in June 1919, at 25. She was 19.
 
-**How sure is this?** Named in a record. A record or published source names her as the mother of Anna Bea White. A cemetery listing calls her mother Elizabeth Aslinger. Dora's own death certificate and the papers of three of her brothers say Webb.
+In January 1920 she was an inspector at the hosiery mill in Clinton. Her sister Frances was a looper there, and the two of them were boarders in the same house. The census taker wrote her down as Dora Braden, single, though she was a widow.
 
-<details><summary>5 sources</summary>
+On New Year's Eve 1920 she married [Woody White](../lineages/david-1-terry-jones.md#d18), and they left for Kentucky on their honeymoon. The Knoxville paper still called her Mrs. Tollie Seiber. She is buried beside Woody at Laurel Grove. Tollie lies in the same cemetery.
+
+Tollie's mother was a Harness, very probably a daughter of [Jacob](../lineages/david-2-williams.md#d90) and [Edith Harness](../lineages/david-2-williams.md#d91). That would make him a first cousin of [Charlie Brown](../lineages/david-2-williams.md#d22), on the other side of the family. If so, the two sides were joined by marriage long before [Terry Jones](../lineages/david-1-terry-jones.md#d4) was born.
+
+- **Married:** Tollie Seiber, 3 Aug 1917, Anderson County
+- **Married again:** [Woody White](../lineages/david-1-terry-jones.md#d18), 31 Dec 1920, Anderson County
+- **Work:** Inspector at the hosiery mill in Clinton, January 1920
+- **Buried:** Laurel Grove Cemetery, Anderson County
+
+Brothers, sisters and others:
+
+- Lucas Braden, 1893 to 1938: brother, an electrician at a coal mine in Virginia
+- Green Braden, born 2 Mar 1897: brother, who showed a clerk the old family Bible in the 1940s
+- Wesley Braden, 1906 to 1947: brother, a miner in Kentucky
+- Ervin Braden, born 6 Mar 1907: brother
+- Oscar, Frances, Walker and Nellie Braden: brothers and sisters, born between about 1898 and 1912
+- Alice Ambern Aslinger, born Aug 1884: half sister, from before her mother married William
+
+**How sure is this?** Named in a record. A record or published source names her as the mother of Anna Bea White. What was her mother's maiden name? A cemetery listing says Aslinger. Dora's own death certificate and the papers of three of her brothers say Webb.
+
+<details><summary>13 sources</summary>
 
 - [Papers of four of Elizabeth Webb Braden's children, 1938 to 1965](https://www.ancestry.com/imageviewer/collections/2282/images/33117_266938-00945?pId=271998). The link opens Green's birth certificate, sworn in 1943 and checked against a family Bible. Ervin's, sworn in 1950, rests on a family Bible too. Lucas's death record of 1938 and Dora's of 1965 also give their mother as Elizabeth Webb. Ervin's and Lucas's say that she was born in North Carolina.
 - GenLookups · Anna B. Jones obituary. 26 Mar 1926–9 May 2008. Parents Woody White and Dora Braden. Names husband Melvin Eugene and son Terry.
 - [TNGenWeb · Laurel Grove Cemetery, Anderson County](https://tngenweb.org/andersoncounty/2012/10/laurel-grove-cemetery/). A volunteer’s annotated listings for Woody and Dora White give dates and identify both sets of parents.
 - Holley Gamble Funeral Home · R. C. White obituary. 5 Mar 2013. Brother’s obituary identifies parents Woody and Dora Braden White and his sister Anna B.
+- [Marriage index, Dora Braden and Tollie Seiber, 1917](https://www.familysearch.org/en/search/record/results?q.givenName=Dora&q.surname=Braden&q.spouseSurname=Seiber&q.anyPlace=Anderson%2C%20Tennessee&count=20). 3 August 1917, Anderson County. The link opens a search.
+- [Death and grave index, Tollie Charles Seiber, 1919](https://www.familysearch.org/en/search/record/results?q.givenName=Tollie&q.surname=Seiber&q.anyPlace=Anderson%2C%20Tennessee&count=20). Born 13 May 1894, died 25 June 1919 at Briceville, son of J. L. and Mary J. Seiber, buried at Laurel Grove. The link opens a search.
+- [1920 census, Clinton, Dora and Frances Braden](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRF7-F7P). 2 January 1920. Dora, single, inspector at the hosiery mill, and on the next line her sister Frances, 18, looper at the mill. Both were boarders.
+- [Knoxville Sentinel, 11 January 1921, page 5](https://www.newspapers.com/image/586677576/). News from Briceville. "Mr. Woody White and Mrs. Tollie Seiber were quietly married Friday night, and left for Kentucky to spend their honeymoon."
+- [Marriage index, Woody White and Dora Seiber, 1920](https://www.familysearch.org/en/search/record/results?q.givenName=Woody&q.surname=White&q.spouseGivenName=Dora&q.anyPlace=Anderson%2C%20Tennessee&q.marriageLikeDate.from=1919&q.marriageLikeDate.to=1923&count=10). 31 December 1920, Anderson County. The link opens a search.
+- [1880 census, Seiber, Harness and Braden, Anderson County, District 12](https://archive.org/download/populationsc18801244unit/page/n221_s1.jpg). All on one page. House 122, James Seiber and his young wife Mary Jane. House 125, the widow Edith Harness and five children. House 126, Hiram Braden, 52, and Susan with Hannah, Delilah, Andrew and William, 13.
+- [Clinton Courier, 14 January 1937, page 1](https://www.familysearch.org/ark:/61903/3:1:3QHV-B3RX-S826). Notice of W. M. (Billy) Braden, who had turned 68 on New Year's Day. It names five sons, three daughters and his brother Andrew. Read in a machine transcript.
+- [Marriage index, Anderson County, Tennessee, June 1901 · Alice Ambran and Doc Aslinger](https://www.familysearch.org/ark:/61903/1:1:VN41-JFP). Alice was Elizabeth's daughter. In the 1910 census she is Alice Aslinger, the wife of Gordon Dock Aslinger.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/LB86-Z5F)
 
 </details>
@@ -323,17 +394,34 @@ Her death certificate gives her birthday as 8 May 1857. If her father's birthday
 ### D34 · John Hugh Disney
 
 **Father of Martha Jane Disney**  
+Also Hugh Disney  
 Born 8 January 1867 in Anderson County, Tennessee  
-Died 3 August 1898
+Died 3 or 4 August 1898 in Coal Creek, Tennessee
 
-John Hugh Disney married Hiley Loy in 1885. Another Disney, Jack, married Hiley's first cousin Martha Parker, so the two families were closely tied around Coal Creek.
+He went by Hugh. In 1870 he was three, the John H. in the house of [John](../lineages/david-1-terry-jones.md#d68) and [Jane Disney](../lineages/david-1-terry-jones.md#d69) in Anderson County. He married [Hiley Loy](../lineages/david-1-terry-jones.md#d35) in 1885, when he was 18.
 
-**How sure is this?** From a family tree or book. A shared family tree or a published genealogy makes him the father of Martha Jane Disney. The original record has not been checked.
+He became a coal miner. In August 1898 slate fell on him in a mine of the Black Diamond company at Coal Creek, and he was killed. He was 31. His daughter [Martha](../lineages/david-1-terry-jones.md#d17) was nine.
 
-<details><summary>3 sources</summary>
+Another Disney, Jack, married Hiley's first cousin Martha Parker, so the two families were closely tied around Coal Creek.
+
+- **Married:** [Hiley Loy](../lineages/david-1-terry-jones.md#d35), reported as 20 Aug 1885
+- **Work:** Coal miner
+- **Buried:** Disney Cemetery, Rocky Top, by a grave index
+
+Brothers, sisters and others:
+
+- Millie, Ona, William, Emely and Charles Disney: brothers and sisters, at home with him in 1870
+
+**How sure is this?** Named in a record. A record or published source names him as the father of Martha Jane Disney. Which day did he die? The report in the Chattanooga paper is dated 4 August. A family tree says the 3rd, and a grave index says the 4th.
+
+<details><summary>7 sources</summary>
 
 - [Smoky Mountain Ancestral Quest · Martha Jane Disney](https://www.smokykin.com/tng/getperson.php?personID=I342682&tree=Smokykin). I342682. Names John H. Disney and Hiley Loy, married 20 Aug 1885. Compiled tree. Death year disputed by T19.
 - [GeoCities family compilation · dat8](https://www.geocities.ws/Heartland/Plains/1174/dat8.html). John Hugh Disney and Hiley Loy, their parents and daughter Martha. Same tree as T23–24, T27–29.
+- [Chattanooga Daily Times, 5 August 1898, page 8](https://www.newspapers.com/image/604700853/). Report dated Coal Creek, 4 August. Hugh Disney, a miner, was killed by falling slate in a mine of the Black Diamond company.
+- [Social Security file of Martha J. Jones](https://www.familysearch.org/ark:/61903/1:1:6KQ1-Z9TM). Born 23 November 1888 in Anderson County, parents Hugh Disney and Hiley Loy.
+- [Census of 1870, John C. and Jane Disney](https://www.familysearch.org/ark:/61903/1:1:MD8X-BJ7). With Millie A. 15, Ona 11, William 8, Emely 5, John H. 3 and Charles 1.
+- Grave index, Disney Cemetery, Rocky Top, Tennessee. Gives 4 August 1898 as the day John Hugh Disney died.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/KL2M-223)
 
 </details>
@@ -346,15 +434,28 @@ Also Hiley Disney
 Born October 1869  
 Died 1905 in Tennessee
 
-Hiley was 11 in the 1880 census, living with her parents Henderson and Serelda Loy in Campbell County. She was probably named for her mother's sister, Hiley Heatherly Wallace.
+Hiley was 11 in the 1880 census, living with her parents [Henderson](../lineages/david-1-terry-jones.md#d70) and [Serelda Loy](../lineages/david-1-terry-jones.md#d71) in Campbell County. She was probably named for her mother's sister, Hiley Heatherly Wallace.
 
-**How sure is this?** From a family tree or book. A shared family tree or a published genealogy makes her the mother of Martha Jane Disney. The original record has not been checked.
+She was about 15 when she married [Hugh Disney](../lineages/david-1-terry-jones.md#d34) in 1885. He was killed in the mine at Coal Creek in August 1898. She was 28, and their daughter [Martha](../lineages/david-1-terry-jones.md#d17) was nine. Martha's Social Security file names the two of them as her parents.
 
-<details><summary>4 sources</summary>
+- **Married:** [Hugh Disney](../lineages/david-1-terry-jones.md#d34), reported as 20 Aug 1885
+
+Brothers, sisters and others:
+
+- Frank Herman Loy, about 1855 to 11 Mar 1910: half brother, an engineer on the Southern Railway
+
+**How sure is this?** Named in a record. A record or published source names her as the mother of Martha Jane Disney. When and where did she die? The year 1905 comes from a family tree.
+
+<details><summary>9 sources</summary>
 
 - [Smoky Mountain Ancestral Quest · Martha Jane Disney](https://www.smokykin.com/tng/getperson.php?personID=I342682&tree=Smokykin). I342682. Names John H. Disney and Hiley Loy, married 20 Aug 1885. Compiled tree. Death year disputed by T19.
 - [TNGenWeb · 1880 Campbell County, TN, census transcription](https://tngenweb.org/campbell/census/1880/376a.html). Page 376A, lines 26–34. Henderson Loy, 57, wife Serilda, 37, daughter Hiley, 11. Does not give Serilda’s maiden name.
 - [National Archives · Eastern Cherokee application 33031, James P. Heatherly](https://catalog.archives.gov/id/56790899). Serelda's brother, 1907. Twenty-two images, with letters to 1909.
+- [Social Security file of Martha J. Jones](https://www.familysearch.org/ark:/61903/1:1:6KQ1-Z9TM). Born 23 November 1888 in Anderson County, parents Hugh Disney and Hiley Loy.
+- [Chattanooga Daily Times, 5 August 1898, page 8](https://www.newspapers.com/image/604700853/). Report dated Coal Creek, 4 August. Hugh Disney, a miner, was killed by falling slate in a mine of the Black Diamond company.
+- [The Knoxville Journal, 26 December 1894, page 5](https://www.newspapers.com/image/584236628/). "Two Brothers Meet. Had not Seen Each Other for Twenty-four Years." Henderson Loy of Campbell County and George Loy of Howell County, Missouri. The website files the paper under a later name, The Journal and Tribune.
+- [Loy History · Henderson Loy’s Christmas Day Reunion](https://loyhistory.com/henderson-loys-christmas-day-reunion/). Reports a 24 Jan 1847 transfer from grandfather John to Elizabeth and her children, including Henderson. See 1894 story.
+- Index entries for George Loy and Frank Herman Loy. George: 1870 census, Benton Township, Howell County, Missouri, born about 1835 in Tennessee. By a grave index he was born on 12 June 1835 and died on 7 September 1928. Frank: born November 1855 by a grave index, died 11 March 1910, Old Gray Cemetery, Knoxville.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/KL2M-GR1)
 
 </details>
@@ -368,13 +469,15 @@ Stories: [Did Terry Jones have Cherokee ancestors?](../stories/cherokee.md)
 Born about 1872 in Anderson County, Tennessee  
 Died 22 January 1948 in Briceville, Tennessee
 
-Oliver was a coal miner at Briceville. He was eight in the census of 1880, at home with his parents [John](../lineages/david-1-terry-jones.md#d72) and [Nancy](../lineages/david-1-terry-jones.md#d73) and seven brothers and sisters. In February 1892 he married [Julia McKamey](../lineages/david-1-terry-jones.md#d37), and they had seven children.
+Oliver was a coal miner at Briceville. He was eight in the census of 1880, at home with his parents [John](../lineages/david-1-terry-jones.md#d72) and [Nancy](../lineages/david-1-terry-jones.md#d73) and seven brothers and sisters.
+
+In February 1892 he married [Julia McKamey](../lineages/david-1-terry-jones.md#d37), though her father was bitterly against it. A Knoxville paper told it as a romance, with Oliver as "a sturdy young mountaineer". See ["They did just right"](../stories/just-right.md). The two of them moved in with his parents, and they had seven children.
 
 In May 1917 both his parents died within thirty hours of each other. Oliver gave the details for both certificates. He still knew the maiden name of his father's mother.
 
 In 1940 he was living with his son Floyd, whose wife Elinor had grown up as a foster daughter of [Mark](../lineages/david-2-williams.md#d46) and [Lucinda Smiddy](../lineages/david-2-williams.md#d47). He died at home in January 1948, at 75. The Knoxville paper named four sons, Rouden, Ross, [Woody](../lineages/david-1-terry-jones.md#d18) and Floyd, and three daughters, Nola, Flora and Daisy.
 
-- **Married:** Julia McKamey, 27 Feb 1892, Anderson County
+- **Married:** [Julia McKamey](../lineages/david-1-terry-jones.md#d37), 27 Feb 1892, Anderson County, by Squire John Brown
 - **Work:** Coal miner
 - **Buried:** Circle Cemetery, Briceville
 
@@ -387,7 +490,7 @@ Brothers, sisters and others:
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Woody White.
 
-<details><summary>6 sources</summary>
+<details><summary>7 sources</summary>
 
 - [Knoxville News-Sentinel, 23 January 1948, page 15](https://www.newspapers.com/image/772839505/). Notice of Oliver White, 75, naming four sons, Woody among them, and three daughters.
 - [TNGenWeb · Laurel Grove Cemetery, Anderson County](https://tngenweb.org/andersoncounty/2012/10/laurel-grove-cemetery/). A volunteer’s annotated listings for Woody and Dora White give dates and identify both sets of parents.
@@ -395,10 +498,11 @@ Brothers, sisters and others:
 - [Marriage index, Oliver White and Julia McKamey, 1892](https://www.familysearch.org/ark:/61903/1:1:VNCB-4J2). Wedding 27 February 1892, Anderson County. The license of 20 February is https://www.familysearch.org/ark:/61903/1:1:VN41-F3N
 - [Census of 1900, Oliver and Julia White](https://www.familysearch.org/ark:/61903/1:1:MSZ5-MDW). Anderson County, Civil District 12, with Nolia, Rowden, Rossie and Woodie. Julia born July 1873.
 - [Census of 1880, John J. White and Lavina J. Cooper](https://archive.org/details/populationsc18801244unit/page/n219/mode/1up). John J. White, Nancy and eight children with Oliver, 8. Next door Lavina J. Cooper, 57, 'mother in law', widowed, with son Ransom and a grandson.
+- [Knoxville Daily Tribune, 2 March 1892, page 4](https://www.newspapers.com/image/583948850/). "Co-Operative Mining. A Bit of Romance This Time." How Oliver White and Julia McCamy of Briceville were married on the Saturday before.
 
 </details>
 
-Stories: [What the mine disasters did to the family](../stories/coal-creek.md), [Grave 2632](../stories/grave-2632.md), [One small church](../stories/one-church.md)
+Stories: [What the mine disasters did to the family](../stories/coal-creek.md), [Grave 2632](../stories/grave-2632.md), [The first two days of August](../stories/first-august.md), [One small church](../stories/one-church.md), ["They did just right"](../stories/just-right.md)
 
 <a id="d37"></a>
 ### D37 · Julia McKamey
@@ -407,15 +511,17 @@ Stories: [What the mine disasters did to the family](../stories/coal-creek.md), 
 Born July 1873 in Anderson County, Tennessee  
 Died 14 February 1932
 
-Julia was a daughter of [Samuel McKamey](../lineages/david-1-terry-jones.md#d74), a Union soldier, and his first wife [Margaret](../lineages/david-1-terry-jones.md#d75). Her mother probably died when she was small. In 1880 she was seven, at home with her father and her stepmother. She married [Oliver White](../lineages/david-1-terry-jones.md#d36) when she was 18.
+Julia was a daughter of [Samuel McKamey](../lineages/david-1-terry-jones.md#d74), a Union soldier, and his first wife [Margaret](../lineages/david-1-terry-jones.md#d75). Her mother probably died when she was small. In 1880 she was seven, at home with her father and her stepmother.
+
+At 18 she married [Oliver White](../lineages/david-1-terry-jones.md#d36). A Knoxville paper called her "a pretty, bright-eyed girl". Her father, it said, lived in a cabin high on the mountain and was bitterly against the match. She and Oliver went to Squire John Brown, and he married them. See ["They did just right"](../stories/just-right.md).
 
 The McKamey men who died in the [Fraterville mine](../stories/coal-creek.md) in May 1902 were very probably her uncle John and three of his sons, Andrew, William and James.
 
-- **Married:** Oliver White, 27 Feb 1892, Anderson County
+- **Married:** [Oliver White](../lineages/david-1-terry-jones.md#d36), 27 Feb 1892, Anderson County, by Squire John Brown
 
-**How sure is this?** Named in a record. A record or published source names her as the mother of Woody White. The day she died comes from a family tree. No certificate or notice has been found.
+**How sure is this?** Named in a record. A record or published source names her as the mother of Woody White. When did she die? The day comes from a family tree. No certificate or notice has been found.
 
-<details><summary>8 sources</summary>
+<details><summary>9 sources</summary>
 
 - [Census of 1880, Samuel McKamey](https://www.familysearch.org/ark:/61903/1:1:MDQK-RRH). Samuel 34, Parthena 27, Anna 15, William 13, Nancy 11, Julia 7, Arra M. 4, Sarah C. 1. Anderson County, District 7, filed under Grainger County by the index.
 - [Marriage index, Oliver White and Julia McKamey, 1892](https://www.familysearch.org/ark:/61903/1:1:VNCB-4J2). Wedding 27 February 1892, Anderson County. The license of 20 February is https://www.familysearch.org/ark:/61903/1:1:VN41-F3N
@@ -425,10 +531,11 @@ The McKamey men who died in the [Fraterville mine](../stories/coal-creek.md) in 
 - [Burial index, John C. McKamey, 1902](https://www.familysearch.org/ark:/61903/1:1:QVG4-NY8Y). Born 16 August 1847, died 19 May 1902. His sons with the same death date are QVG4-NY8T (Andrew), QVG4-NY81 (William) and QVG4-NY8B (James).
 - [Coal Creek Watershed Foundation, Fraterville](https://www.coalcreekaml.com/Legacy4.htm). Tells of John McKamey and his three sons, who died in the Fraterville mine.
 - [TNGenWeb · Laurel Grove Cemetery, Anderson County](https://tngenweb.org/andersoncounty/2012/10/laurel-grove-cemetery/). A volunteer’s annotated listings for Woody and Dora White give dates and identify both sets of parents.
+- [Knoxville Daily Tribune, 2 March 1892, page 4](https://www.newspapers.com/image/583948850/). "Co-Operative Mining. A Bit of Romance This Time." How Oliver White and Julia McCamy of Briceville were married on the Saturday before.
 
 </details>
 
-Stories: [What the mine disasters did to the family](../stories/coal-creek.md), [Papers worth ordering](../stories/papers.md)
+Stories: [What the mine disasters did to the family](../stories/coal-creek.md), ["They did just right"](../stories/just-right.md), [Papers worth ordering](../stories/papers.md)
 
 <a id="d38"></a>
 ### D38 · William Braden
@@ -437,17 +544,35 @@ Stories: [What the mine disasters did to the family](../stories/coal-creek.md), 
 Born 1 January 1869 in Tennessee  
 Died 12 January 1937 in Knoxville, Tennessee
 
-William was known as Billy. He married [Elizabeth Webb](../lineages/david-1-terry-jones.md#d39) in Anderson County, Tennessee, on 22 February 1892, and they are said to have had nine children. The papers of four of them name him as their father.
+William was known as Billy. In 1880 he was at home in Anderson County, Tennessee, with his parents [Hiram](../lineages/david-1-terry-jones.md#d76) and [Susan](../lineages/david-1-terry-jones.md#d77). On 22 February 1892 he married [Elizabeth Webb](../lineages/david-1-terry-jones.md#d39), and they are said to have had nine children. The papers of four of them name him as their father.
 
-He was living in Anderson County in 1930. He is buried at Indian Bluff Cemetery.
+Elizabeth died in September 1920, and that November he married Litha Phillips. In 1930 his son Walker and two stepsons were living with them in Anderson County.
 
-**How sure is this?** Named in a record. A record or published source names him as the father of Dora Braden.
+He died on 12 January 1937. The Clinton paper said that he had turned 68 on New Year's Day. It named his brother Andrew, five sons and three daughters, [Dora White](../lineages/david-1-terry-jones.md#d19) among them. The funeral was at Indian Bluff Church at Braden's Flats.
 
-<details><summary>4 sources</summary>
+- **Married:** [Elizabeth Webb](../lineages/david-1-terry-jones.md#d39), 22 Feb 1892, Anderson County
+- **Married again:** Litha Phillips, 12 Nov 1920, Anderson County
+- **Buried:** Indian Bluff Cemetery
+
+Brothers, sisters and others:
+
+- Lucas, Green, Oscar, [Dora](../lineages/david-1-terry-jones.md#d19), Frances, Wesley, Ervin, Walker and Nellie Braden: his children with Elizabeth. For the dates, see Dora
+- Isaac Braden, about 1854 to 6 Jan 1921: brother, a farmer at Briceville
+- Andrew Braden, about 1865 to 1940: brother
+
+**How sure is this?** Named in a record. A record or published source names him as the father of Dora Braden. How old was he really? By the Clinton paper he was born on New Year's Day 1869, but the census of 1880 makes him 13.
+
+<details><summary>10 sources</summary>
 
 - [Papers of four of Elizabeth Webb Braden's children, 1938 to 1965](https://www.ancestry.com/imageviewer/collections/2282/images/33117_266938-00945?pId=271998). The link opens Green's birth certificate, sworn in 1943 and checked against a family Bible. Ervin's, sworn in 1950, rests on a family Bible too. Lucas's death record of 1938 and Dora's of 1965 also give their mother as Elizabeth Webb. Ervin's and Lucas's say that she was born in North Carolina.
 - [Marriage index, Anderson County, Tennessee, 22 February 1892 · William Braden and Elizabeth Ambern](https://www.familysearch.org/ark:/61903/1:1:VNCB-4JJ). Elizabeth married under the name Ambern.
 - [TNGenWeb · Laurel Grove Cemetery, Anderson County](https://tngenweb.org/andersoncounty/2012/10/laurel-grove-cemetery/). A volunteer’s annotated listings for Woody and Dora White give dates and identify both sets of parents.
+- [Clinton Courier, 14 January 1937, page 1](https://www.familysearch.org/ark:/61903/3:1:3QHV-B3RX-S826). Notice of W. M. (Billy) Braden, who had turned 68 on New Year's Day. It names five sons, three daughters and his brother Andrew. Read in a machine transcript.
+- [Marriage index, William Braden and Litha Phillips, 1920](https://www.familysearch.org/ark:/61903/1:1:VNC1-22V). 12 November 1920, Anderson County.
+- [1930 census, William and Letha Braden](https://www.familysearch.org/ark:/61903/1:1:SP7B-YVT). Anderson County, District 12. William, 60, Letha, 40, his son Walker, 19, and two stepsons.
+- [1880 census, Seiber, Harness and Braden, Anderson County, District 12](https://archive.org/download/populationsc18801244unit/page/n221_s1.jpg). All on one page. House 122, James Seiber and his young wife Mary Jane. House 125, the widow Edith Harness and five children. House 126, Hiram Braden, 52, and Susan with Hannah, Delilah, Andrew and William, 13.
+- [Death record of Andrew Braden, 1940](https://www.familysearch.org/ark:/61903/1:1:NSQQ-BHD). Parents Hiram Braden and Susie White.
+- [Death certificate of Isaac Braden, 1921](https://www.ancestry.com/imageviewer/collections/2376/images/33113_257816-00004?pId=915109). Farmer, Briceville. Father Hiram Braden, mother Susie White. Noah Braden gave the details.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/G481-55M)
 
 </details>
@@ -633,17 +758,30 @@ The names of her parents come from her brother. Robert, the Robeson of 1850, liv
 Born 2 October 1822 in Campbell County, Tennessee  
 Died 14 May 1898 in Campbell County, Tennessee
 
-Henderson lived in Campbell County, Tennessee. A Loy family history retells an 1894 story about his Christmas Day reunion. It also describes an 1847 land transfer from his grandfather that names him.
+Henderson lived in Campbell County, Tennessee. In January 1847 his grandfather John Loy gave land to Henderson's widowed mother, [Elizabeth](../lineages/david-1-terry-jones.md#d141), and her children, and Henderson is named among them. In November 1862 he married [Serelda Heatherly](../lineages/david-1-terry-jones.md#d71). He had been married before.
 
-- **Married:** Serelda Heatherly, 22 Nov 1862
+At Christmas 1894, when he was 72, he went to Knoxville to see his son Frank, an engineer on the Southern Railway. A short while later another man came in. It was Henderson's brother George, from Howell County, Missouri. The two had not seen each other for 24 years.
+
+A Knoxville paper had it the next day. Henderson "had not the slightest idea of meeting his brother", it said, and the meeting "was an affecting one".
+
+- **Married again:** [Serelda Heatherly](../lineages/david-1-terry-jones.md#d71), 22 Nov 1862
+
+Brothers, sisters and others:
+
+- Frank Herman Loy, about 1855 to 11 Mar 1910: son from his first marriage, an engineer on the Southern Railway
+- George Loy, 1835 to 1928: brother, of Howell County, Missouri
+- Sampson, David and Elizabeth Loy: brothers and sister, named in the deed of 1847
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Hiley Loy.
 
-<details><summary>4 sources</summary>
+<details><summary>7 sources</summary>
 
 - [GeoCities family compilation · dat8](https://www.geocities.ws/Heartland/Plains/1174/dat8.html). John Hugh Disney and Hiley Loy, their parents and daughter Martha. Same tree as T23–24, T27–29.
 - [TNGenWeb · 1880 Campbell County, TN, census transcription](https://tngenweb.org/campbell/census/1880/376a.html). Page 376A, lines 26–34. Henderson Loy, 57, wife Serilda, 37, daughter Hiley, 11. Does not give Serilda’s maiden name.
 - [GeoCities family compilation · dat5](https://www.geocities.ws/Heartland/Plains/1174/dat5.html). Henderson Loy and Serelda Heatherly, m. 22 Nov 1862. Names John and Betsey and James Heatherly and Elizabeth Ivins.
+- [The Knoxville Journal, 26 December 1894, page 5](https://www.newspapers.com/image/584236628/). "Two Brothers Meet. Had not Seen Each Other for Twenty-four Years." Henderson Loy of Campbell County and George Loy of Howell County, Missouri. The website files the paper under a later name, The Journal and Tribune.
+- [Loy History · Henderson Loy’s Christmas Day Reunion](https://loyhistory.com/henderson-loys-christmas-day-reunion/). Reports a 24 Jan 1847 transfer from grandfather John to Elizabeth and her children, including Henderson. See 1894 story.
+- Index entries for George Loy and Frank Herman Loy. George: 1870 census, Benton Township, Howell County, Missouri, born about 1835 in Tennessee. By a grave index he was born on 12 June 1835 and died on 7 September 1928. Frank: born November 1855 by a grave index, died 11 March 1910, Old Gray Cemetery, Knoxville.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/LDHH-84Y)
 
 </details>
@@ -705,6 +843,8 @@ Died 16 May 1917 in Anderson County, Tennessee
 
 John farmed near Briceville. He married [Nancy Cooper](../lineages/david-1-terry-jones.md#d73) in December 1867. In 1880 they had eight children at home, and Nancy's widowed mother [Lavina](../lineages/david-1-terry-jones.md#d147) lived in the next house.
 
+In February 1892 their son [Oliver](../lineages/david-1-terry-jones.md#d36) married [Julia McKamey](../lineages/david-1-terry-jones.md#d37) against her father's wishes, and the young couple [came to live with John and Nancy](../stories/just-right.md).
+
 Nancy died at eight in the evening on 14 May 1917. John died at half past one in the morning on 16 May. They were buried together at Circle Cemetery that same day.
 
 - **Married:** Nancy Cooper, 22 Dec 1867, Anderson County
@@ -713,17 +853,18 @@ Nancy died at eight in the evening on 14 May 1917. John died at half past one in
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Oliver White.
 
-<details><summary>5 sources</summary>
+<details><summary>6 sources</summary>
 
 - [Death certificate of John J. White, 1917](https://www.familysearch.org/ark:/61903/3:1:S3HT-D42Q-SMH). Died 16 May 1917 at 1.30 a.m., farmer. Father James White, mother Rebecca Johnson. Informant Oliver White. Buried Circle Cemetery the same day.
 - [Death certificate of Oliver White, 1948](https://www.familysearch.org/ark:/61903/3:1:S3HT-D1QS-TS2). Died 22 January 1948, Briceville, 75, widowed, miner. Father John J. White, mother Nancy Cooper. Informant Floyd White. Buried Circle Cemetery 24 January 1948.
 - [Census of 1880, John J. White and Lavina J. Cooper](https://archive.org/details/populationsc18801244unit/page/n219/mode/1up). John J. White, Nancy and eight children with Oliver, 8. Next door Lavina J. Cooper, 57, 'mother in law', widowed, with son Ransom and a grandson.
 - [Marriage index, John White and Nancy Cooper](https://www.familysearch.org/ark:/61903/1:1:VNCB-SS5). 22 December 1867, Anderson County.
 - [Census of 1850, James White, Anderson County](http://us-census.org/pub/usgenweb/census/tn/anderson/1850/pg0060b.txt). James, 27, and Rebecca, 25, with Louisa, 6, and John, 3. Abraham White, 42, lived next door.
+- [Knoxville Daily Tribune, 2 March 1892, page 4](https://www.newspapers.com/image/583948850/). "Co-Operative Mining. A Bit of Romance This Time." How Oliver White and Julia McCamy of Briceville were married on the Saturday before.
 
 </details>
 
-Stories: [Grave 2632](../stories/grave-2632.md)
+Stories: [Grave 2632](../stories/grave-2632.md), ["They did just right"](../stories/just-right.md)
 
 <a id="d73"></a>
 ### D73 · Nancy Cooper
@@ -734,22 +875,25 @@ Died 14 May 1917 in Anderson County, Tennessee
 
 Nancy was a daughter of [Ephraim Cooper](../lineages/david-1-terry-jones.md#d146), who died as a prisoner of war, and [Lavina Kesterson](../lineages/david-1-terry-jones.md#d147). She was five in 1850, at home in Campbell County. By 1880 she had eight children of her own, and her mother had come to live next door. The census taker wrote "mother in law" beside her mother's name.
 
+When her son [Oliver](../lineages/david-1-terry-jones.md#d36) married in February 1892, against the wishes of the bride's father, the young couple [moved in with her and John](../stories/just-right.md).
+
 - **Married:** John J. White, 22 Dec 1867, Anderson County
 - **Buried:** Circle Cemetery, Briceville
 
 **How sure is this?** Named in a record. A record or published source names her as the mother of Oliver White.
 
-<details><summary>5 sources</summary>
+<details><summary>6 sources</summary>
 
 - [Death certificate of Nancy White, 1917](https://www.familysearch.org/ark:/61903/3:1:S3HT-D42Q-96V). Died 14 May 1917 at 8 p.m. Father Cooper, mother Vina Jane Cooper. Informant Oliver White. Buried Circle Cemetery 16 May 1917.
 - [Census of 1880, John J. White and Lavina J. Cooper](https://archive.org/details/populationsc18801244unit/page/n219/mode/1up). John J. White, Nancy and eight children with Oliver, 8. Next door Lavina J. Cooper, 57, 'mother in law', widowed, with son Ransom and a grandson.
 - [Marriage index, John White and Nancy Cooper](https://www.familysearch.org/ark:/61903/1:1:VNCB-SS5). 22 December 1867, Anderson County.
 - [Census of 1850, the Coopers of Campbell County](https://tngenweb.org/campbell/census/1850/p1.html). Ephraim Cooper, 33, and Jane with Nancy, 5. Two doors away John Cooper, 64, born Maryland, and Esther, 56, born Virginia. Joseph A. Cooper near by.
 - [Death certificate of Mary Harmon, 1914](https://www.familysearch.org/ark:/61903/3:1:S3HY-69D3-GNV). Died 9 May 1914, Anderson County. Father Eph Cooper, mother Jane Kesterson.
+- [Knoxville Daily Tribune, 2 March 1892, page 4](https://www.newspapers.com/image/583948850/). "Co-Operative Mining. A Bit of Romance This Time." How Oliver White and Julia McCamy of Briceville were married on the Saturday before.
 
 </details>
 
-Stories: [Grave 2632](../stories/grave-2632.md)
+Stories: [Grave 2632](../stories/grave-2632.md), ["They did just right"](../stories/just-right.md)
 
 <a id="d74"></a>
 ### D74 · Samuel McKamey
@@ -760,7 +904,11 @@ Died after 1910
 
 Samuel was a farmer's son from Anderson County, Tennessee. In February 1862, at 18, he crossed into Kentucky and joined the Union army. In September he left without leave. The next June he joined again, this time the cavalry, at Lebanon, Kentucky. By February 1864 somebody had noticed, and he was sent back to his old regiment.
 
-He married [Margaret Galbraith](../lineages/david-1-terry-jones.md#d75) in January 1864, in the middle of all that. After her he married Nancy Parthena Farmer, in 1876. He drew a soldier's pension and was still living in Anderson County in 1910.
+He married [Margaret Galbraith](../lineages/david-1-terry-jones.md#d75) in January 1864, in the middle of all that. After her he married Nancy Parthena Farmer, in 1876.
+
+In 1892 a Knoxville paper told how Julia McCamy had [married Oliver White](../stories/just-right.md). Her father lived in a cabin high above the Slate Stone mine near Briceville and had "bitterly opposed their marriage". The paper doesn't give his name, but [Julia](../lineages/david-1-terry-jones.md#d37) was at home with Samuel in 1880, so it was very probably him.
+
+He drew a soldier's pension and was still living in Anderson County in 1910.
 
 - **Service:** Private, Company E, 3rd Tennessee Infantry (Union), from 12 Feb 1862. 11th Tennessee Cavalry, 1863 to 1864
 - **Married:** Margaret Galbraith, 21 Jan 1864, Anderson County
@@ -768,7 +916,7 @@ He married [Margaret Galbraith](../lineages/david-1-terry-jones.md#d75) in Janua
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Julia McKamey. When did he die? His pension file, certificate 212114, would say.
 
-<details><summary>8 sources</summary>
+<details><summary>9 sources</summary>
 
 - [Census of 1880, Samuel McKamey](https://www.familysearch.org/ark:/61903/1:1:MDQK-RRH). Samuel 34, Parthena 27, Anna 15, William 13, Nancy 11, Julia 7, Arra M. 4, Sarah C. 1. Anderson County, District 7, filed under Grainger County by the index.
 - [Census of 1850, Anderson County, pages 35 to 40](http://us-census.org/pub/usgenweb/census/tn/anderson/1850/pg0035a.txt). McKamey: John C. 47, Nancy 40, Samuel 7 and others. Andrew McKamey 75, born Virginia. Disney, written Dizney: John 53, Mary 45, John C. 19 and others, with Mary Hancock 75.
@@ -778,8 +926,11 @@ He married [Margaret Galbraith](../lineages/david-1-terry-jones.md#d75) in Janua
 - [Marriage index, Samuel McKamey and M. M. Galbraith](https://www.familysearch.org/ark:/61903/1:1:XD3F-6JW). 21 January 1864, Anderson County.
 - [Census of 1900, Samuel McKamey](https://www.familysearch.org/ark:/61903/1:1:MSZP-MV4). Civil District 7, born September 1843, wife Nancy P.
 - [Census of 1910, Samuel McKamey](https://www.familysearch.org/ark:/61903/1:1:MGXK-23M). Civil District 14, wife Nancy P.
+- [Knoxville Daily Tribune, 2 March 1892, page 4](https://www.newspapers.com/image/583948850/). "Co-Operative Mining. A Bit of Romance This Time." How Oliver White and Julia McCamy of Briceville were married on the Saturday before.
 
 </details>
+
+Stories: ["They did just right"](../stories/just-right.md)
 
 <a id="d75"></a>
 ### D75 · Margaret Galbraith
@@ -810,29 +961,46 @@ Margaret was three in 1850, at home with [William](../lineages/david-1-terry-jon
 Born between 1828 and 1834  
 Died October 1909
 
-Hiram farmed in the twelfth district of Anderson County, Tennessee. In 1880 he and [Susan](../lineages/david-1-terry-jones.md#d77) had four children at home, Hannah, Delilah, Andrew and [William](../lineages/david-1-terry-jones.md#d38), who was 13. In 1900 the old couple lived six houses from William.
+Hiram farmed in the twelfth district of Anderson County, Tennessee. In 1880 he and [Susan](../lineages/david-1-terry-jones.md#d77) had four children at home, Hannah, Delilah, Andrew and [William](../lineages/david-1-terry-jones.md#d38), who was 13. Next door lived the widow [Edith Harness](../lineages/david-2-williams.md#d91), very probably his sister. In 1900 the old couple lived six houses from William.
 
 When William died in 1937 the Clinton paper named his brother Andrew, and Andrew's own death record names Hiram Braden and Susie White.
 
+A grandson had his name. Hiram Houston Braden, a son of their son Isaac, started in the mines as a trapper boy, the child who opens and shuts the doors underground. After the Cross Mountain explosion of December 1911 he was one of the first men to go in. A year later the state made him mine inspector for East Tennessee.
+
 Brothers, sisters and others:
 
+- Franklin, Isaac, Ramsey, Hannah, Delilah, Andrew and [William](../lineages/david-1-terry-jones.md#d38) Braden: children, born between about 1850 and 1869
+- Hiram Houston Braden, 1877 to 1956: grandson, Isaac's son, state mine inspector from December 1912
+- Mose Braden, 1879 to 1963: grandson, Isaac's son. He married Hallie, a half sister of [Charlie Brown](../lineages/david-2-williams.md#d22)
+- Noah Braden, 1886 to 1965: grandson, Isaac's son. He married Hannah, a sister of [Mark Smiddy](../lineages/david-2-williams.md#d46)
+- [Edith Braden Harness](../lineages/david-2-williams.md#d91), called Edie, born about 1828: very probably his sister
 - William Levi Braden, 1824–1888: brother
 - Isaac Braden, 1824–1880: brother
-- Edie Braden, 1825: sister
 - Mary (Pollie) Elizabeth Braden, 1826–1870: sister
 
-**How sure is this?** Named in a record. A record or published source names him as the father of William Braden. He was 28 in 1860, 52 in 1880, and born in October 1834 by the census of 1900. The shared family tree says 1824, which fits none of them.
+**How sure is this?** Named in a record. A record or published source names him as the father of William Braden. How old was he? He was 28 in 1860, 40 in 1870 and 52 in 1880, and by the census of 1900 he was born in October 1834. The shared family tree says 1824, which fits none of them.
 
-<details><summary>6 sources</summary>
+<details><summary>15 sources</summary>
 
 - [Death record of Andrew Braden, 1940](https://www.familysearch.org/ark:/61903/1:1:NSQQ-BHD). Parents Hiram Braden and Susie White.
 - [Census of 1880, Hiram and Susan Braden](https://www.familysearch.org/ark:/61903/1:1:MDQK-5GP). Hiram, Susan, 52, Hannah 21, Delilah 19, Andrew 17, William 13. Anderson County, filed under Grainger County by the index.
 - [Census of 1900, Hiram and Susan Braden](https://www.familysearch.org/ark:/61903/1:1:MSZP-H36). Hiram born October 1834, Susan born February 1833. Civil District 12.
 - [Census of 1860, Susan Braden](https://www.familysearch.org/ark:/61903/1:1:M8TQ-LPV). Born about 1828. Anderson County.
 - [Death record of Isaac Braden, 1921](https://www.familysearch.org/ark:/61903/1:1:NS53-NDM). Parents Hiram Braden and Susie White.
+- [Clinton Courier, 14 January 1937, page 1](https://www.familysearch.org/ark:/61903/3:1:3QHV-B3RX-S826). Notice of W. M. (Billy) Braden, who had turned 68 on New Year's Day. It names five sons, three daughters and his brother Andrew. Read in a machine transcript.
+- [1880 census, Seiber, Harness and Braden, Anderson County, District 12](https://archive.org/download/populationsc18801244unit/page/n221_s1.jpg). All on one page. House 122, James Seiber and his young wife Mary Jane. House 125, the widow Edith Harness and five children. House 126, Hiram Braden, 52, and Susan with Hannah, Delilah, Andrew and William, 13.
+- [1870 census, Hiram and Susan Braden](https://archive.org/download/populationschedu1513unit/page/n215_s2.jpg). Anderson County, house 2. Hiram, 40, farmer, with land worth 200 dollars, Susan, 40, and six children.
+- [Nashville Banner, 2 December 1912, page 7](https://www.newspapers.com/image/604558629/). "New Inspector for Eastern Division." H. H. Braden of Briceville had been in mining for over twenty years, "having worked himself up to Superintendent from a trapper boy".
+- [Draft card of Hiram Houston Braden, 12 September 1918](https://www.familysearch.org/ark:/61903/3:1:33S7-9YB6-STP1). Born 31 March 1877. Superintendent for the Blue Diamond Coal Company in Perry County, Kentucky.
+- [Death index, Hiram Houston Braden, 1956](https://www.familysearch.org/en/search/record/results?q.givenName=Hiram%20Houston&q.surname=Braden&q.surname.exact=on&q.fatherGivenName=Isaac&q.birthLikeDate.from=1875&q.birthLikeDate.to=1879&count=10). Born 31 March 1877 at Clinton, died 12 May 1956 at Mountain Home, Tennessee. Parents Isaac Braden and Elizabeth Duncan. The link opens a search.
+- [Death certificate of Isaac Braden, 1921](https://www.ancestry.com/imageviewer/collections/2376/images/33113_257816-00004?pId=915109). Farmer, Briceville. Father Hiram Braden, mother Susie White. Noah Braden gave the details.
+- [Tennessee death index and 1900 census: Mose Braden](https://www.familysearch.org/en/search/record/results?q.givenName=Mose&q.surname=Braden&q.surname.exact=on&q.anyPlace=Anderson%2C%20Tennessee&count=20). Died 26 December 1963 at Briceville, born 1879. Parents Isaac Braden and Elizabeth Duncan, wife Hallie Brown. The link opens a search.
+- Tennessee death record of Noah Braden, 1965. Miner, of Briceville. Father Isaac Braden, mother Elizabeth Duncan, wife Hannah Smiddy Braden.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/KL29-4SS)
 
 </details>
+
+Stories: [One road in August 1870](../stories/one-road.md)
 
 <a id="d77"></a>
 ### D77 · Susan White
@@ -841,7 +1009,7 @@ Brothers, sisters and others:
 Born about 1828  
 Died 1904
 
-Susan and [Hiram](../lineages/david-1-terry-jones.md#d76) lived in the twelfth district of Anderson County. The death records of two of their sons call her Susie White. One of her daughters was called Hannah.
+Susan and [Hiram](../lineages/david-1-terry-jones.md#d76) lived in the twelfth district of Anderson County. By 1900 she had had eight children, and seven were living. The death records of two of their sons call her Susie White. One of her daughters was called Hannah.
 
 Brothers, sisters and others:
 
@@ -849,17 +1017,19 @@ Brothers, sisters and others:
 
 **How sure is this?** Named in a record. A record or published source names her as the mother of William Braden. Who were her parents? Family trees say [Hannah White](../lineages/david-1-terry-jones.md#d155), and Susan did name a daughter Hannah. No record says so yet.
 
-<details><summary>5 sources</summary>
+<details><summary>7 sources</summary>
 
 - [Death record of Isaac Braden, 1921](https://www.familysearch.org/ark:/61903/1:1:NS53-NDM). Parents Hiram Braden and Susie White.
 - [Death record of Andrew Braden, 1940](https://www.familysearch.org/ark:/61903/1:1:NSQQ-BHD). Parents Hiram Braden and Susie White.
 - [Census of 1880, Hiram and Susan Braden](https://www.familysearch.org/ark:/61903/1:1:MDQK-5GP). Hiram, Susan, 52, Hannah 21, Delilah 19, Andrew 17, William 13. Anderson County, filed under Grainger County by the index.
 - [Census of 1860, Susan Braden](https://www.familysearch.org/ark:/61903/1:1:M8TQ-LPV). Born about 1828. Anderson County.
+- [1870 census, Hiram and Susan Braden](https://archive.org/download/populationschedu1513unit/page/n215_s2.jpg). Anderson County, house 2. Hiram, 40, farmer, with land worth 200 dollars, Susan, 40, and six children.
+- [Census of 1900, Hiram and Susan Braden](https://www.familysearch.org/ark:/61903/1:1:MSZP-H36). Hiram born October 1834, Susan born February 1833. Civil District 12.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/KL29-4S9)
 
 </details>
 
-Stories: [How Elizabeth Webb became an Aslinger](../stories/webb.md)
+Stories: [One road in August 1870](../stories/one-road.md), [How Elizabeth Webb became an Aslinger](../stories/webb.md)
 
 ## David’s 5× great-grandparents
 
@@ -1057,13 +1227,20 @@ Brothers, sisters and others:
 Born about 1800 in North Carolina  
 Died about 1870 in Howell, Missouri
 
-Elizabeth married Levan Flatford in Campbell County, Tennessee on 11 November 1847.
+Elizabeth was a widow by January 1847, when her father-in-law, John Loy, gave land to her and her children. That November she married Levan Flatford in Campbell County, Tennessee.
 
-She was living in Benton Township, Missouri in 1870.
+By 1870 she had gone west. She was living in Benton Township, in Howell County, Missouri, and so was her son George. He was still in that county in 1894, when he came to Knoxville and [met his brother Henderson again](../lineages/david-1-terry-jones.md#d70) after 24 years.
+
+- **Married again:** Levan Flatford, 11 Nov 1847, Campbell County
+
+Brothers, sisters and others:
+
+- [Henderson](../lineages/david-1-terry-jones.md#d70), Sampson, David, George and Elizabeth Loy: children named in the deed of 1847
+- George Loy, 1835 to 1928: son, of Howell County, Missouri
 
 **How sure is this?** From a family tree or book. A shared family tree or a published genealogy makes her the mother of Henderson Loy. The original record has not been checked. Who were her parents? In 1830 an older Susanna Nelson lived next door to John and Elizabeth in Campbell County, and ten years later a woman of that age was in their house. She was probably Elizabeth's mother.
 
-<details><summary>7 sources</summary>
+<details><summary>9 sources</summary>
 
 - [GeoCities family compilation · dat5](https://www.geocities.ws/Heartland/Plains/1174/dat5.html). Henderson Loy and Serelda Heatherly, m. 22 Nov 1862. Names John and Betsey and James Heatherly and Elizabeth Ivins.
 - [GeoCities family compilation · dat45](https://www.geocities.ws/Heartland/Plains/1174/dat45.html). Johnanes Loy and Betsey Nelson. Connects Henderson to John Loy Jr. and Philopena Sharp. Compare T30.
@@ -1071,6 +1248,8 @@ She was living in Benton Township, Missouri in 1870.
 - [Census of 1830, Campbell County](https://tngenweb.org/campbell/census/1830/p3.html). John Loy, then next door Susanna Nelson, aged 50 to 59, head of a house with a boy and a girl of 10 to 14. John Loy Senior near by.
 - [Census of 1840, John Loy Jr., Campbell County](https://www.ancestry.com/imageviewer/collections/8057/images/4410644_00610?pId=3401438). Eleven people with a woman of 60 to 69. Martin Nelson is on the next line.
 - [Census of 1850, Levin and Elizabeth Flatford](https://tngenweb.org/campbell/census/1850/p10.html). Elizabeth, 49, born North Carolina. Henderson Loy, Martin Nelson and Washington Nelson close by. Campbell County.
+- [The Knoxville Journal, 26 December 1894, page 5](https://www.newspapers.com/image/584236628/). "Two Brothers Meet. Had not Seen Each Other for Twenty-four Years." Henderson Loy of Campbell County and George Loy of Howell County, Missouri. The website files the paper under a later name, The Journal and Tribune.
+- Index entries for George Loy and Frank Herman Loy. George: 1870 census, Benton Township, Howell County, Missouri, born about 1835 in Tennessee. By a grave index he was born on 12 June 1835 and died on 7 September 1928. Frank: born November 1855 by a grave index, died 11 March 1910, Old Gray Cemetery, Knoxville.
 - [FamilySearch shared tree](https://ancestors.familysearch.org/en/GR2Q-BFB)
 
 </details>
@@ -1190,17 +1369,19 @@ Rebecca married [James White](../lineages/david-1-terry-jones.md#d144) in 1844, 
 Born about 1818 in Virginia  
 Died 29 June 1864 in Andersonville, Georgia
 
-Ephraim farmed in Campbell County, Tennessee, and had eleven children. Tennessee had left the Union. On 2 August 1861, when he was 43, he joined the company that a neighbor, Joseph Cooper, was raising at Jacksboro. They went by night over the state line to Williamsburg, Kentucky, and joined the Union army there.
+Ephraim farmed in Campbell County, Tennessee, and had eleven children. Tennessee had left the Union. At the start of August 1861, when he was 43, he joined the company that a neighbor, Joseph Cooper, was raising at Jacksboro. They went by night over the Cumberland Mountains to Williamsburg, Kentucky, and joined the Union army there on 8 August.
 
-He was captured in Tennessee on 27 November 1863, held at Richmond, and sent on to Georgia in March. He died in the prison camp at Andersonville on 29 June 1864. His grave is number 2632. See [grave 2632](../stories/grave-2632.md).
+Joseph Cooper ended the war as a general. His brothers-in-law John, Anthony and Reuben Hutson were in the same company. They were brothers of the preacher [James Hutson](../lineages/david-2-williams.md#d188), an ancestor of [Violet Brown Williams](../lineages/david-2-williams.md#d11). So men from both sides of the family crossed the mountains together.
 
-- **Service:** Private, Company A, 1st Tennessee Infantry (Union), from 2 Aug 1861. Prisoner from 27 Nov 1863
-- **Married:** Lavina Jane Kesterson, 13 Jul 1839, Campbell County
+Ephraim was captured in Tennessee on 27 November 1863, held at Richmond, and sent on to Georgia in March. He died in the prison camp at Andersonville on 29 June 1864. His grave is number 2632. See [grave 2632](../stories/grave-2632.md).
+
+- **Service:** Private, Company A, 1st Tennessee Infantry (Union), from 2 Aug 1861 by his army papers. Prisoner from 27 Nov 1863
+- **Married:** [Lavina Jane Kesterson](../lineages/david-1-terry-jones.md#d147), 13 Jul 1839, Campbell County
 - **Buried:** Andersonville National Cemetery, Georgia, grave 2632
 
-**How sure is this?** Named in a record. A record or published source names him as the father of Nancy Cooper. Who were his parents? He lived two doors from John and Hester Cooper, but the deeds of John's ten heirs do not name him.
+**How sure is this?** Named in a record. A record or published source names him as the father of Nancy Cooper. Who were his parents? He lived two doors from John and Hester Cooper, but the deeds of John's ten heirs do not name him. A Knoxville paper of 1886 lists the brothers who were in General Cooper's company, and Ephraim is not among them.
 
-<details><summary>9 sources</summary>
+<details><summary>10 sources</summary>
 
 - [Service file of Ephraim Cooper, 1st Tennessee Infantry](https://catalog.archives.gov/id/41505394). National Archives. Joined at Jacksboro on 2 August 1861, captured on 27 November 1863, died at Andersonville on 29 June 1864, grave 2632.
 - [Pension file of Lavina Cooper, widow of Ephraim](https://catalog.archives.gov/id/116956674). National Archives. The wedding of 13 July 1839, the births of the children, the statements of the women who helped at the births, and $8 a month.
@@ -1211,10 +1392,11 @@ He was captured in Tennessee on 27 November 1863, held at Richmond, and sent on 
 - [Census of 1860, Ephraim Cooper](https://tngenweb.org/campbell/census/1860/p6.html). Ephraim, Lavina J. and ten children with Nancy, 13. Campbell County.
 - [Census of 1880, John J. White and Lavina J. Cooper](https://archive.org/details/populationsc18801244unit/page/n219/mode/1up). John J. White, Nancy and eight children with Oliver, 8. Next door Lavina J. Cooper, 57, 'mother in law', widowed, with son Ransom and a grandson.
 - [Death certificate of Mary Harmon, 1914](https://www.familysearch.org/ark:/61903/3:1:S3HY-69D3-GNV). Died 9 May 1914, Anderson County. Father Eph Cooper, mother Jane Kesterson.
+- [The Knoxville Journal, 19 September 1886, page 3](https://www.newspapers.com/image/584431688/). A life of General Joseph A. Cooper. It names his parents and the brothers, brothers-in-law and nephew who were in his company in August 1861. Ephraim Cooper is not among them.
 
 </details>
 
-Stories: [Grave 2632](../stories/grave-2632.md)
+Stories: [Grave 2632](../stories/grave-2632.md), [The first two days of August](../stories/first-august.md)
 
 <a id="d147"></a>
 ### D147 · Lavina Jane Kesterson

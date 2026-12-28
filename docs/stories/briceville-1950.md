@@ -10,7 +10,7 @@ In 1950 a census taker walked through Slatestone, near Briceville. He wrote down
 
 Blanche died in 2001. Her obituary names a brother called Spencer, and her parents: [Joseph Williams](../lineages/david-2-williams.md#d20) and [Willie Pittman Williams](../lineages/david-2-williams.md#d21). The next census district has Joe and Willie, with more of the brothers and sisters from the obituary.
 
-Two newspaper notices settle it. In September 1945, when a brother, Blaine, died in the army, the Clinton paper listed Spencer among the brothers and Mr. and Mrs. Joe Williams as the parents. And when Spencer died in 1979, his own notice named his mother, Willie.
+Three newspaper notices settle it. In September 1945, when a brother, Blaine, died in the army, the Clinton paper listed Spencer among the brothers and Mr. and Mrs. Joe Williams as the parents. And when Spencer died in 1979, his own notice named his mother, Willie. Hers, from 1985, counts him among the sons she had outlived.
 
 ## Why Eva was hard to find
 

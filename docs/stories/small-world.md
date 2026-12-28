@@ -4,9 +4,9 @@
 
 ## Terry and his wife were cousins
 
-[William Jesse Braden](../lineages/david-2-williams.md#d182) and [Delilah Vickers](../lineages/david-2-williams.md#d183) of Anderson County, Tennessee, had a son Hiram and a daughter Edith. [Hiram](../lineages/david-1-terry-jones.md#d76) was an ancestor of [Terry Jones](../lineages/david-1-terry-jones.md#d4). [Edith](../lineages/david-2-williams.md#d91) was an ancestor of [his wife](../lineages/david-2-williams.md#d5). That made David's grandparents fourth cousins.
+[William Jesse Braden](../lineages/david-2-williams.md#d182) and [Delilah Vickers](../lineages/david-2-williams.md#d183) of Anderson County, Tennessee, had a son Hiram and a daughter Edith. [Hiram](../lineages/david-1-terry-jones.md#d76) was an ancestor of [Terry Jones](../lineages/david-1-terry-jones.md#d4). [Edith](../lineages/david-2-williams.md#d91) was an ancestor of [his wife](../lineages/david-2-williams.md#d5). That made David's grandparents fourth cousins. In June 1880 Hiram and Edith lived next door to each other.
 
-Their families had tangled more recently, too. Terry's uncle Harvey Jones had already married her aunt Irene Brown.
+Their families had tangled more recently, too. Terry's grandmother [Dora Braden](../lineages/david-1-terry-jones.md#d19) had first been married to Tollie Seiber, who was very probably a first cousin of Eva's grandfather [Charlie Brown](../lineages/david-2-williams.md#d22). And Terry's uncle Harvey Jones had already married her aunt Irene Brown.
 
 ## So were Adrian and Carolyn
 

@@ -10,7 +10,7 @@ The clerks who kept the Jewish registers in Tarnów and Szczucin often wrote dow
 - **Servant of the Jewish congregation:** [Abraham Leisten](../lineages/leah-1-ernest-topper.md#l72), Isaak's father. Probably the beadle, who looked after the synagogue.
 - **Fish dealer:** [Chaskel Sauermilch](../lineages/leah-1-ernest-topper.md#l146), Abraham's father-in-law.
 - **Laborer, butcher, merchant:** [Sussel Topper](../lineages/leah-1-ernest-topper.md#l16) was a day laborer in 1883, a butcher by 1890 and a merchant when he died in 1926.
-- **Tavern keeper:** [Wigdor Herz](../lineages/leah-1-ernest-topper.md#l34) held the right to sell drink at Dąbie, near Szczucin. The register's word is propinator. The right belonged to the landowner, who leased it out, often to a Jewish tavern keeper.
+- **Tavern keeper:** [Wigdor Herz](../lineages/leah-1-ernest-topper.md#l34) held the right to sell drink at Dąbie, on the main road from Dębica to the Vistula. The register's word is propinator. The right belonged to the landowner, who leased it out, often to a Jewish tavern keeper.
 
 The hats may explain something about the crossing. A man who could make one had a reason to choose Newark.
 

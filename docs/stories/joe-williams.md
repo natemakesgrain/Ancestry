@@ -2,7 +2,7 @@
 
 *Joe Williams grew up in his uncle's house in Briceville, and no record said whose child he was. The answer had been in the family all along.*
 
-In April 1910 a census taker in Briceville, Tennessee, wrote down a boy of ten called [Joe](../lineages/david-2-williams.md#d20). He lived with his uncle Charley Williams, his aunt Lillie and his grandmother [Susan](../lineages/david-2-williams.md#d83). The page calls him Charley's nephew. It doesn't say whose child he was.
+In April 1910 a census taker in Briceville, Tennessee, wrote down a boy of ten called [Joe](../lineages/david-2-williams.md#d20). He lived with his uncle Charley Williams, his aunt Lillie and his grandmother [Susan](../lineages/david-2-williams.md#d83). That page calls him Charley's nephew. It doesn't say whose child he was.
 
 So he was a grandson of Susan and her husband [David](../lineages/david-2-williams.md#d82), and one of their thirteen children was his father or his mother. The only way forward was to go through them one by one.
 
@@ -40,13 +40,21 @@ The charts name Nancy's parents too, David R. Williams and Susan A. Rodgers. It 
 2. [Spencer Lee Williams](../lineages/david-2-williams.md#d10), 1921–1979
 3. [Joseph Richard Williams](../lineages/david-2-williams.md#d20), 1900–1969
 4. [Nancy Williams](../lineages/david-2-williams.md#d41), 1868–1900
-5. [David R. Williams](../lineages/david-2-williams.md#d82), 1832 to about 1904
+5. [David R. Williams](../lineages/david-2-williams.md#d82), 1832–1904
 
 So Joe lost his mother on the day he was born. His grandmother Susan was sixty. She kept him, with Charley and Lillie to help, and he carried his mother's name, Williams, all his life.
 
 ## What is still open
 
-No paper made at the time has turned up that names Nancy as his mother, and nobody in the family knew who his father was. Two papers had a space for a father's name: Joe's death certificate, from Knox County, dated 31 January 1969, and the form he filled in himself to get a Social Security number.
+No paper made at the time has turned up that names Nancy as his mother, and nobody in the family knew who his father was.
+
+## Looking for his father
+
+In December 2026 five searches went after him. None found a name. There is no birth record to find: Anderson County stopped keeping its register of births in December 1899 and did not start again until July 1909, and Tennessee had no statewide register until 1908. Joe was born in the middle of that gap. His mother never married, either: in sixteen years there is one marriage of a Nancy Williams in the three counties, and that bride was a different woman.
+
+One paper could still name him. The county court could question an unmarried woman before her child was born, and order the father to put up a bond so that the county would not have to keep the child. Anderson County did this often. The book that would hold it is the court's minutes for April 1897 to September 1900. It is on no website. It is a reel of microfilm at Nashville, and nobody has read it. Joe also filled in his own application for a Social Security number, and that form asked for his father's full name. A copy has been asked for.
+
+Nancy died the day he was born, and that is the heart of it. A name like this usually survives because the mother tells somebody later. She had one day.
 
 ## Sources
 

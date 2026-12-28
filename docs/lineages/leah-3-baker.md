@@ -726,6 +726,7 @@ He sold his commission and settled in Dublin, where dishonest partners later los
 - **Work:** Captain, 86th Regiment
 - **Children:** Fourteen, between 1823 and 1845
 - **Buried:** Mount Jerome, Harold's Cross, Dublin
+- **Work:** Wine merchant in Dublin. Acheson and Usher, 65 Fleet Street, in 1830. Alone at 10 Fownes Street in 1832
 
 Brothers, sisters and others:
 
@@ -733,7 +734,7 @@ Brothers, sisters and others:
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Brandram Boileau Ussher.
 
-<details><summary>8 sources</summary>
+<details><summary>9 sources</summary>
 
 - [The Ussher Memoirs (1889)](https://archive.org/details/usshermemoirsorg00wrig). W. Ball Wright, Dublin. A family history made from the wills, parish registers and freemen's rolls of Dublin before most of them burned in 1922. It says plainly where a link is only believed.
 - [A Cyclopaedia of Canadian Biography (1888)](https://www.gutenberg.org/ebooks/57724). G. M. Rose. A long life of Bishop Ussher, written while he was alive and from his own account.
@@ -743,6 +744,7 @@ Brothers, sisters and others:
 - [Memorial and Biographical Record of Kansas City, 1896](https://ldsgenealogy.com/MO/books/A-memorial-and-biographical-record-of-Kansas-City-and-Jackson-County-Mo-part-51.htm). Clarence D. Ussher entry, part 51. Names both parents and Richard Beverly. Its remote pedigree contains conflicts.
 - [Thom’s Irish Who’s Who · Brandram Boileau Ussher](https://en.wikisource.org/wiki/Thom%27s_Irish_Who%27s_Who/Ussher%2C_Brandram_Boileau). Dublin birth, parents Richard Beverly and Henrietta, and first wife E. L. Thompson.
 - [The Peerage · Richard Beverly Ussher, no. 333060](https://ftp.thepeerage.com/p33306.htm). Cites Burke’s Irish Family Records, 1976, p. 1158. Richard’s marriage, parents and wife’s parents.
+- [The Gentleman's and Citizen's Almanack, 1830](https://archive.org/details/gentlemanscitize00wats_0/page/n509). Captain R. B. Usher at 21 Lower Mount Street, and Acheson and Usher, wine merchants, 65 Fleet Street. By 1832 he is alone at 10 Fownes Street.
 
 </details>
 
@@ -1308,16 +1310,18 @@ In 1816 he handed over a house in Suffolk Street when his daughter Emilia marrie
 - **Married:** Lucinda McAlpin, the widow Parkinson, 20 Mar 1789
 - **Married again:** a Miss Miler
 - **Buried:** 15 Jul 1823
+- **Work:** Apothecary, 62 Dame Street, Dublin, in 1794 and 1798. Usher and M'Alpin, 8 Suffolk Street, in 1807
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Richard Beverly Ussher.
 
-<details><summary>5 sources</summary>
+<details><summary>6 sources</summary>
 
 - [The Ussher Memoirs (1889)](https://archive.org/details/usshermemoirsorg00wrig). W. Ball Wright, Dublin. A family history made from the wills, parish registers and freemen's rolls of Dublin before most of them burned in 1922. It says plainly where a link is only believed.
 - [Marriage agreement of Emilia Usher and William Pasley, 22 November 1816](https://irishdeedsindex.net/mem.php?memorial=485298). Index to the Registry of Deeds. Her father is John Usher, doctor of medicine.
 - [A History of the Worshipful Company of Apothecaries of the City of Dublin (1916)](https://archive.org/details/b31352534). The list of governors has John Ussher in 1810 and Irwin McAlpin in 1812 and 1818. McAlpin still sat on a committee in December 1828.
 - [The Peerage · Richard Beverly Ussher, no. 333060](https://ftp.thepeerage.com/p33306.htm). Cites Burke’s Irish Family Records, 1976, p. 1158. Richard’s marriage, parents and wife’s parents.
 - [The Peerage · John Ussher of the 1758 generation](https://ftp.thepeerage.com/p33297.htm). Page 33297. John and Lucinda McAlpine, her father Irwin, his parents John and Maria. Compiled pedigree.
+- [The Treble Almanack, 1794 to 1807](https://archive.org/details/McGillLibrary-rbsc_treble-almanack-year-1807_Uncat1416-22047/page/n514). John Ussher, apothecary, 62 Dame Street in 1794 and 1798. In 1807 the firm is Usher and M'Alpin, apothecaries, 8 Suffolk Street.
 
 </details>
 
@@ -1352,9 +1356,10 @@ Died 22 August 1817 in Dublin, Ireland
 
 John was the son of an elder of the French church in Dublin, and its pastor married him in August 1781. The church met in the Lady Chapel of St Patrick's Cathedral. He lived in Fitzwilliam Square.
 
-His family were wholesale druggists. The business stayed in Bride Street, where his grandfather had sold wine. The Dublin firm of Boileau and Boyd was still trading about 1900, when it marked its two hundredth year.
+He married into the drug trade. His father-in-law George Wilson kept the shop at 88 Bride Street. By 1786 the directories call it Wilson and Boileau, and by 1794 John Theophilus is there alone. The firm went on under his sons and grandsons, and between 1847 and 1853 it was called Boileau and Usher. As Boileau and Boyd it was still trading in 1900, when it kept its two hundredth year.
 
 - **Married:** Jane Wilson, 4 Aug 1781
+- **Work:** Druggist, 88 Bride Street, Dublin
 
 Brothers, sisters and others:
 
@@ -1362,7 +1367,7 @@ Brothers, sisters and others:
 
 **How sure is this?** Named in a record. A record or published source names him as the father of Henrietta Boileau. One book gives his birthday as 20 December.
 
-<details><summary>6 sources</summary>
+<details><summary>10 sources</summary>
 
 - [Registers of the French churches of St Patrick and St Mary, Dublin (1893)](https://archive.org/details/registersoffrenc07stpa). Huguenot Society, vol. 7. The church books printed word for word in French.
 - [Huguenot Portraits, Proceedings of the Huguenot Society of London, vol. 14](https://archive.org/details/proceedingsofhug1419hugu). Descriptions of the Boileau pictures at Ketteringham in Norfolk. The same volume mentions the drug firm of Boileau and Boyd.
@@ -1370,6 +1375,10 @@ Brothers, sisters and others:
 - [Protestant Exiles from France (1871 and 1886)](https://archive.org/details/protestantexiles02agne_1). D. C. A. Agnew. He used the family's own printed pedigree and papers.
 - [The Peerage · Richard Beverly Ussher, no. 333060](https://ftp.thepeerage.com/p33306.htm). Cites Burke’s Irish Family Records, 1976, p. 1158. Richard’s marriage, parents and wife’s parents.
 - [The Peerage · John Theophilus Boileau](https://ftp.thepeerage.com/p17174.htm). Page 17174. Reports two December birth dates in 1755, parents Simeon and Magdalen, wife Jane Wilson.
+- [The Chemist and Druggist, 1 December 1900, page 134](https://archive.org/details/b19974760M1145/page/n37). An Irish Bicentenary: the history of the Dublin drug firm Boileau and Boyd, with a photograph of the old shop sign. It gives the firm's owners year by year from 1700.
+- [The Chemist and Druggist, 19 August 1950, page 242](https://archive.org/details/b19974760M3842). A later account of the firm. Robert Wilson died in 1714. His son George followed him. The younger George, the elder's nephew, took over in 1754 and was master of the apothecaries' guild about twenty years later.
+- [Wilson's Dublin Directory for 1780](https://archive.org/details/bim_eighteenth-century_wilsons-dublin-director_wilson_1780/page/n78). Page 81: Wilson (George) Druggist, 88 Bride Street. Page 21: Boileau (Magdalen) Merchant, 41 Phrapper Lane.
+- [The Treble Almanack for 1786, page 104](https://archive.org/details/bim_eighteenth-century_the-treble-almanack-for-_1786/page/n384). Wilson and Boileau, Druggists, 88 Bride Street. The directory of 1794 has John Theophilus Boileau there alone.
 
 </details>
 

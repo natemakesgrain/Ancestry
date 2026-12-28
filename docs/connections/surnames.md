@@ -62,7 +62,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Bawler | 1 | Living Baker | Dorothy Bawler |
 | Baylie | 2 | Living Baker | Francis Baylie, Framlingham, Suffolk, England |
 | Baynham | 2 | Carolyn Lavelle Midkiff | Thomas Baynham, Mitcheldean, Gloucestershire, England (1422–1500) |
-| Beach | 1 | Living Williams | [Elizabeth Beach](../lineages/david-2-williams.md#d175), Tennessee (about 1828 to after 1870) |
+| Beach | 2 | Living Williams | Tabitha Beach, South Carolina or North Carolina (about 1786 to after 1850) |
 | Beal | 10 | Living Baker | Rev. Edward Beal, Wramplingham, Norfolk, England (about 1550–1612) |
 | Beale | 1 | Living Baker | Susanna Beale, Wilby, Norfolk, England (1585–1628) |
 | Beaman | 2 | Living Baker | Gamaliel Beaman, Shropshire, England (Born 1593) |
@@ -145,7 +145,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Brooks | 7 | Adrian F. Hendrix, Carolyn Lavelle Midkiff, Living Baker | Capt. Thomas Brooks, Pattingham, Staffordshire, England (1641–1734) |
 | Brouche | 1 | Living Baker | Margaret Brouche, Chester, Cheshire, England (1587–1628) |
 | Broughton | 2 | Living Baker | John Broughton, Northampton, Massachusetts (Died 1662) |
-| Brown | 7 | Living Williams, Living Baker | Francis Brown, Rye, New York (before 1630–1708) |
+| Brown | 8 | Living Williams, Living Baker | Francis Brown, Rye, New York (before 1630–1708) |
 | Browne | 12 | Carolyn Lavelle Midkiff, Living Baker | Thomas Browne |
 | Bruce | 4 | Carolyn Lavelle Midkiff | John Bruce, Fordyce, Aberdeenshire, Scotland (1690–1748) |
 | Brushett | 1 | Living Baker | Christobel Brushett, Dorset, England (about 1592–1655) |
@@ -153,7 +153,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Brückmann | 3 | Terry R. Jones | Bernhard Brückmann, Stetten am Heuchelberg, Württemberg, Germany (about 1607–1661) |
 | Bugg | 5 | Carolyn Lavelle Midkiff | Samuel Bugg, Brandeston, Suffolk, England (1640–1716) |
 | Bugge | 1 | Carolyn Lavelle Midkiff | Samuel Bugge, Barking, Suffolk, England (1585–1654) |
-| Bullock | 2 | Living Williams | [William Bullock](../lineages/david-2-williams.md#d174), Tennessee (about 1825 to after 1870) |
+| Bullock | 3 | Living Williams | John Bullock, Halifax County, Virginia (about 1795 to about 1834) |
 | Bunce | 1 | Living Baker | Katherine Bunce, Braintree, Essex, England (about 1615–1683) |
 | Bunker | 3 | Living Baker | John Bunker, Tingrith, Bedfordshire, England (1568–1623) |
 | Burgess | 4 | Living Baker | Thomas Burgess, England (about 1603–1685) |
@@ -291,7 +291,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Drayton | 1 | Carolyn Lavelle Midkiff | Ann Drayton, Northamptonshire, England (1449 to before 1492) |
 | Dryden | 4 | Carolyn Lavelle Midkiff | William Dryden, Walton, Cumberland, England |
 | Dumas | 1 | Carolyn Lavelle Midkiff | Marie-Antoinette Dumas, Suffolk, England (about 1604–1655) |
-| Duncan | 5 | Adrian F. Hendrix | Peter Duncan, Edinburgh, Scotland (1624–1676) |
+| Duncan | 6 | Living Williams, Adrian F. Hendrix | Peter Duncan, Edinburgh, Scotland (1624–1676) |
 | Dunham | 4 | Living Baker | John Dunham, England (about 1589–1669) |
 | Dyer | 2 | Living Baker | Thomas Dyer, England (1612–1676) |
 | Early | 1 | Living Baker | Margaret Early, London, England (1615–1680) |
@@ -453,6 +453,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Harvey | 2 | Living Baker | Richard Harvey, Ilkeston, Derbyshire, England (about 1579–1616) |
 | Haseltine | 4 | Living Baker | Robert Haseltine, England (Died 1674) |
 | Hatch | 12 | Living Baker | John at Hatch, Kent, England (about 1415 to about 1464) |
+| Hatmaker | 3 | Living Williams | Francis Hatmaker, Campbell County, Tennessee (before 1768 to about 1838) |
 | Hawes | 11 | Living Baker | Thomas Hawes, Solihull, Warwickshire, England (Born about 1390) |
 | Hawkins | 1 | Living Baker | Elizabeth Hawkins, Tingrith, Bedfordshire, England (1592–1652) |
 | Hawley | 7 | Living Baker | Joseph Hawley (1603–1690) |
@@ -487,7 +488,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Hind | 2 | Adrian F. Hendrix | Thomas Hind, England (1577–1652) |
 | Hinson | 1 | Carolyn Lavelle Midkiff | Rebecca Hinson, England (about 1595–1682) |
 | Hinton | 1 | Living Baker | Elizabeth Hinton, Lapworth, Warwickshire, England (Born about 1539) |
-| Hirsz | 1 | Ernest Topper | [Małka Hirsz](../lineages/leah-1-ernest-topper.md#l39) (Died by 1890) |
+| Hirsz | 1 | Ernest Topper | [Małka Siebzehner or Hirsz](../lineages/leah-1-ernest-topper.md#l39) (Died by 1890) |
 | Hitch | 1 | Living Baker | Margaret Hitch |
 | Hobart | 4 | Living Baker | Edmund Hobart, Hingham, Norfolk, England (about 1575–1647) |
 | Hodsoll | 3 | Living Baker | John Hodsoll, Stansted, Kent, England |
@@ -571,7 +572,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Kiltole | 2 | Living Baker | Richard Kiltole |
 | Kimberly | 6 | Living Baker | Abraham Kimberly (1551–1606) |
 | Kinchetskie | 2 | Paula Eisenstein | [Ezekiel Kinchetskie](../lineages/leah-4-paula-eisenstein.md#l126), Russian Empire |
-| King | 2 | Living Williams, Adrian F. Hendrix | Elizabeth King, Montgomery County, Virginia (about 1803–1883) |
+| King | 2 | Living Williams, Adrian F. Hendrix | Elizabeth King, Virginia (about 1803–1883) |
 | Kingman | 4 | Living Baker | Henry Kingman (1593–1667) |
 | Kinnier | 1 | Living Baker | Eleanor Kinnier (about 1717–1806) |
 | Kitchen | 3 | Adrian F. Hendrix | William Kitchen Sr., Dronfield, Derbyshire, England (about 1610–1657) |
@@ -652,7 +653,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Marets | 1 | Carolyn Lavelle Midkiff | Jean des Marets (Died after 1643) |
 | Maris | 2 | Carolyn Lavelle Midkiff | Juriaen Maris (Died after 1728) |
 | Markley | 1 | Living Baker | Elizabeth Markley, Hawkhurst, Kent, England (about 1584 to before 1636) |
-| Markus | 3 | Barbara Ruth Friedman | [Orel Markus](../lineages/leah-2-barbara-friedman.md#l84), Lithuania |
+| Markus | 5 | Barbara Ruth Friedman | [Zusman Markus](../lineages/leah-2-barbara-friedman.md#l168), Lithuania |
 | Marsead | 2 | Living Baker | Joan Marsead, Thorley, Hertfordshire, England |
 | Marshal | 2 | Living Baker | William Marshal, Earl of Pembroke, England (about 1147–1219) |
 | Marshfield | 2 | Living Baker | Thomas Marshfield, Exeter, Devon, England (1598–1675) |
@@ -734,7 +735,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Noyon | 3 | Living Baker | Jean de Noyon Sr. |
 | Nugent | 2 | Living Baker | Alicia Nugent |
 | Nye | 6 | Living Baker | Oliver Nye Sr., Ockley, Surrey, England (1561–1612) |
-| O'Dell | 4 | Living Williams | [Lewis O'Dell](../lineages/david-2-williams.md#d172), Tennessee (about 1807 to after 1870) |
+| O'Dell | 4 | Living Williams | [Lewis O'Dell](../lineages/david-2-williams.md#d172), Tennessee (about 1807 to after 1871) |
 | O'Neil | 1 | Carolyn Lavelle Midkiff | Mary Margaret O'Neil, County Tyrone, Ireland (1717–1780) |
 | Osborne | 5 | Living Baker | Thomas Osborne, Ashford, Kent, England (Died 1611) |
 | Otis | 7 | Living Baker | Richard Otis, Glastonbury, Somerset, England (Died after 1611) |
@@ -835,7 +836,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Ripley | 4 | Living Baker | William Ripley, Hingham, Massachusetts (Died 1656) |
 | Ripperdan | 2 | Carolyn Lavelle Midkiff | Frederick Ripperdan, Mercer County, Kentucky (about 1749–1829) |
 | Rives | 5 | Carolyn Lavelle Midkiff | Timothy Rives, Oxford, England (about 1625 to before 1692) |
-| Rivka | 1 | Barbara Ruth Friedman | [Mere Rivka](../lineages/leah-2-barbara-friedman.md#l43) (Died before 1883) |
+| Rivka | 2 | Barbara Ruth Friedman | [Sora Rivka](../lineages/leah-2-barbara-friedman.md#l41), Lithuania (Died before 1896) |
 | Roach | 5 | Adrian F. Hendrix | Henry Roach |
 | Robinson | 12 | Carolyn Lavelle Midkiff, Living Baker | John Robinson, Sturton-le-Steeple, Nottinghamshire, England (about 1550 to before 1614) |
 | Rochemore | 1 | Living Baker | Anne de Rochemore (Died 1667) |
@@ -859,7 +860,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Saint-Léger | 1 | Living Baker | Magdelaine Boisrond de Saint-Léger |
 | Salway | 1 | Living Baker | Henry Salway, Corsham, Wiltshire, England (1638 to before 1684) |
 | Salwaye | 2 | Living Baker | John Salwaye, Corsham, Wiltshire, England (Born 1577) |
-| Salz | 3 | Ernest Topper | [Abraham Salz](../lineages/leah-1-ernest-topper.md#l74), Tarnów, Galicia (about 1805–1853) |
+| Salz | 5 | Ernest Topper | [Chyl Salz](../lineages/leah-1-ernest-topper.md#l148), Tarnów, Galicia (about 1756–1810) |
 | Samwell | 2 | Living Baker | Richard Samwell, Edgcote, Northamptonshire, England (Died 1519) |
 | Sander | 3 | Carolyn Lavelle Midkiff | Richard Sander, Charlwood, Surrey, England (1452–1480) |
 | Sanders | 3 | Terry R. Jones, Carolyn Lavelle Midkiff, Living Baker | John Sanders, Acadia, New France (about 1587–1670) |
@@ -1012,7 +1013,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Vere | 1 | Carolyn Lavelle Midkiff | Constance Vere, Wappenham, Northamptonshire, England (Died 1499) |
 | Verney | 6 | Carolyn Lavelle Midkiff | Sir John Verney (about 1450–1505) |
 | Vessey | 2 | Living Baker | Thomas Vessey, Little Baddow, Essex, England |
-| Vickers | 1 | Living Williams | [Delilah Vickers](../lineages/david-2-williams.md#d183), Tennessee (1805–1880) |
+| Vickers | 1 | Living Williams | [Delilah Vickers](../lineages/david-2-williams.md#d183), Tennessee (about 1796 to after 1880) |
 | Vidal | 1 | Living Baker | Félice Vidal |
 | Vignolles | 5 | Living Baker | Etienne de Vignolles |
 | Villages | 1 | Living Baker | Gabrielle de Villages |
@@ -1040,7 +1041,7 @@ Every surname in the tree, the grandparent whose line it belongs to, and the old
 | Wathen | 3 | Living Baker | George Wathen, Bristol, England (about 1563–1641) |
 | Watkins | 2 | Carolyn Lavelle Midkiff | Isham Watkins (about 1744–1816) |
 | Watson | 1 | Living Baker | Isabel Watson |
-| Webb | 4 | Terry R. Jones, Living Williams, Living Baker | John Webb, England (about 1615–1670) |
+| Webb | 6 | Terry R. Jones, Living Williams, Living Baker | John Webb, England (about 1615–1670) |
 | Weinstein | 3 | Barbara Ruth Friedman | [Meyer Weinstein](../lineages/leah-2-barbara-friedman.md#l44), the Russian Empire |
 | Welbeck | 2 | Living Baker | John Welbeck |
 | Welch | 1 | Carolyn Lavelle Midkiff | Rebecca Welch, Essex County, Virginia (1642–1679) |

@@ -8,9 +8,9 @@ At about 7:20 on the morning of Monday, 19 May 1902, the Fraterville coal mine i
 
 ![Engraving of about fifty men and boys in hats and rough coats, crowded together outdoors under a big tree. Several look straight at the viewer.](../../pictures/coal-creek-miners-1892.jpg)
 
-*Miners meeting at Coal Creek in 1892, when they were fighting to keep convict labor out of the mines. Nobody in the picture is named, but the [O'Dells](../lineages/david-2-williams.md#d86) and [Pittmans](../lineages/david-2-williams.md#d85) were living in the valley by 1880.* Harper's Weekly, 27 August 1892, drawn from a photograph. Public domain.
+*Miners meeting at Coal Creek in 1892, when they were fighting to keep convict labor out of the mines. Nobody in the picture is named. [Creed O'Dell](../lineages/david-2-williams.md#d86) was very probably one of the miners [let out on bond](../stories/imprisoned-miners.md) at Coal Creek on 26 August that year, and the [Pittmans](../lineages/david-2-williams.md#d85) were living in the valley by 1880.* Harper's Weekly, 27 August 1892, drawn from a photograph. Public domain.
 
-Frank had married [Maggie O'Dell](../lineages/david-2-williams.md#d43) on Christmas Eve, not quite five months before. She was 18 and expecting a baby. She seems to have lost a brother that morning as well: David P. O'Dell, 20. The cemetery records call his parents Caleb O'Dell and Martha Bullock. Caleb was probably a slip for her father, [Creed](../lineages/david-2-williams.md#d86).
+Frank had married [Maggie O'Dell](../lineages/david-2-williams.md#d43) on Christmas Eve, not quite five months before. She was 18 and expecting a baby. She seems to have lost a brother that morning as well: David P. O'Dell, 20. The cemetery records call his parents Caleb O'Dell and Martha Bullock. Caleb was probably a slip for her father, [Creed](../lineages/david-2-williams.md#d86). Three more of the dead, the brothers Andrew, Frank and William Reynolds, were very probably first cousins of her mother. See [three boys in Hannah's house](../stories/hannahs-boys.md).
 
 Maggie's daughter was born on 15 December 1902, 210 days after the explosion, and she gave her Frank's names. William Frank became [Willie Frances](../lineages/david-2-williams.md#d21).
 
@@ -33,7 +33,7 @@ Frank and Hillery are buried in the Miners' Circle at Leach Cemetery in Rocky To
 
 *The Miners' Circle at Leach Cemetery in Rocky Top, for the men killed at Fraterville in 1902. [Frank Pitman](../lineages/david-2-williams.md#d42) and his brother Hillery are buried here. The stone in the middle names the 184 who could be identified.* Brian Stansberry, 2009. CC BY 3.0, resized.
 
-Maggie married again and had nine more children. She lived until 1969.
+Maggie [took the coal company to court](../stories/maggie-in-court.md). She married again in August 1904 and had nine more children. She lived until 1969.
 
 ## Cross Mountain, 1911
 
@@ -51,14 +51,14 @@ The full list of the dead has none of David's direct ancestors on it. The disast
 
 **Buried in Circle Cemetery:** [Spencer Lee Williams](../lineages/david-2-williams.md#d10), [Joseph Richard Williams](../lineages/david-2-williams.md#d20), [Willie Frances Pittman](../lineages/david-2-williams.md#d21), [Charlie Columbus Brown](../lineages/david-2-williams.md#d22), [Lou Eva Smiddy](../lineages/david-2-williams.md#d23), [Maggie Dean O'Dell](../lineages/david-2-williams.md#d43), [Mark Smiddy](../lineages/david-2-williams.md#d46), [Lucinda Hutson](../lineages/david-2-williams.md#d47)
 
-## Same surnames, not yet connected
+## Other names on the lists
 
-Other names on the two casualty lists match families in David's tree. John McKamey was very probably an uncle of [Julia McKamey](../lineages/david-1-terry-jones.md#d37), so his three sons were her cousins. The others haven't been tied to the tree so far.
+More of the dead were family, or very probably family. Edward Smiddy was a brother of [Mark Smiddy](../lineages/david-2-williams.md#d46), and Joseph Smiddy was very probably another. Andrew Woods and his son Charley, and Joel Woods and his boy John, were very probably relatives of Mark's mother, [Mary](../lineages/david-2-williams.md#d93). John McKamey was very probably an uncle of [Julia McKamey](../lineages/david-1-terry-jones.md#d37), so his three sons were her cousins. The others haven't been tied to the tree so far.
 
 - Fraterville: John McKamey and three of his sons, Samuel M. Disney, William Scott Hutson, John M. White, Mack C. Foust and James Marshall Leach
 - Cross Mountain: Melvin McKamey, Sill Hutson, James Foust, and four men named White
 
-> Only part of the Fraterville list could be checked. The names of men buried at Leach Cemetery are online. A complete list of the 184 named victims was not found, so relatives buried elsewhere may be missing here.
+> The names of 184 of the dead of Fraterville, each with the place of the grave, were printed in the Knoxville Sentinel on 14 June 1902 and again on 20 May 1905.
 
 ## Sources
 

@@ -10,7 +10,7 @@ The habit runs all through the Tarnów registers.
 - Her cousin Marya Blume, born in May 1897, was named for their grandmother [Marjem Blume Salz](../lineages/leah-1-ernest-topper.md#l37), who had died the August before.
 - [Naftali Lubasch](../lineages/leah-1-ernest-topper.md#l38) called a son Samuel in 1849, two years after [Samuel Lubasch](../lineages/leah-1-ernest-topper.md#l76) died at the same house number.
 
-That last one was only a clue until December 2026, when Naftali's own death entry turned up. It says he was a son of Samuel Lubasch, glazier. The step before that is still worked out from names and house numbers. It leads to an older [Naftaly Lubasch](../lineages/leah-1-ernest-topper.md#l152), a glazier too, born about 1765, when Tarnów still belonged to the Kingdom of Poland. He is the earliest ancestor found on the Topper and Leisten side.
+That last one was only a clue until December 2026, when Naftali's own death entry turned up. It says he was a son of Samuel Lubasch, glazier. The step before that is still worked out from names and house numbers. It leads to an older [Naftaly Lubasch](../lineages/leah-1-ernest-topper.md#l152), a glazier too, born about 1765, when Tarnów still belonged to the Kingdom of Poland. He is one of the earliest ancestors found on the Topper and Leisten side.
 
 1. [Ernest Topper](../lineages/leah-1-ernest-topper.md#l4), 1929–2019
 2. [Amalie Leisten](../lineages/leah-1-ernest-topper.md#l9), 1891–1969

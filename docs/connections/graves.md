@@ -6,11 +6,14 @@ Every grave the records name, line by line, nearest generations first. If you vi
 
 | Person | Dates | Grave |
 |---|---|---|
-| [William Calvin Jones](../lineages/david-1-terry-jones.md#d16) (D16) | 1882–1955 | Circle Cemetery, Briceville |
-| [Martha Jane Disney](../lineages/david-1-terry-jones.md#d17) (D17) | 1888–1971 | Circle Cemetery, Briceville |
+| [William Calvin Jones](../lineages/david-1-terry-jones.md#d16) (D16) | 1882–1955 | Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 5 Oct 1955 |
+| [Martha Jane Disney](../lineages/david-1-terry-jones.md#d17) (D17) | 1888–1971 | Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 30 Nov 1971 |
 | [Woody White](../lineages/david-1-terry-jones.md#d18) (D18) | 1899–1973 | Laurel Grove Cemetery, Anderson County |
+| [Dora Braden](../lineages/david-1-terry-jones.md#d19) (D19) | 1899–1965 | Laurel Grove Cemetery, Anderson County |
 | [John M. Jones](../lineages/david-1-terry-jones.md#d32) (D32) | 1861–1925 | Foust Cemetery, 27 Jul 1925 |
+| [John Hugh Disney](../lineages/david-1-terry-jones.md#d34) (D34) | 1867 to about 1898 | Disney Cemetery, Rocky Top, by a grave index |
 | [Oliver White](../lineages/david-1-terry-jones.md#d36) (D36) | about 1872–1948 | Circle Cemetery, Briceville |
+| [William Braden](../lineages/david-1-terry-jones.md#d38) (D38) | 1869–1937 | Indian Bluff Cemetery |
 | [John J. White](../lineages/david-1-terry-jones.md#d72) (D72) | about 1847–1917 | Circle Cemetery, Briceville |
 | [Nancy Cooper](../lineages/david-1-terry-jones.md#d73) (D73) | about 1845–1917 | Circle Cemetery, Briceville |
 | [Ephraim Cooper](../lineages/david-1-terry-jones.md#d146) (D146) | about 1818–1864 | Andersonville National Cemetery, Georgia, grave 2632 |
@@ -23,20 +26,21 @@ Every grave the records name, line by line, nearest generations first. If you vi
 |---|---|---|
 | [Spencer Lee Williams](../lineages/david-2-williams.md#d10) (D10) | 1921–1979 | Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 10 May 1979 |
 | [Joseph Richard Williams](../lineages/david-2-williams.md#d20) (D20) | 1900–1969 | Circle Cemetery, Briceville, by the grave index. The newspaper said Leach Cemetery |
-| [Willie Frances Pittman](../lineages/david-2-williams.md#d21) (D21) | 1902–1985 | Circle Cemetery, Briceville |
+| [Willie Frances Pittman](../lineages/david-2-williams.md#d21) (D21) | 1902–1985 | Circle Cemetery, Briceville, after a funeral at her church on 24 Feb 1985 |
 | [Charlie Columbus Brown](../lineages/david-2-williams.md#d22) (D22) | 1897–1978 | Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 6 Apr 1978 |
 | [Lou Eva Smiddy](../lineages/david-2-williams.md#d23) (D23) | 1905–1976 | Circle Cemetery, Briceville |
 | [William Frank Pitman](../lineages/david-2-williams.md#d42) (D42) | about 1878–1902 | Miners' Circle, Leach Cemetery, Rocky Top |
 | [Maggie Dean O'Dell](../lineages/david-2-williams.md#d43) (D43) | 1884–1969 | Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 16 Nov 1969 |
 | [Joseph William Brown](../lineages/david-2-williams.md#d44) (D44) | 1856–1923 | Lowe and Brown Cemetery, Briceville |
-| [Nancy Bell Harness](../lineages/david-2-williams.md#d45) (D45) | 1868–1929 | Circle Cemetery, Briceville, 31 Dec 1929 |
+| [Nancy Bell Harness](../lineages/david-2-williams.md#d45) (D45) | about 1868–1929 | Circle Cemetery, Briceville, 31 Dec 1929 |
 | [Mark Smiddy](../lineages/david-2-williams.md#d46) (D46) | 1872–1947 | Circle Cemetery, Briceville, after a funeral at Laurel Branch Baptist Church on 3 Oct 1947 |
 | [Lucinda Hutson](../lineages/david-2-williams.md#d47) (D47) | 1872–1955 | Circle Cemetery, Briceville, 9 May 1955 |
 | [Susan Rodgers](../lineages/david-2-williams.md#d83) (D83) | about 1840–1925 | Fairview, Oliver Springs |
+| [James F. Smiddy](../lineages/david-2-williams.md#d92) (D92) | about 1847–1886 | Sharp's Cemetery, Caryville, Campbell County. The stone says James Smithers |
 | [Anthony Hutson](../lineages/david-2-williams.md#d94) (D94) | about 1841–1914 | New Indian Creek Cemetery, Campbell County. Moved there from Indian Creek on 26 Nov 1934 |
 | [Eliza Thomas](../lineages/david-2-williams.md#d95) (D95) | about 1841–1891 | New Indian Creek Cemetery, Campbell County. Moved there from Indian Creek on 26 Nov 1934 |
 | [Reuben Decima Smiddy](../lineages/david-2-williams.md#d184) (D184) | about 1815–1863 | Camp Nelson National Cemetery, Kentucky |
-| [Rev. James Cole Hutson](../lineages/david-2-williams.md#d188) (D188) | 1821–1898 | New Indian Creek Cemetery, Campbell County. Moved there from Indian Creek in Nov 1934 |
+| [Rev. James Coal Hutson](../lineages/david-2-williams.md#d188) (D188) | 1821–1898 | New Indian Creek Cemetery, Campbell County. Moved there from Indian Creek in Nov 1934 |
 | [Isabella Gray](../lineages/david-2-williams.md#d189) (D189) | 1819–1887 | New Indian Creek Cemetery, Campbell County. Moved there from Indian Creek on 27 Nov 1934 |
 
 ## The Adrian F. Hendrix line

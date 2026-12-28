@@ -74,7 +74,7 @@ The grandfather would be Terry's 4× great-grandfather and David's 6× great-gra
 - The Cherokee rolls and emigration lists of 1817 to 1835, checked for a James, Jerry or Landon Haynes, Haines or Hanes.
 - Carter County court minutes from about 1805 to 1820. An unmarried mother was often made to name the father.
 - Nancy Brown's earlier claim of 1896, which she said was stamped and returned to her.
-- Martha Disney Jones's death certificate from 1971. It should confirm that her mother was [Hiley Loy](../lineages/david-1-terry-jones.md#d35), the one step in this path that still rests on a family tree.
+- The steps from Terry back to Serelda need nothing more. Each one is in a record. [Martha Disney's](../lineages/david-1-terry-jones.md#d17) Social Security file, for one, names her mother as [Hiley Loy](../lineages/david-1-terry-jones.md#d35).
 
 > None of this bears on tribal citizenship. The Cherokee tribes decide that from their own rolls, and nobody in this line has been found on one. Other online claims of Native ancestry in this family are in [Famous ancestors who aren't ours](../stories/left-out.md).
 

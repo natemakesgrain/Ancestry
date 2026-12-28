@@ -23,7 +23,7 @@
 - **[Susan Williams's family](../lineages/david-2-williams.md#d83).** Her pension file in Washington, widow's certificate 593,191
 - **[Proof of Maggie O'Dell's parents](../lineages/david-2-williams.md#d43).** Her death certificate of November 1969, from Anderson County, Tennessee
 - **[John M. Jones's father](../lineages/david-1-terry-jones.md#d32).** Court and school records of Campbell County, Tennessee, from the 1860s
-- **[Elizabeth Webb's parents](../lineages/david-1-terry-jones.md#d39).** A newspaper notice of September 1920, or the family Bible her sons had in the 1940s
+- **[Elizabeth Webb's parents](../lineages/david-1-terry-jones.md#d39).** The Clinton paper of September 1920, or the family Bible her sons had in the 1940s
 - **[William Pittman's parents](../lineages/david-2-williams.md#d84).** The census of 1870 in the mountains of western North Carolina, page by page
 - **[Thompson Hendrix's parents](../lineages/david-3-adrian-hendrix.md#d48).** A parent's note for his wedding of February 1841, or his obituary of January 1885
 - **[Proof of James Ward's parents](../lineages/david-4-carolyn-midkiff.md#d116).** A deed that names the children of old John Ward of Daviess County, Kentucky
@@ -38,8 +38,8 @@
 
 - **[The town where Lena Weinstein was born](../lineages/leah-2-barbara-friedman.md#l11).** The Pinsk birth book for the summer of 1896, if it survives, or a paper in a family drawer
 - **[Where Max Friedman died and is buried](../lineages/leah-2-barbara-friedman.md#l20).** A New York death certificate from between June 1915 and January 1920
-- **[Whether Bessie Weinstein's family came from Karolin](../lineages/leah-2-barbara-friedman.md#l46).** The birth entry of March 1861, and the Hebrew on her gravestone in Queens
-- **[Blima Herz's maiden name](../lineages/leah-1-ernest-topper.md#l35).** The Jewish registers of Radomyśl Wielki, if they survive
+- **[Whether Bessie Weinstein's family came from Karolin](../lineages/leah-2-barbara-friedman.md#l46).** The Hebrew on her gravestone in Queens, which should give her father's name. The birth entry of March 1861 has been read, and it doesn't settle the question
+- **[Blima Herz's maiden name](../lineages/leah-1-ernest-topper.md#l35).** The Jewish registers of Radomyśl Wielki, but no list found so far has any
 - **[What became of Alexander Richards](../lineages/leah-4-paula-eisenstein.md#l60).** Newspapers and town records of Idaho Springs, Colorado, 1888 to 1905
 - **[Rachel Ukrainsky's home town](../lineages/leah-4-paula-eisenstein.md#l59).** Her son Jacob Luxemberg's citizenship papers, from before 1910
 - **[Breina Levy's parents](../lineages/leah-4-paula-eisenstein.md#l115).** The gravestone of Reuben Levy, who sold goods to peddlers in Bayard Street

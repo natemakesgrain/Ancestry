@@ -4,7 +4,7 @@
 
 Charley Williams was 24 and digging coal when his nephew [Joe](../lineages/david-2-williams.md#d20) was born in July 1900. Ten years later he was the head of a house in Briceville, Tennessee. His own marriage had ended in divorce. He had his mother [Susan](../lineages/david-2-williams.md#d83) with him, his sister Lillie, and Joe.
 
-He was still sharing a home with Susan in 1920. When she died in 1925 he gave the details for her death certificate, and he couldn't say who her parents were. But in 1943, when he was 66, he applied for a Social Security number, and on the form he gave his mother's name: Susan Rogers. That is how her maiden name was found.
+He was still sharing a home with Susan in 1920. When she died in February 1925 he gave the details for her death certificate, and he couldn't say who her parents were. That May the government paid him back for her last costs, out of [her soldier's widow's pension](../stories/thirty-dollars.md). But in 1943, when he was 66, he applied for a Social Security number, and on the form he gave his mother's name: Susan Rogers. That is how her maiden name was found.
 
 Charley died at home in Briceville on 25 January 1944 and was buried at Fairview, near Oliver Springs, where Susan was. The man who gave the details for his certificate was a Mr. Joe Williams of Briceville. It was almost certainly the boy he had brought up.
 

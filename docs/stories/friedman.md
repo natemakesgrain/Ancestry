@@ -10,7 +10,7 @@ Mamie died in July 1939 and is buried in Flushing, in Queens. Her stone has her 
 
 ## The books of Keidan
 
-Keidan is Kėdainiai, in the middle of Lithuania, and many of its Jewish registers survive. On 17 June 1881 a couple was married there, both of them 19. The groom was Zusman Markus, son of [Eliash](../lineages/leah-2-barbara-friedman.md#l40). Zusa and Zusia are both short for Zusman. The bride was Mushe Markus, daughter of [Zekharia](../lineages/leah-2-barbara-friedman.md#l42). When they had a son two years later, the clerk wrote her name in full: Mushe Blume. She was a Markus before the wedding and a Markus after it, and in New York the papers of six of her children give her maiden name as Marcus.
+Keidan is Kėdainiai, in the middle of Lithuania, and many of its Jewish registers survive. On 17 June 1881 a couple was married there, both of them 19. The groom was Zusman Markus, son of [Eliash](../lineages/leah-2-barbara-friedman.md#l40). Zusa and Zusia are both short for Zusman. The bride was Mushe Markus, daughter of [Zekharia](../lineages/leah-2-barbara-friedman.md#l42). When they had a son two years later, the clerk wrote her name in full: Mushe Blume. She was a Markus before the wedding and a Markus after it. She and Zusman were probably first cousins, though that isn't proven. In New York the papers of six of her children give her maiden name as Marcus.
 
 ![Two white synagogues with grey roofs stand side by side on a cobbled square, under a deep blue sky with one bright cloud.](../../pictures/keidan-synagogues.jpg)
 
@@ -20,7 +20,7 @@ Keidan is Kėdainiai, in the middle of Lithuania, and many of its Jewish registe
 
 The son born in Keidan was Ruvin Movsha, and the day was 16 November 1883. In September 1918 a tailor in Altoona, Pennsylvania, filled in his draft card. His name was Mayer R. Friedman, and his marriage record names his parents as Max and Mary Marcus. He wrote that he was born on 16 November 1883. In other papers he changed the year, but never the day. His own gravestone has other names on it: Meir, son of Maks.
 
-So the Friedmans had been Markuses in Lithuania. Why they changed isn't known.
+So the Friedmans had been Markuses in Lithuania. Why they changed isn't known. A tailor who was very probably Max's brother kept the old name. In 1910 he was living [in the same part of Altoona as Mayer](../stories/two-tailors.md).
 
 1. Leah, Living
 2. Living Topper, Living
@@ -31,7 +31,7 @@ So the Friedmans had been Markuses in Lithuania. Why they changed isn't known.
 
 ## Coming over
 
-Max came first, about 1889 or 1890. Mamie followed with children who had been born in Lithuania. About fifty years later Rebecca wrote that she had come from London and landed in New York in March 1892. She was a small girl, so her mother was surely with her. Other papers give other years. The family lived in Philadelphia for a while, and Louis was born there about 1893. His daughter [Barbara](../lineages/leah-2-barbara-friedman.md#l5) remembered that he never had a birth certificate. His papers give him four different birthdays.
+Max came first, about 1889 or 1890. Mamie followed with children who had been born in Lithuania. About fifty years later Rebecca wrote that she had come from London and landed in New York in March 1892. She was a small girl, so her mother was surely with her. London fits, because Peisakh Markus, who was very probably Max's brother, had a son born there in May 1890. Other papers give other years. The family lived in Philadelphia for a while, and Louis was born there about 1893. His daughter [Barbara](../lineages/leah-2-barbara-friedman.md#l5) remembered that he never had a birth certificate. His papers give him four different birthdays.
 
 In June 1905 they were on Monroe Street in Manhattan. The very next household was Rebecca, 19, with a husband and a baby. Ten years later the family had moved to Clinton Street. Morris worked in a clothing store, Harry was a ticket agent, Louis was a clerk for a stockbroker and Abe was a shipping clerk. On the first weekend of June 1915 Harry got married on the Saturday and Morris on the Sunday.
 

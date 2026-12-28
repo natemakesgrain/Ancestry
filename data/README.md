@@ -2,7 +2,7 @@
 
 | File | What it is | Open it with |
 |---|---|---|
-| `family-tree.ged` | The whole tree in GEDCOM 5.5.1, the format every family tree program can read. 3,142 people, 1,748 families, 1,678 sources | Ancestry, FamilySearch, MyHeritage, Gramps, RootsMagic, Family Tree Maker |
+| `family-tree.ged` | The whole tree in GEDCOM 5.5.1, the format every family tree program can read. 3,158 people, 1,758 families, 1,953 sources | Ancestry, FamilySearch, MyHeritage, Gramps, RootsMagic, Family Tree Maker |
 | `people.csv` | One line per place in the tree, with dates, places, relationship and evidence | Excel, Google Sheets, Numbers |
 | `sources.csv` | Every source with its link | Excel, Google Sheets, Numbers |
 

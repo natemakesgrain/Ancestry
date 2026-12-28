@@ -2,7 +2,7 @@
 
 *Ephraim Cooper went to war at 43. His widow had to prove that their children had been born.*
 
-[Ephraim Cooper](../lineages/david-1-terry-jones.md#d146) was a farmer in Campbell County, Tennessee, with a wife and eleven children. In the summer of 1861 Tennessee left the Union, and he was 43. On 2 August he put his name down with a neighbor, Joseph Cooper, who was raising a company at Jacksboro for the other side. They crossed into Kentucky by night. On 8 August a hundred and one of them joined the Union army at Williamsburg.
+[Ephraim Cooper](../lineages/david-1-terry-jones.md#d146) was a farmer in Campbell County, Tennessee, with a wife and eleven children. In the summer of 1861 Tennessee left the Union, and he was 43. At the start of August he put his name down with a neighbor, Joseph Cooper, who was raising a company at Jacksboro for the other side. They crossed the Cumberland Mountains into Kentucky by night. Cooper's brothers-in-law John, Anthony and Reuben Hutson were in the company too. They were brothers of the preacher [James Hutson](../lineages/david-2-williams.md#d188). On 8 August a hundred and one of them joined the Union army at Williamsburg. One of the others was Mark Woods, very probably an uncle of [Mark Smiddy](../lineages/david-2-williams.md#d46). See [the first two days of August](../stories/first-august.md).
 
 He was captured on 27 November 1863 near Sulphur Springs, Tennessee. By New Year he was in a prison in Richmond. In March the Confederates sent him on to a new camp in Georgia, called Andersonville. It was a field with a fence around it, and some 45,000 men passed through it. Nearly 13,000 of them are buried there. Ephraim died on 29 June 1864. He is in grave 2632.
 

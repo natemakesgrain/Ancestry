@@ -1,12 +1,12 @@
 # Three weddings on one page
 
-*A page from a register of September 1887 gave back a lost name.*
+*A page from a register of September 1887 has one of the two family names on record for Małka Lubasch.*
 
 In the first week of September 1887 the clerk in Tarnów wrote three weddings one under the other on the same page. The first bride was Sara Leisten, 17, a daughter of [Isaak](../lineages/leah-1-ernest-topper.md#l36) and [Marjem Blume](../lineages/leah-1-ernest-topper.md#l37) and the sister of [Moses](../lineages/leah-1-ernest-topper.md#l18). The next was Taube Lubasch, and the groom after her was her brother Mayer. They were children of [Naftali](../lineages/leah-1-ernest-topper.md#l38), the glazier, and their sister [Reisel](../lineages/leah-1-ernest-topper.md#l19) was Moses's wife. Moses himself was gone. He had sailed for America seven weeks before.
 
 Taube and Mayer were not newlyweds. They had been married for years in the eyes of their own community, and both had children. Austria counted only a civil wedding, and most Jewish couples in Galicia put it off. Sara's birth had never been entered in the books at all. That was put right the same year.
 
-The clerk wrote down the maiden name of Taube and Mayer's mother. It was Hirsz. No other record found so far has it. That is how [Małka](../lineages/leah-1-ernest-topper.md#l39), for whom three granddaughters were named, got her own name back.
+The clerk wrote down the maiden name of Taube and Mayer's mother. He wrote Hirsz. Three years earlier, when their brother Salomon Jakob [married in Kraków](../stories/krakow-papers.md), the papers from Tarnów had called her Siebzehner. So [Małka](../lineages/leah-1-ernest-topper.md#l39), for whom three granddaughters were named, has two family names on record. Nobody can say yet which is right.
 
 ## What became of them
 

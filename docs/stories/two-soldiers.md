@@ -45,9 +45,9 @@ Both soldiers are ancestors of [Terry Jones](../lineages/david-1-terry-jones.md#
 
 1. [Violet Brown](../lineages/david-2-williams.md#d11), 1923–2013
 2. [Charlie Columbus Brown](../lineages/david-2-williams.md#d22), 1897–1978
-3. [Nancy Bell Harness](../lineages/david-2-williams.md#d45), 1868–1929
+3. [Nancy Bell Harness](../lineages/david-2-williams.md#d45), about 1868–1929
 4. [Edith Braden](../lineages/david-2-williams.md#d91), about 1828 to after 1887
-5. [William Jesse Braden](../lineages/david-2-williams.md#d182), 1794–1880
+5. [William Jesse Braden](../lineages/david-2-williams.md#d182), 1794 to after 1870
 6. Andrew Braden, 1765–1842
 
 ## Sources

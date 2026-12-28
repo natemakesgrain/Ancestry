@@ -2,7 +2,7 @@
 
 *Tennessee went with the Confederacy. Joe Williams's grandfather went to Kentucky and joined the other side.*
 
-[David R. Williams](../lineages/david-2-williams.md#d82) farmed in Morgan County, Tennessee, with his wife [Susan](../lineages/david-2-williams.md#d83) and their small children. Tennessee had joined the Confederacy. In early 1862 David crossed into Kentucky and signed up at Barbourville for three years in the 5th Tennessee Infantry of the Union army. He was 29, five feet ten, with blue eyes and light hair.
+[David R. Williams](../lineages/david-2-williams.md#d82) farmed in Morgan County, Tennessee, with his wife [Susan](../lineages/david-2-williams.md#d83) and their small children. Tennessee had joined the Confederacy. In early 1862 David crossed into Kentucky and signed up at Barbourville for three years in the 5th Tennessee Infantry of the Union army. He was 29, five feet ten, with blue eyes and light hair. His brother Richard served in the same company.
 
 ![A narrow printed card filled in by hand for D. R. Williams, Company F, 5th Regiment, East Tennessee Volunteers.](../../pictures/david-williams-army-card.jpg)
 
@@ -16,15 +16,15 @@ On 14 May 1864 he was wounded at the battle of Resaca, Georgia. He was nearly fi
 
 ## Susan's file
 
-A list of Union veterans finds him at Oliver Springs in June 1890. He never asked for a pension himself. He died in 1904, most likely in October, and on 7 December Susan asked for one as his widow. She was given certificate 593,191.
+A list of Union veterans finds him at Oliver Springs in June 1890. He never asked for a pension himself. The family's own papers say that he died on 4 November 1904, though a stone at Kingston that is very probably his says October. On 7 December Susan asked for a pension as his widow. It was granted on 8 June 1905, and she drew it until she died in 1925. See [thirty dollars a month](../stories/thirty-dollars.md).
 
-The file is in the National Archives in Washington and isn't online. It should say when and where they were married. It may even say something about [Joe](../lineages/david-2-williams.md#d20), the grandson who grew up with Susan. He was four that year.
+The file is widow's certificate 593,191 in the National Archives in Washington, and it isn't online. A list made from such papers says that they were married on 7 April 1856. The file may name Susan's parents. It may even say something about [Joe](../lineages/david-2-williams.md#d20), the grandson who grew up with Susan. He was four that year.
 
 1. [Living Williams](../lineages/david-2-williams.md#d5), Living
 2. [Spencer Lee Williams](../lineages/david-2-williams.md#d10), 1921–1979
 3. [Joseph Richard Williams](../lineages/david-2-williams.md#d20), 1900–1969
 4. [Nancy Williams](../lineages/david-2-williams.md#d41), 1868–1900
-5. [David R. Williams](../lineages/david-2-williams.md#d82), 1832 to about 1904
+5. [David R. Williams](../lineages/david-2-williams.md#d82), 1832–1904
 
 ## Sources
 
